@@ -87,6 +87,8 @@
     "./plugins/elasticsearch",
     "./plugins/enterpret",
     "./plugins/eraser",
+    "./plugins/everme",
+    "./plugins/everos",
     "./plugins/exa",
     "./plugins/excalidraw",
     "./plugins/fathom",
