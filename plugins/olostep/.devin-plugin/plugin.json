@@ -1,7 +1,7 @@
 {
   "name": "olostep",
   "displayName": "Olostep",
-  "description": "Search the web, scrape pages, crawl sites and batch-scrape thousands of URLs into clean, LLM-ready markdown with Olostep",
+  "description": "Search the web, scrape and crawl sites into clean markdown, and check your Olostep credits and API keys from Devin",
   "shortDescription": "Web search, scraping and crawling",
   "homepage": "https://www.olostep.com",
   "repository": "https://github.com/olostep/olostep-mcp-server",
@@ -12,10 +12,7 @@
   ],
   "mcpServers": {
     "olostep": {
-      "url": "https://mcp.olostep.com/mcp",
-      "headers": {
-        "Authorization": "Bearer ${OLOSTEP_API_KEY}"
-      }
+      "url": "https://use.olostep.com/mcp"
     }
   }
 }
