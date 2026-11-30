@@ -160,6 +160,7 @@
     "./plugins/netlify",
     "./plugins/newrelic",
     "./plugins/newrelic-remote",
+    "./plugins/nothing-phone",
     "./plugins/notion",
     "./plugins/omni-analytics",
     "./plugins/orion",
