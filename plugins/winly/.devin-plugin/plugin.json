@@ -1,0 +1,17 @@
+{
+  "name": "winly",
+  "displayName": "Winly",
+  "description": "Read and reply to Instagram and Facebook DMs, tag leads, set stages and pull sales reports in Winly",
+  "shortDescription": "Instagram and Facebook DM CRM",
+  "homepage": "https://getwinly.ai/mcp/",
+  "repository": "https://github.com/getwinly/winly-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Customer & Sales"
+  ],
+  "mcpServers": {
+    "winly": {
+      "url": "https://app.sbccrm.com/bld/api/mcp"
+    }
+  }
+}

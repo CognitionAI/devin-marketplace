@@ -225,6 +225,7 @@
     "./plugins/webull",
     "./plugins/windsor-ai",
     "./plugins/wingspan",
+    "./plugins/winly",
     "./plugins/wispr-flow",
     "./plugins/wix",
     "./plugins/wolfram",
