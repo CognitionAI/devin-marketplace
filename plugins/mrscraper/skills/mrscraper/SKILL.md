@@ -15,11 +15,11 @@ MrScraper MCP has six scraping and search tools, plus account status:
 | Tool | Description |
 | --- | --- |
 | status | Return the raw account status API response without summarizing, redacting body fields, or adding calculated fields. |
-| scrapeHtml | Retrieve the raw HTML of a page. Browser rendering and a screenshot are optional. |
-| scrapeMarkdown | Retrieve a page as Markdown. Browser rendering is optional. |
-| getScreenshot | Capture a base64 PNG screenshot of the full page, the top viewport, or a custom viewport size. Browser rendering is always enabled. |
+| scrapeHtml | Retrieve the raw HTML of a page. Browser rendering is optional. |
+| scrapeMarkdown | Retrieve a page as clean Markdown. Browser rendering is optional. |
+| getScreenshot | Capture a base64 PNG screenshot of the full page, the first viewport, or a custom viewport. Browser rendering is always enabled. |
 | scrapeBrand | Extract a website's colors, typography, logos, and social links as JSON. |
-| scrapeJson | Extract structured JSON from a page using a natural-language prompt. Append Json Schema: and a JSON schema to shape the output. |
+| scrapeJson | Extract structured JSON from a page using a natural-language prompt. |
 | webSearch | Search the web and return ranked results with titles, URLs, descriptions, and sources. |
 
 ## Step 1 — Verify or Connect MrScraper MCP
@@ -53,12 +53,12 @@ When the connection is not authorized, start the MCP client's authorization
 flow. Let the client discover the authorization metadata, open the MrScraper
 consent page, complete authorization, store the resulting credentials, and
 refresh access tokens. The user may need to approve access in a browser, but
-must not paste an authorization code, access token, refresh token, API key, or
-other credential into the conversation.
+must not paste a MrScraper authorization code, access token, refresh token, API
+key, or other MrScraper credential into the conversation.
 
-Never place credentials in tool arguments, print them, write them into project
-artifacts, or manually reproduce the OAuth exchange. Do not configure an
-API-key or bearer-token fallback from these skills.
+Never place MrScraper credentials in tool arguments, print them, write them
+into project artifacts, or manually reproduce the OAuth exchange. Do not
+configure an API-key or bearer-token fallback from these skills.
 
 The connection uses two scopes: scrape:read for the six scraping and search
 tools, and account:read for status. A tool called without its scope returns
@@ -124,7 +124,7 @@ formatted JSON text block:
     }
 
 data holds the API response body: HTML text from scrapeHtml, or an object with
-html and screenshot when a screenshot is requested; Markdown text from
+html and screenshot when screenshot is true; Markdown text from
 scrapeMarkdown; and JSON from the other tools. Prefer structuredContent when
 available. An HTTP or network failure adds error and sets the MCP result's
 isError flag; a network failure has status_code null. Invalid inputs are
@@ -201,7 +201,7 @@ account usage, not the progress of a request.
 
 Use another tool for:
 
-- Clicking controls, completing forms, or authenticated browser sessions.
+- Clicking controls, completing forms, or signing in to a site.
 - Parsing local PDFs, documents, spreadsheets, or other files.
 - Recurring monitoring, notifications, or scheduling.
 
