@@ -1,0 +1,19 @@
+{
+  "name": "synup",
+  "displayName": "Synup",
+  "description": "Fix Synup business listings, answer reviews, schedule posts, and track local rankings for every client and location",
+  "shortDescription": "Listings, reviews, posts and rankings",
+  "setup": {
+    "notice": "Requires a Synup plan that includes the Developer API, or a Synup free trial."
+  },
+  "homepage": "https://www.synup.com",
+  "logo": "logo.svg",
+  "keywords": [
+    "Customer & Sales"
+  ],
+  "mcpServers": {
+    "synup": {
+      "url": "https://ai.synup.com/mcp"
+    }
+  }
+}
