@@ -270,6 +270,12 @@
     },
     {
       "source": "git-subdir",
+      "url": "https://github.com/computesdk/computesdk.git",
+      "path": "plugins/computesdk-router",
+      "sha": "05950c7541ceaa1a81c14eb0fcb80a0bb4afdf2b"
+    },
+    {
+      "source": "git-subdir",
       "url": "https://github.com/databricks/databricks-agent-skills.git",
       "path": "plugins/databricks/claude",
       "sha": "f2e82274b10d0769016afdf0520f0010c6981198"
