@@ -289,6 +289,11 @@
     },
     {
       "source": "url",
+      "url": "https://github.com/hboon/linkbunny-exchange-devin.git",
+      "sha": "e4f4568c38b2b1d58de20df8f02e784de55e9a7f"
+    },
+    {
+      "source": "url",
       "url": "https://github.com/mobbin/skills.git",
       "sha": "cac338357d596415773874f06a6c16e862c195e4"
     },
