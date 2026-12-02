@@ -213,6 +213,7 @@
     "./plugins/supermetrics",
     "./plugins/swagger",
     "./plugins/synthflow-docs",
+    "./plugins/taplio",
     "./plugins/tavily",
     "./plugins/todoist",
     "./plugins/trellis",
