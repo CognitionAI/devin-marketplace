@@ -1,0 +1,20 @@
+{
+  "name": "opendata-best",
+  "displayName": "OpenData Best",
+  "description": "Pull live product, property, job, hotel and local business listings from 114 public websites as structured rows",
+  "shortDescription": "Live data from 114 public websites",
+  "setup": {
+    "notice": "Searching and describing sources is free. Collection jobs are billed per delivered row from your prepaid OpenData Best wallet, and empty results or failures are not charged."
+  },
+  "homepage": "https://ai.opendata.best",
+  "repository": "https://github.com/kaneliu120/opendata-best-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Monitoring & Analytics"
+  ],
+  "mcpServers": {
+    "opendata-best": {
+      "url": "https://ai.opendata.best/mcp"
+    }
+  }
+}
