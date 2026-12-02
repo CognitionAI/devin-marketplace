@@ -1,0 +1,18 @@
+{
+  "name": "everos",
+  "displayName": "EverOS",
+  "description": "Search, save, and delete memories in EverOS, the context and memory layer for your organization's AI agents",
+  "shortDescription": "Context and memory layer for AI agents",
+  "homepage": "https://evermind.ai/everos",
+  "repository": "https://github.com/EverMind-AI/Plugins",
+  "logo": "logo.png",
+  "keywords": [
+    "AI & Machine Learning",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "everos": {
+      "url": "https://everos-mcp.evermind.ai/mcp"
+    }
+  }
+}

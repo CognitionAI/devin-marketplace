@@ -1,0 +1,18 @@
+{
+  "name": "everme",
+  "displayName": "EverMe",
+  "description": "Search your past decisions and fixes, read your profile, and save what you ask to keep, in one memory for all your AI tools",
+  "shortDescription": "One memory for all your AI tools",
+  "homepage": "https://everme.evermind.ai",
+  "repository": "https://github.com/EverMind-AI/EverMe",
+  "logo": "logo.png",
+  "keywords": [
+    "Productivity",
+    "AI & Machine Learning"
+  ],
+  "mcpServers": {
+    "everme": {
+      "url": "https://api.everme.evermind.ai/mcp"
+    }
+  }
+}
