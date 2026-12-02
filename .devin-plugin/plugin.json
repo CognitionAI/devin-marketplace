@@ -215,6 +215,7 @@
     "./plugins/synthflow-docs",
     "./plugins/tavily",
     "./plugins/todoist",
+    "./plugins/traderwai",
     "./plugins/trellis",
     "./plugins/twilio-docs",
     "./plugins/unleash",
