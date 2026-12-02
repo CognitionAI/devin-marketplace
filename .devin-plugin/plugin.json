@@ -248,6 +248,11 @@
       "sha": "891d4e8975ef824caceec0f6d456d34890cb966f"
     },
     {
+      "source": "url",
+      "url": "https://github.com/EasyGerber/easygerber-agent-plugin.git",
+      "sha": "dd9228941986f1fe8d16b514845b8bf99071ca2d"
+    },
+    {
       "source": "git-subdir",
       "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
       "path": "plugins/cortex-code",
