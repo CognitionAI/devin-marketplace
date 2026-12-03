@@ -1,0 +1,20 @@
+{
+  "name": "extension-dev",
+  "displayName": "extension.dev",
+  "description": "Build, run, debug, test and ship Chrome, Firefox, Edge and Safari extensions from your AI agent",
+  "shortDescription": "Build and ship browser extensions",
+  "setup": {
+    "notice": "Needs an extension.dev account."
+  },
+  "homepage": "https://docs.extension.dev/tools/mcp",
+  "repository": "https://github.com/extensiondev/mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "extension-dev": {
+      "url": "https://mcp.extension.dev/mcp"
+    }
+  }
+}
