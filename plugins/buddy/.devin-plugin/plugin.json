@@ -1,0 +1,31 @@
+{
+  "name": "buddy",
+  "displayName": "Buddy.Works",
+  "description": "Run and watch pipelines, deploy to environments, start cloud sandboxes, publish packages, route domains, and read build logs",
+  "shortDescription": "Pipelines, deployments and sandboxes",
+  "homepage": "https://buddy.works",
+  "logo": "logo.png",
+  "keywords": [
+    "Cloud & Infrastructure",
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "buddy": {
+      "url": "https://${BUDDY_MCP_HOST:-mcp.buddy.works}/mcp",
+      "urlOptions": [
+        {
+          "label": "US",
+          "url": "https://mcp.buddy.works/mcp"
+        },
+        {
+          "label": "Europe",
+          "url": "https://mcp.eu.buddy.works/mcp"
+        },
+        {
+          "label": "Asia",
+          "url": "https://mcp.asia.buddy.works/mcp"
+        }
+      ]
+    }
+  }
+}
