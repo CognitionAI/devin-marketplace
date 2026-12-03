@@ -289,6 +289,11 @@
     },
     {
       "source": "url",
+      "url": "https://github.com/limrun-inc/skills.git",
+      "sha": "e4a643f8426135943c47219442fc5779b8b52c81"
+    },
+    {
+      "source": "url",
       "url": "https://github.com/mobbin/skills.git",
       "sha": "cac338357d596415773874f06a6c16e862c195e4"
     },
