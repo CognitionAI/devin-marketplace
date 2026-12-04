@@ -1,0 +1,22 @@
+{
+  "name": "sourcegraph",
+  "displayName": "Sourcegraph",
+  "description": "Search, read, and trace references across repositories on Sourcegraph, including commit and diff search and Deep Search",
+  "shortDescription": "Code search across repositories",
+  "setup": {
+    "notice": "Enter the host of your Sourcegraph instance, e.g. sourcegraph.com or sourcegraph.mycompany.com, and an access token created under Settings > Access tokens."
+  },
+  "homepage": "https://sourcegraph.com",
+  "logo": "logo.png",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "sourcegraph": {
+      "url": "https://${SOURCEGRAPH_HOST}/.api/mcp/all",
+      "headers": {
+        "Authorization": "token ${SOURCEGRAPH_ACCESS_TOKEN}"
+      }
+    }
+  }
+}
