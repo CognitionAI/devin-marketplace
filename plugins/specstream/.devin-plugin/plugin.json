@@ -1,0 +1,17 @@
+{
+  "name": "specstream",
+  "displayName": "SpecStream",
+  "description": "One platform to build, search, extract, enrich, map, and monitor data across the entire web",
+  "shortDescription": "The live web data engine",
+  "homepage": "https://specstream.ai",
+  "logo": "logo.svg",
+  "keywords": [
+    "AI & Machine Learning",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "specstream": {
+      "url": "https://api.specstream.ai/mcp"
+    }
+  }
+}
