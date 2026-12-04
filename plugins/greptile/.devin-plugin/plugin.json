@@ -1,0 +1,17 @@
+{
+  "name": "greptile",
+  "displayName": "Greptile",
+  "description": "View and resolve Greptile's PR review comments, run reviews on a branch, and search your organization's coding patterns and knowledge base",
+  "shortDescription": "PR review comments and code patterns",
+  "homepage": "https://www.greptile.com",
+  "repository": "https://github.com/greptileai/skills",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "greptile": {
+      "url": "https://api.greptile.com/mcp"
+    }
+  }
+}
