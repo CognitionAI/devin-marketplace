@@ -250,6 +250,12 @@
     },
     {
       "source": "git-subdir",
+      "url": "https://github.com/Poptin-LTD/Poptin-MCP.git",
+      "path": "plugins/devin",
+      "sha": "fb5af253b1969d7da67e0ba41c18d0ba1e3a4fae"
+    },
+    {
+      "source": "git-subdir",
       "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
       "path": "plugins/cortex-code",
       "sha": "f031841f7030688351f2198c0880bd93bdec1e59"
