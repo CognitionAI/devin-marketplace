@@ -89,6 +89,7 @@
     "./plugins/eraser",
     "./plugins/exa",
     "./plugins/excalidraw",
+    "./plugins/expo",
     "./plugins/fathom",
     "./plugins/figma-remote",
     "./plugins/firecrawl",
