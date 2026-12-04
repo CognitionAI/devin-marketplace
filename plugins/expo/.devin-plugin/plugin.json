@@ -1,0 +1,17 @@
+{
+  "name": "expo",
+  "displayName": "Expo",
+  "description": "Query Expo projects, EAS builds, updates and submissions, and get Expo and React Native guidance while you build",
+  "shortDescription": "Expo projects, EAS builds and updates",
+  "homepage": "https://expo.dev",
+  "repository": "https://github.com/expo/skills",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "expo": {
+      "url": "https://mcp.expo.dev/mcp"
+    }
+  }
+}
