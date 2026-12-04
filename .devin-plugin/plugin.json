@@ -278,6 +278,12 @@
     },
     {
       "source": "git-subdir",
+      "url": "https://github.com/electroatlas/mcp.git",
+      "path": "devin/electroatlas",
+      "sha": "7a8d39578171fde04261332238a43fa2c051ff75"
+    },
+    {
+      "source": "git-subdir",
       "url": "https://github.com/expo/skills.git",
       "path": "plugins/expo",
       "sha": "a9e5bd3fa00b4e61f632e43f85da73aee1942582"
