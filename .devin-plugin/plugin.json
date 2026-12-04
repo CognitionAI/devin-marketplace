@@ -216,6 +216,7 @@
     "./plugins/tavily",
     "./plugins/todoist",
     "./plugins/trellis",
+    "./plugins/trello",
     "./plugins/twilio-docs",
     "./plugins/unleash",
     "./plugins/val-town",
