@@ -98,6 +98,7 @@
     "./plugins/gc-ai",
     "./plugins/gitlab",
     "./plugins/godaddy",
+    "./plugins/gong",
     "./plugins/google-analytics",
     "./plugins/google-calendar",
     "./plugins/google-cloud-monitoring",
