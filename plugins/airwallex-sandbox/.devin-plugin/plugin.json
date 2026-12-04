@@ -1,0 +1,17 @@
+{
+  "name": "airwallex-sandbox",
+  "displayName": "Airwallex Sandbox",
+  "description": "Build and test Airwallex payment, payout and issuing integrations against the sandbox environment without touching live funds",
+  "shortDescription": "Airwallex sandbox for testing payments",
+  "homepage": "https://www.airwallex.com/docs",
+  "repository": "https://github.com/airwallex/airwallex-marketplace",
+  "logo": "logo.png",
+  "keywords": [
+    "Finance"
+  ],
+  "mcpServers": {
+    "airwallex-sandbox": {
+      "url": "https://mcp.sandbox.airwallex.com/developer"
+    }
+  }
+}
