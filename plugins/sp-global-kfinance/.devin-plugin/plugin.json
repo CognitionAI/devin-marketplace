@@ -1,0 +1,16 @@
+{
+  "name": "sp-global-kfinance",
+  "displayName": "S&P Global kFinance",
+  "description": "Query S&P Capital IQ company financials, prices, estimates and earnings-call transcripts for financial research",
+  "shortDescription": "S&P Capital IQ financial data",
+  "homepage": "https://kfinance.kensho.com",
+  "logo": "logo.png",
+  "keywords": [
+    "Finance"
+  ],
+  "mcpServers": {
+    "sp-global-kfinance": {
+      "url": "https://kfinance.kensho.com/integrations/mcp"
+    }
+  }
+}
