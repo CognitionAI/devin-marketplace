@@ -201,6 +201,7 @@
     "./plugins/similarweb",
     "./plugins/slack",
     "./plugins/slack-remote",
+    "./plugins/sourcegraph",
     "./plugins/splunk",
     "./plugins/sqlite",
     "./plugins/square",
