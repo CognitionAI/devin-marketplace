@@ -1,0 +1,16 @@
+{
+  "name": "weeny-cloud",
+  "displayName": "Weeny Cloud",
+  "description": "Deploy and manage apps on your own persistent Linux server and share them with a live HTTPS link",
+  "shortDescription": "App hosting on a Linux server",
+  "homepage": "https://weeny.cloud/",
+  "logo": "logo.svg",
+  "keywords": [
+    "Cloud & Infrastructure"
+  ],
+  "mcpServers": {
+    "weeny-cloud": {
+      "url": "https://weeny.cloud/mcp"
+    }
+  }
+}

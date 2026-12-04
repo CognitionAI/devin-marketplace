@@ -224,6 +224,7 @@
     "./plugins/vanta-eu",
     "./plugins/vercel",
     "./plugins/webull",
+    "./plugins/weeny-cloud",
     "./plugins/windsor-ai",
     "./plugins/wingspan",
     "./plugins/wispr-flow",
