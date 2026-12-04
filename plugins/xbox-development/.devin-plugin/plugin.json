@@ -1,8 +1,9 @@
 {
   "name": "xbox-development",
-  "displayName": "Xbox Development",
-  "description": "Set up Xbox development, test your game with the GDK, and troubleshoot development sandboxes",
-  "shortDescription": "Build and test Xbox games",
+  "displayName": "XBOX Development",
+  "description": "Set up XBOX development, test your game with the GDK, and troubleshoot development sandboxes",
+  "shortDescription": "Build and test XBOX games",
+  "logo": "logo.svg",
   "setup": {
     "notice": "Install the Xbox CLI for Xbox services workflows. GDK builds require a supported Windows environment and the toolchain for your target."
   },
