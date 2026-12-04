@@ -81,6 +81,8 @@
     "./plugins/deepwiki",
     "./plugins/devin-vuln-fixes",
     "./plugins/dockerhub",
+    "./plugins/docstar",
+
     "./plugins/doordash",
     "./plugins/dynatrace",
     "./plugins/elastic",
