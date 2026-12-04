@@ -1,0 +1,34 @@
+{
+  "name": "docstar",
+  "displayName": "DocStar",
+  "description": "DocStar turns your product's API into published docs that your users' AI assistants can read and call.",
+  "shortDescription": "API docs your AI assistants can call",
+  "homepage": "https://docstar.io",
+  "repository": "https://github.com/swayammaheshwari/docstar-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "docstar": {
+      "url": "https://mcp.docstar.io/mcp"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
