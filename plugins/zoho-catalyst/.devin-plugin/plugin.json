@@ -1,0 +1,17 @@
+{
+  "name": "zoho-catalyst",
+  "displayName": "Catalyst by Zoho",
+  "description": "Manage Catalyst by Zoho serverless projects, including functions, data stores, file stores and authentication",
+  "shortDescription": "Catalyst serverless apps and data",
+  "homepage": "https://catalyst.zoho.com",
+  "repository": "https://github.com/catalystbyzoho/claude-plugin",
+  "logo": "logo.png",
+  "keywords": [
+    "Cloud & Infrastructure"
+  ],
+  "mcpServers": {
+    "zoho-catalyst": {
+      "url": "https://catalyst.zohomcp.com/mcp/message"
+    }
+  }
+}
