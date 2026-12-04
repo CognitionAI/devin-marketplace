@@ -250,6 +250,12 @@
     },
     {
       "source": "git-subdir",
+      "url": "https://github.com/PodcastAPI/skills.git",
+      "path": "plugins/podcast-search-devin",
+      "sha": "1641b5f0a5bc7d671cb6fa07e597f737cfdd986d"
+    },
+    {
+      "source": "git-subdir",
       "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
       "path": "plugins/cortex-code",
       "sha": "f031841f7030688351f2198c0880bd93bdec1e59"
