@@ -160,6 +160,7 @@
     "./plugins/netlify",
     "./plugins/newrelic",
     "./plugins/newrelic-remote",
+    "./plugins/nothing-phone",
     "./plugins/notion",
     "./plugins/omni-analytics",
     "./plugins/orion",
@@ -170,6 +171,7 @@
     "./plugins/peec-ai",
     "./plugins/pendo",
     "./plugins/penfield",
+    "./plugins/perfloop",
     "./plugins/perplexity",
     "./plugins/pg-aiguide",
     "./plugins/phoenix",
@@ -231,6 +233,7 @@
     "./plugins/wordpress-com",
     "./plugins/workable",
     "./plugins/workos",
+    "./plugins/xbox-development",
     "./plugins/you-com",
     "./plugins/you-com-finance",
     "./plugins/you-com-research",
@@ -249,8 +252,14 @@
     {
       "source": "git-subdir",
       "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
+      "path": "plugins/cortex-code",
+      "sha": "f031841f7030688351f2198c0880bd93bdec1e59"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
       "path": "plugins/snowflake-mcp-devin",
-      "sha": "4d5ed2e1470ebe2160347125efe1ccd57b1c83f7"
+      "sha": "c5836529084eea3c97cc61be3948d925689227ad"
     },
     {
       "source": "url",
