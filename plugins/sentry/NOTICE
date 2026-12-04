@@ -1,0 +1,16 @@
+Sentry Agent Skills
+Copyright (c) 2025 Sentry (https://sentry.io) and contributors
+
+These skills come from the Sentry plugin listed in
+https://github.com/anthropics/claude-plugins-official/blob/48f690aaa6388514b36f28fd241e12d7b13f33c9/.claude-plugin/marketplace.json
+at the following vendor revision:
+
+  Repository: https://github.com/getsentry/plugin-claude
+  Commit:     73e53541d7af21672e27428c7067f4264b8a3d65 (v1.4.0)
+  Path:       skills/
+
+LICENSE is the MIT license shipped with the upstream plugin. The upstream
+skill frontmatter declares Apache-2.0 (see LICENSE-APACHE).
+
+Devin adaptations are limited to interactive prompts, Sentry MCP connection
+guidance, and handling the Sentry alert API token.
