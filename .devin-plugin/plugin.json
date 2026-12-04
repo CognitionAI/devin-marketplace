@@ -250,6 +250,12 @@
     },
     {
       "source": "git-subdir",
+      "url": "https://github.com/GlyphicAI/airspeed-plugins.git",
+      "path": "plugins/airspeed-devin",
+      "sha": "fb20edcc2e91cf5abb90f9ad202f6a07d17544cd"
+    },
+    {
+      "source": "git-subdir",
       "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
       "path": "plugins/cortex-code",
       "sha": "f031841f7030688351f2198c0880bd93bdec1e59"
