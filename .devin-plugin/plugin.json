@@ -193,6 +193,7 @@
     "./plugins/ref-tools",
     "./plugins/replicate",
     "./plugins/resend",
+    "./plugins/revenuecat",
     "./plugins/rootly",
     "./plugins/sanity",
     "./plugins/sazabi",
