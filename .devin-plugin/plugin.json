@@ -97,6 +97,7 @@
     "./plugins/gamma",
     "./plugins/gc-ai",
     "./plugins/gitlab",
+    "./plugins/givagent",
     "./plugins/godaddy",
     "./plugins/google-analytics",
     "./plugins/google-calendar",
