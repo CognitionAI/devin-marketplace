@@ -297,6 +297,12 @@
       "source": "url",
       "url": "https://github.com/quantummetric/qm-plugin-devin.git",
       "sha": "3a10cf3330dd916246d88bc7e33b74ad07375b07"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/rohitg00/agentmemory.git",
+      "path": "plugin",
+      "sha": "4b592eab3d5134cc42641a0750b33eac8aa69834"
     }
   ]
 }
