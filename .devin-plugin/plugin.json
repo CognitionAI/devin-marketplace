@@ -295,6 +295,11 @@
     },
     {
       "source": "url",
+      "url": "https://github.com/moshpit-labs/idiolect-mcp.git",
+      "sha": "48b892eff27142bde329079f0af255d4d20b322f"
+    },
+    {
+      "source": "url",
       "url": "https://github.com/quantummetric/qm-plugin-devin.git",
       "sha": "3a10cf3330dd916246d88bc7e33b74ad07375b07"
     }
