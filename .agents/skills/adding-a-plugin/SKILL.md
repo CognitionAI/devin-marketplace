@@ -2,11 +2,13 @@
 
 The repo is itself a Devin plugin: `.devin-plugin/plugin.json` lists every
 offering under `optionalPlugins`, and that file is the only thing consumers
-read. Two kinds of entry: `"./plugins/<slug>"` for a plugin authored here (every
-MCP server Devin hosts has one), and a `{ "source", "url", ["path",] "sha" }`
-object for a third-party plugin pinned to an exact commit. Entries are sorted
-and each identity appears once; `python3 scripts/validate.py` enforces all of
-this and CI runs it.
+read. Every entry is `"./plugins/<slug>"`, a folder of this repo: either a
+plugin authored here (every MCP server Devin hosts has one) or a wrapper around
+a third-party plugin pinned to an exact commit. (A plugin Cognition maintains
+in its own repository, such as Claude Code, may still be listed directly as a
+pinned `{ "source", "url", ["path",] "sha" }` object.) Entries are sorted and
+each identity appears once; `python3 scripts/validate.py` enforces all of this and CI
+runs it.
 
 ## An MCP server we host
 
@@ -53,15 +55,42 @@ this and CI runs it.
 
 ## A third-party plugin
 
+A vendor plugin is added as a wrapper folder, so installs reference this repo
+and `plugins/<slug>` while the vendor commit only moves when a bump merges here.
+
 1. Review the vendor and the exact upstream commit you are endorsing.
-2. Add an object to `optionalPlugins`:
+2. Create `plugins/<slug>/.devin-plugin/plugin.json` with no other files. `name`
+   (the slug), `displayName`, `description`, `shortDescription`, `homepage`
+   and `repository` follow the vendor plugin's own manifest at that commit, so
+   the listing matches it; carry its `platforms` (e.g. `["local"]`) and
+   `setup` if it has them. Then add exactly one `requiredPlugins` entry:
    * whole repository: `{ "source": "url", "url": "https://github.com/<owner>/<repo>.git", "sha": "<40-hex>" }`
    * plugin inside a repository: `{ "source": "git-subdir", "url": "...", "path": "<dir>", "sha": "<40-hex>" }`
 
-   Always pin a full 40-hex commit sha, never a branch or tag. Do not add
-   display metadata; the plugin's own manifest at that sha supplies it. If we
-   host the same integration ourselves, author it under `plugins/` instead of
-   pointing upstream.
+   ```json
+   {
+     "name": "snowflake",
+     "displayName": "Snowflake (Managed MCP)",
+     "description": "Query and manage Snowflake data through Snowflake's managed MCP server",
+     "shortDescription": "Snowflake managed MCP server",
+     "homepage": "https://github.com/Snowflake-Labs/snowflake-ai-kit",
+     "repository": "https://github.com/Snowflake-Labs/snowflake-ai-kit",
+     "requiredPlugins": [
+       {
+         "source": "git-subdir",
+         "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
+         "path": "plugins/snowflake-mcp-devin",
+         "sha": "<40-hex>"
+       }
+     ]
+   }
+   ```
+
+   Always pin a full 40-hex commit sha, never a branch or tag. A wrapper has no
+   `mcpServers`, skills or hooks of its own; they come from the vendor plugin.
+   If we host the same integration ourselves, author it under `plugins/`
+   instead of wrapping upstream.
+3. Add `"./plugins/<slug>"` to `optionalPlugins` in `.devin-plugin/plugin.json`.
 
 ## Testing your plugin
 
@@ -85,8 +114,9 @@ use one of its skills).
 ## Both
 
 1. Run `python3 scripts/validate.py --fix` to sort and format the manifest,
-   then `python3 scripts/validate.py --fetch` to confirm upstream pins resolve.
-2. To bump an upstream plugin, change its `sha`. To remove one, delete its
-   entry (and its `plugins/<slug>` directory if it was authored here).
+   then `python3 scripts/validate.py --fetch` to confirm wrapper pins resolve.
+2. To bump a third-party plugin, change the `sha` in its wrapper's
+   `requiredPlugins` entry: a one-line change. To remove a plugin, delete its
+   `optionalPlugins` entry and its `plugins/<slug>` directory.
 3. Consumers pin this repo by commit; after the change lands on `main`, bump
    their pin to the new sha.

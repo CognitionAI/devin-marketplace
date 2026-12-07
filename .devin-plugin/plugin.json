@@ -48,6 +48,7 @@
     "./plugins/circleback",
     "./plugins/circleci",
     "./plugins/clerk",
+    "./plugins/cloudflare",
     "./plugins/cloudinary",
     "./plugins/cockroachdb",
     "./plugins/codspeed",
@@ -64,6 +65,7 @@
     "./plugins/cognition-postgres",
     "./plugins/cognition-redshift",
     "./plugins/cognition-spanner",
+    "./plugins/computesdk",
     "./plugins/confidence",
     "./plugins/confidence-docs",
     "./plugins/contentsquare",
@@ -74,6 +76,7 @@
     "./plugins/crossmint",
     "./plugins/customer-io",
     "./plugins/daloopa",
+    "./plugins/databricks",
     "./plugins/datadog",
     "./plugins/datadog-remote",
     "./plugins/datahub",
@@ -89,6 +92,7 @@
     "./plugins/eraser",
     "./plugins/exa",
     "./plugins/excalidraw",
+    "./plugins/expo",
     "./plugins/fathom",
     "./plugins/figma-remote",
     "./plugins/firecrawl",
@@ -134,6 +138,7 @@
     "./plugins/mapbox-docs",
     "./plugins/meltwater",
     "./plugins/mem",
+    "./plugins/menta",
     "./plugins/mercury",
     "./plugins/metabase",
     "./plugins/meticulous",
@@ -148,6 +153,7 @@
     "./plugins/mintlify-index",
     "./plugins/miro",
     "./plugins/mixpanel",
+    "./plugins/mobbin",
     "./plugins/moderne",
     "./plugins/monday",
     "./plugins/mongodb",
@@ -170,6 +176,7 @@
     "./plugins/paypal",
     "./plugins/peec-ai",
     "./plugins/pendo",
+    "./plugins/perfloop",
     "./plugins/perplexity",
     "./plugins/pg-aiguide",
     "./plugins/phoenix",
@@ -184,6 +191,7 @@
     "./plugins/pulumi",
     "./plugins/pylon",
     "./plugins/qt-docs",
+    "./plugins/quantum-metric",
     "./plugins/quicknode",
     "./plugins/raindrop-ai",
     "./plugins/ramp",
@@ -193,6 +201,7 @@
     "./plugins/replicate",
     "./plugins/resend",
     "./plugins/rootly",
+    "./plugins/salesforce-development",
     "./plugins/sanity",
     "./plugins/sazabi",
     "./plugins/sentry",
@@ -200,6 +209,9 @@
     "./plugins/similarweb",
     "./plugins/slack",
     "./plugins/slack-remote",
+    "./plugins/snowflake",
+    "./plugins/snowflake-cortex-code",
+    "./plugins/sonarqube",
     "./plugins/splunk",
     "./plugins/sqlite",
     "./plugins/square",
@@ -231,6 +243,7 @@
     "./plugins/wordpress-com",
     "./plugins/workable",
     "./plugins/workos",
+    "./plugins/xbox-development",
     "./plugins/you-com",
     "./plugins/you-com-finance",
     "./plugins/you-com-research",
@@ -239,68 +252,6 @@
       "source": "url",
       "url": "https://github.com/CognitionAI/claude-code-on-devin.git",
       "sha": "f6a642ced447ec75507e20966f56a276d92ed814"
-    },
-    {
-      "source": "git-subdir",
-      "url": "https://github.com/Crossmint/menta.git",
-      "path": "plugins/menta",
-      "sha": "891d4e8975ef824caceec0f6d456d34890cb966f"
-    },
-    {
-      "source": "git-subdir",
-      "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
-      "path": "plugins/cortex-code",
-      "sha": "f031841f7030688351f2198c0880bd93bdec1e59"
-    },
-    {
-      "source": "git-subdir",
-      "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
-      "path": "plugins/snowflake-mcp-devin",
-      "sha": "c5836529084eea3c97cc61be3948d925689227ad"
-    },
-    {
-      "source": "url",
-      "url": "https://github.com/SonarSource/sonarqube-agent-plugins.git",
-      "sha": "a3b7b69dbb40234e6e0088d989b10072c8f4aedd"
-    },
-    {
-      "source": "url",
-      "url": "https://github.com/cloudflare/skills.git",
-      "sha": "ff91b2df2ed968eca50b5982c277d13351ed93e8"
-    },
-    {
-      "source": "git-subdir",
-      "url": "https://github.com/computesdk/computesdk.git",
-      "path": "plugins/computesdk-router",
-      "sha": "05950c7541ceaa1a81c14eb0fcb80a0bb4afdf2b"
-    },
-    {
-      "source": "git-subdir",
-      "url": "https://github.com/databricks/databricks-agent-skills.git",
-      "path": "plugins/databricks/claude",
-      "sha": "f2e82274b10d0769016afdf0520f0010c6981198"
-    },
-    {
-      "source": "git-subdir",
-      "url": "https://github.com/expo/skills.git",
-      "path": "plugins/expo",
-      "sha": "a9e5bd3fa00b4e61f632e43f85da73aee1942582"
-    },
-    {
-      "source": "git-subdir",
-      "url": "https://github.com/forcedotcom/sf-skills.git",
-      "path": "plugins/builder/salesforce-development",
-      "sha": "d1bc26df9827fdc0a4d50ef474b0c8798ae7bac2"
-    },
-    {
-      "source": "url",
-      "url": "https://github.com/mobbin/skills.git",
-      "sha": "cac338357d596415773874f06a6c16e862c195e4"
-    },
-    {
-      "source": "url",
-      "url": "https://github.com/quantummetric/qm-plugin-devin.git",
-      "sha": "3a10cf3330dd916246d88bc7e33b74ad07375b07"
     }
   ]
 }
