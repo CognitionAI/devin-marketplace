@@ -183,6 +183,7 @@
     "./plugins/plaid",
     "./plugins/planetscale",
     "./plugins/playwright",
+    "./plugins/poptin",
     "./plugins/posthog",
     "./plugins/postman",
     "./plugins/prisma",
@@ -251,12 +252,6 @@
       "source": "url",
       "url": "https://github.com/CognitionAI/claude-code-on-devin.git",
       "sha": "f6a642ced447ec75507e20966f56a276d92ed814"
-    },
-    {
-      "source": "git-subdir",
-      "url": "https://github.com/Poptin-LTD/Poptin-MCP.git",
-      "path": "plugins/devin",
-      "sha": "fb5af253b1969d7da67e0ba41c18d0ba1e3a4fae"
     }
   ]
 }
