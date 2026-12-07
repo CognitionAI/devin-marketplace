@@ -1,8 +1,11 @@
 {
   "name": "tldv",
-  "displayName": "tl;dv - AI Meeting Transcription",
-  "description": "Search, summarize, and extract action items from meeting transcripts and notes across Google Meet, Zoom, Teams, and in-person calls.",
+  "displayName": "tl;dv",
+  "description": "Search tl;dv recordings of Google Meet, Zoom, and Teams calls and pull transcripts, AI notes, and action items",
   "shortDescription": "Meeting transcripts, notes, action items",
+  "setup": {
+    "notice": "Requires a tl;dv Pro, Business or Enterprise plan."
+  },
   "homepage": "https://tldv.io",
   "logo": "logo.png",
   "keywords": [
