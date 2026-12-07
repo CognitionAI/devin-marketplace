@@ -224,7 +224,6 @@
     "./plugins/vanta-eu",
     "./plugins/vercel",
     "./plugins/webull",
-    "./plugins/weeny-cloud",
     "./plugins/windsor-ai",
     "./plugins/wingspan",
     "./plugins/wispr-flow",
@@ -238,6 +237,7 @@
     "./plugins/you-com-finance",
     "./plugins/you-com-research",
     "./plugins/zapier",
+    "./plugins/weeny-cloud",
     {
       "source": "url",
       "url": "https://github.com/CognitionAI/claude-code-on-devin.git",
