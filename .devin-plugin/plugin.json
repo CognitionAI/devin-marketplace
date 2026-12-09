@@ -203,6 +203,7 @@
     "./plugins/salesforce-development",
     "./plugins/sanity",
     "./plugins/sazabi",
+    "./plugins/schedurly",
     "./plugins/sentry",
     "./plugins/shopify-dev",
     "./plugins/similarweb",
