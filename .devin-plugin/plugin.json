@@ -187,6 +187,7 @@
     "./plugins/postman",
     "./plugins/prisma",
     "./plugins/profound",
+    "./plugins/prosode",
     "./plugins/pulumi",
     "./plugins/pylon",
     "./plugins/qt-docs",
