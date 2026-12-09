@@ -1,8 +1,8 @@
 {
   "name": "schedurly",
   "displayName": "Schedurly",
-  "description": "Have your agent write a native post for each social network, schedule it with your approval and track how it performs",
-  "shortDescription": "Social media scheduling for AI agents",
+  "description": "The social media scheduler built for AI agents. Your agent writes a native post for each network, schedules it with your approval and tracks how it performs",
+  "shortDescription": "Social media scheduler for AI agents",
   "homepage": "https://schedurly.com/agents",
   "repository": "https://github.com/schedurly/agents",
   "logo": "logo.svg",
