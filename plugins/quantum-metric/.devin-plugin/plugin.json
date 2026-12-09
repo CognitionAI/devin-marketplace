@@ -1,0 +1,18 @@
+{
+  "name": "quantum-metric",
+  "displayName": "Quantum Metric",
+  "description": "Analyze funnels, errors, friction and session replays in Quantum Metric to find and fix digital experience issues",
+  "shortDescription": "Digital experience analytics",
+  "setup": {
+    "notice": "Use the name of your Quantum Metric subscription, as it appears in your Quantum Metric URL."
+  },
+  "homepage": "https://www.quantummetric.com",
+  "repository": "https://github.com/quantummetric/qm-plugin-devin",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/quantummetric/qm-plugin-devin.git",
+      "sha": "3a10cf3330dd916246d88bc7e33b74ad07375b07"
+    }
+  ]
+}
