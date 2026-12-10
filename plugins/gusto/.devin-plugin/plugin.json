@@ -1,0 +1,16 @@
+{
+  "name": "gusto",
+  "displayName": "Gusto",
+  "description": "Work with Gusto payroll, employees, contractors, time off, and reports",
+  "shortDescription": "Payroll, employees and time off",
+  "homepage": "https://gusto.com",
+  "logo": "logo.png",
+  "keywords": [
+    "Finance"
+  ],
+  "mcpServers": {
+    "gusto": {
+      "url": "https://mcp.api.gusto.com/"
+    }
+  }
+}
