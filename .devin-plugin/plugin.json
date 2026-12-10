@@ -10,6 +10,7 @@
     "./plugins/aiven",
     "./plugins/amplemarket",
     "./plugins/amplitude",
+    "./plugins/anchorbrowser",
     "./plugins/angellist",
     "./plugins/apollo-io",
     "./plugins/appwrite",
