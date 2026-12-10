@@ -153,6 +153,7 @@
     "./plugins/miro",
     "./plugins/mixpanel",
     "./plugins/mobbin",
+    "./plugins/modern-web-guidance",
     "./plugins/moderne",
     "./plugins/monday",
     "./plugins/mongodb",
