@@ -1,0 +1,17 @@
+{
+  "name": "ultra",
+  "displayName": "Ultra",
+  "description": "Connects Devin to an Ultra workspace so it can search team knowledge, use shared skills, and create or find work cards",
+  "shortDescription": "Team knowledge, skills and work cards",
+  "homepage": "https://www.ultramcp.com",
+  "repository": "https://github.com/ultramcp/ultra-plugins",
+  "logo": "logo.png",
+  "keywords": [
+    "Productivity"
+  ],
+  "mcpServers": {
+    "ultra": {
+      "url": "https://www.ultramcp.com/mcp"
+    }
+  }
+}
