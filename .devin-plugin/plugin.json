@@ -237,6 +237,7 @@
     "./plugins/webull",
     "./plugins/windsor-ai",
     "./plugins/wingspan",
+    "./plugins/wiro-ai",
     "./plugins/wispr-flow",
     "./plugins/wix",
     "./plugins/wolfram",
