@@ -166,6 +166,7 @@
     "./plugins/netlify",
     "./plugins/newrelic",
     "./plugins/newrelic-remote",
+    "./plugins/norma",
     "./plugins/nothing-phone",
     "./plugins/notion",
     "./plugins/omni-analytics",

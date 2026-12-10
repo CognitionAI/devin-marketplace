@@ -1,0 +1,15 @@
+{
+  "name": "norma",
+  "displayName": "Norma",
+  "description": "Checks the code Devin writes against your rules as it is written, and keeps an audit record of every check.",
+  "shortDescription": "AI code governance with an audit record",
+  "homepage": "https://qualityclouds.ai/norma",
+  "repository": "https://github.com/qualityclouds/norma-mcp",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/qualityclouds/norma-mcp.git",
+      "sha": "d2b672be7d2eb7b1abfa3749087e797ea7a8397b"
+    }
+  ]
+}
