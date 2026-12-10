@@ -11,7 +11,7 @@
       "source": "git-subdir",
       "url": "https://github.com/neondatabase/agent-skills.git",
       "path": "plugins/neon-postgres",
-      "sha": "c8a07aa24151d9bfec2013702360e84607be50e0"
+      "sha": "5ed0daff794fe892366f7c1dc34b8202341ffb5a"
     }
   ]
 }
