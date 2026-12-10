@@ -27,6 +27,12 @@ this repo:
 
 See [`.agents/skills/adding-a-plugin/SKILL.md`](.agents/skills/adding-a-plugin/SKILL.md).
 
+Every plugin is a folder under `plugins/`. A third-party plugin is added as a
+wrapper folder: `plugins/<slug>/.devin-plugin/plugin.json` holds the listing
+metadata and exactly one `requiredPlugins` entry pointing at the vendor's
+repository, pinned to a reviewed full 40-character commit `sha`. A vendor bump
+is a one-line `sha` change in the wrapper.
+
 Write plugin `description` copy as one concise, action-oriented sentence about
 what users can do and the value they get. Aim for 60–130 characters (about 200
 maximum), without a trailing period, and expand on `shortDescription` rather
