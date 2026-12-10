@@ -1,7 +1,7 @@
 {
   "name": "mnemoverse",
   "displayName": "Mnemoverse Memory",
-  "description": "Save decisions, preferences and lessons, then recall them in any Devin session or other tool on the same Mnemoverse account",
+  "description": "Save project decisions and lessons, and recall them in later Devin sessions and other tools on your Mnemoverse account",
   "shortDescription": "Agent memory across sessions and tools",
   "homepage": "https://mnemoverse.com",
   "repository": "https://github.com/mnemoverse/mcp-memory-server",
