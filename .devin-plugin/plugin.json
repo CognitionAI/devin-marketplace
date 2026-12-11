@@ -176,6 +176,7 @@
     "./plugins/paypal",
     "./plugins/peec-ai",
     "./plugins/pendo",
+    "./plugins/penfield",
     "./plugins/perfloop",
     "./plugins/perplexity",
     "./plugins/pg-aiguide",
