@@ -93,6 +93,7 @@
     "./plugins/excalidraw",
     "./plugins/expo",
     "./plugins/fathom",
+    "./plugins/fibery",
     "./plugins/figma-remote",
     "./plugins/firecrawl",
     "./plugins/fireflies",
