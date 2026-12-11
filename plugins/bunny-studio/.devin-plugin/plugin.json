@@ -1,0 +1,16 @@
+{
+  "name": "bunny-studio",
+  "displayName": "Bunny Studio",
+  "description": "Browse and listen to professional voice actors, then book voice-overs and audio ads and approve the deliveries",
+  "shortDescription": "Professional voice-overs and audio ads",
+  "homepage": "https://bunnystudio.com/integrations/mcp/",
+  "logo": "logo.svg",
+  "keywords": [
+    "Design & Creative"
+  ],
+  "mcpServers": {
+    "bunny-studio": {
+      "url": "https://mcp.bunnystudio.com/mcp"
+    }
+  }
+}
