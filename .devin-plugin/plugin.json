@@ -125,6 +125,7 @@
     "./plugins/jotform",
     "./plugins/juicebox",
     "./plugins/klaviyo",
+    "./plugins/koalafix",
     "./plugins/kpler",
     "./plugins/launchdarkly",
     "./plugins/linear",
