@@ -1,0 +1,19 @@
+{
+  "name": "autotouch-ai",
+  "displayName": "Autotouch AI",
+  "description": "Find accounts and prospects showing intent, build research lists, and run email, LinkedIn and call sequences in Autotouch",
+  "shortDescription": "Outbound leads, research and sequences",
+  "setup": {
+    "notice": "Needs an Autotouch account. Actions run as the signed-in user with their permissions, and enrichment uses the workspace's Autotouch credits."
+  },
+  "homepage": "https://www.autotouch.ai",
+  "logo": "logo.png",
+  "keywords": [
+    "Customer & Sales"
+  ],
+  "mcpServers": {
+    "autotouch-ai": {
+      "url": "https://app.autotouch.ai/api/connected-apps/mcp"
+    }
+  }
+}
