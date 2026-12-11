@@ -87,6 +87,7 @@
     "./plugins/dynatrace",
     "./plugins/elastic",
     "./plugins/elasticsearch",
+    "./plugins/embarko",
     "./plugins/enterpret",
     "./plugins/eraser",
     "./plugins/exa",
