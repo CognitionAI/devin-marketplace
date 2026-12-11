@@ -85,6 +85,7 @@
     "./plugins/dockerhub",
     "./plugins/doordash",
     "./plugins/dynatrace",
+    "./plugins/elaichi",
     "./plugins/elastic",
     "./plugins/elasticsearch",
     "./plugins/enterpret",
