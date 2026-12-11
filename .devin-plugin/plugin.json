@@ -198,6 +198,7 @@
     "./plugins/readwise",
     "./plugins/redis",
     "./plugins/ref-tools",
+    "./plugins/relaticle",
     "./plugins/replicate",
     "./plugins/resend",
     "./plugins/rootly",
