@@ -1,0 +1,22 @@
+{
+  "name": "chime-scheduler",
+  "displayName": "Chime Scheduler",
+  "description": "Write, schedule and publish social media posts to LinkedIn, X, YouTube, Pinterest and 11 more networks, free",
+  "shortDescription": "Free social media scheduler",
+  "setup": {
+    "notice": "Free on every network except X, where posts cost 5 cents each, or 75 cents with a link, from prepaid credit. Pinterest needs a business account."
+  },
+  "homepage": "https://schedule.getchime.co",
+  "repository": "https://github.com/wednesday-solutions/chime-scheduler",
+  "logo": "logo.png",
+  "keywords": [
+    "Marketing",
+    "Communication",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "chime-scheduler": {
+      "url": "https://schedule.getchime.co/mcp"
+    }
+  }
+}
