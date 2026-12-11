@@ -228,6 +228,7 @@
     "./plugins/todoist",
     "./plugins/trellis",
     "./plugins/twilio-docs",
+    "./plugins/ultra",
     "./plugins/unleash",
     "./plugins/val-town",
     "./plugins/vanta",
