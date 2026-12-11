@@ -99,6 +99,7 @@
     "./plugins/fullstory",
     "./plugins/gamma",
     "./plugins/gc-ai",
+    "./plugins/getmattered",
     "./plugins/gitlab",
     "./plugins/godaddy",
     "./plugins/google-analytics",
