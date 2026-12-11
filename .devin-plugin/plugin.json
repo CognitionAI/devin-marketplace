@@ -184,6 +184,7 @@
     "./plugins/plaid",
     "./plugins/planetscale",
     "./plugins/playwright",
+    "./plugins/poptin",
     "./plugins/posthog",
     "./plugins/postman",
     "./plugins/prisma",
