@@ -1,0 +1,21 @@
+{
+  "name": "searchapi",
+  "displayName": "SearchApi",
+  "description": "Search Google, Bing, YouTube, Amazon and 100+ other engines, from web and news to maps, shopping and flights, with SearchApi",
+  "shortDescription": "Search engine results as structured data",
+  "setup": {
+    "notice": "Each tool call counts as one request on the SearchApi account you connect."
+  },
+  "homepage": "https://www.searchapi.io",
+  "repository": "https://github.com/SearchApi/searchapi-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "AI & Machine Learning",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "searchapi": {
+      "url": "https://www.searchapi.io/mcp"
+    }
+  }
+}
