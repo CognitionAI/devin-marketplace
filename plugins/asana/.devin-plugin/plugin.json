@@ -11,7 +11,7 @@
   ],
   "mcpServers": {
     "asana": {
-      "url": "https://mcp.asana.com/mcp"
+      "url": "https://mcp.asana.com/v2/mcp"
     }
   }
 }
