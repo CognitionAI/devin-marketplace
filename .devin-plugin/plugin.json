@@ -252,6 +252,12 @@
       "source": "url",
       "url": "https://github.com/CognitionAI/claude-code-on-devin.git",
       "sha": "f6a642ced447ec75507e20966f56a276d92ed814"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/braintrustdata/braintrust-coding-agent-plugins.git",
+      "path": "src/plugins/devin/content/plugins/braintrust",
+      "sha": "7c3a10f65eae001cb3a9ee0edb4c0408458fe4aa"
     }
   ]
 }
