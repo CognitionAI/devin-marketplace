@@ -84,6 +84,7 @@
     "./plugins/devin-vuln-fixes",
     "./plugins/dockerhub",
     "./plugins/doordash",
+    "./plugins/dramapilot",
     "./plugins/dynatrace",
     "./plugins/elastic",
     "./plugins/elasticsearch",

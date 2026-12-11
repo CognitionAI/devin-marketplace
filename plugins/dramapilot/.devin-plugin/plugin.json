@@ -1,0 +1,23 @@
+{
+  "name": "dramapilot",
+  "displayName": "DramaPilot",
+  "description": "Create short dramas with DramaPilot, from outline and script to storyboard and finished video",
+  "shortDescription": "AI short-drama creation",
+  "setup": {
+    "notice": "Requires a DramaPilot account and API key. Generations use your own DramaPilot credits."
+  },
+  "homepage": "https://dramapilot.com",
+  "repository": "https://github.com/ppwawaw/dramapilot-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Design & Creative"
+  ],
+  "mcpServers": {
+    "dramapilot": {
+      "url": "https://dramapilot.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DRAMAPILOT_API_KEY}"
+      }
+    }
+  }
+}
