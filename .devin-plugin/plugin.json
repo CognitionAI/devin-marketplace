@@ -178,6 +178,7 @@
     "./plugins/pendo",
     "./plugins/perfloop",
     "./plugins/perplexity",
+    "./plugins/pexafy",
     "./plugins/pg-aiguide",
     "./plugins/phoenix",
     "./plugins/pinecone",
