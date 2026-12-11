@@ -1,0 +1,36 @@
+{
+  "name": "zebracat",
+  "displayName": "Zebracat",
+  "description": "Turn an idea, script or link into a finished short video with voiceover, music and captions, priced before you generate",
+  "shortDescription": "AI videos from ideas, scripts and links",
+  "homepage": "https://www.zebracat.ai/mcp",
+  "repository": "https://github.com/zebracatai/skills",
+  "logo": "logo.svg",
+  "keywords": [
+    "Design & Creative",
+    "Marketing"
+  ],
+  "mcpServers": {
+    "zebracat": {
+      "url": "https://mcp.zebracat.ai/mcp"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

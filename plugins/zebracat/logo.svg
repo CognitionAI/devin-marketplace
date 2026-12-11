@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-14.9050 -9.5414 66.0 66.0">
+  <title>Zebracat</title>
+  <clipPath id="zebracat-head"><polygon points="27.73,13.4578 36.1899,0.0 36.2023,38.1055 18.0444,46.9173 -0.0774886,38.0316 0.0,-0.0179824 8.46001,13.4206"/></clipPath>
+  <g clip-path="url(#zebracat-head)" fill="#6B3BF4">
+    <rect x="0.0" y="0" width="2.35" height="39.245"/>
+    <rect x="4.23001" y="0" width="2.35" height="46.06"/>
+    <rect x="8.45999" y="0" width="2.35" height="46.06"/>
+    <rect x="12.69" y="0" width="2.35" height="46.06"/>
+    <rect x="16.92" y="0" width="2.35" height="47.0"/>
+    <rect x="21.15" y="0" width="2.35" height="46.06"/>
+    <rect x="25.38" y="0" width="2.35" height="46.06"/>
+    <rect x="29.61" y="0" width="2.35" height="46.06"/>
+    <rect x="33.84" y="0" width="2.35" height="39.245"/>
+  </g>
+</svg>
