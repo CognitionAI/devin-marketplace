@@ -51,6 +51,7 @@
     "./plugins/cloudflare",
     "./plugins/cloudinary",
     "./plugins/cockroachdb",
+    "./plugins/codex-on-devin",
     "./plugins/codspeed",
     "./plugins/cognition-alloydb",
     "./plugins/cognition-bigquery",

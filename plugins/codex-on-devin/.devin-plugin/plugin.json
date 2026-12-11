@@ -1,0 +1,27 @@
+{
+  "name": "codex-on-devin",
+  "displayName": "Codex on Devin",
+  "description": "Delegate coding tasks to Codex on your Devin machine using your ChatGPT account across sessions",
+  "shortDescription": "Run Codex with reusable ChatGPT sign-in",
+  "setup": {
+    "notice": "Personal use. Automatic local onboarding requires Node.js 22+. Cloud needs an operator-prepared persistent HTTPS vault and Devin workload identity setup. Account revocation can require reconnecting. Unofficial project, not endorsed by OpenAI or Cognition.",
+    "steps": [
+      "Desktop: run the included automatic local onboarding; authorize your ChatGPT account only if it is not already saved.",
+      "Cloud: use the operator-prepared personal distribution and complete its official Codex device authorization once. See docs/hybrid-onboarding.md for deployment requirements.",
+      "Keep the single vault available. New sessions reuse renewed credentials, with one active task per account."
+    ]
+  },
+  "homepage": "https://github.com/nglmercer/codex-on-devin",
+  "repository": "https://github.com/nglmercer/codex-on-devin",
+  "platforms": [
+    "cloud",
+    "local"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/nglmercer/codex-on-devin.git",
+      "sha": "49090042f1f752d8da7a51e70b96ebe2d0a81121"
+    }
+  ]
+}
