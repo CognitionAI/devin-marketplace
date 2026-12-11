@@ -1,0 +1,19 @@
+{
+  "name": "glean",
+  "displayName": "Glean",
+  "description": "Search company docs, Slack, email, code, people, and meetings across your enterprise knowledge with Glean",
+  "shortDescription": "Enterprise knowledge and code search",
+  "setup": {
+    "notice": "Find your Glean backend domain (typically company-be.glean.com) in Glean under Settings -> Third party apps and MCP or Admin console -> About Glean (Server instance)."
+  },
+  "homepage": "https://www.glean.com/",
+  "logo": "logo.svg",
+  "keywords": [
+    "Productivity"
+  ],
+  "mcpServers": {
+    "glean": {
+      "url": "https://${GLEAN_BACKEND_DOMAIN}/mcp/${GLEAN_MCP_SERVER:-default}"
+    }
+  }
+}
