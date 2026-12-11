@@ -96,6 +96,7 @@
     "./plugins/figma-remote",
     "./plugins/firecrawl",
     "./plugins/fireflies",
+    "./plugins/fly",
     "./plugins/fullstory",
     "./plugins/gamma",
     "./plugins/gc-ai",
