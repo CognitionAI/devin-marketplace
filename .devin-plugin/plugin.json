@@ -128,6 +128,7 @@
     "./plugins/kpler",
     "./plugins/launchdarkly",
     "./plugins/linear",
+    "./plugins/logbrew",
     "./plugins/logrocket",
     "./plugins/lovable",
     "./plugins/lunarcrush",
