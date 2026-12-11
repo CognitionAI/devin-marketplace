@@ -168,6 +168,7 @@
     "./plugins/newrelic-remote",
     "./plugins/nothing-phone",
     "./plugins/notion",
+    "./plugins/octen",
     "./plugins/omni-analytics",
     "./plugins/orion",
     "./plugins/otter",
