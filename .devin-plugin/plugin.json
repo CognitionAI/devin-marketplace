@@ -8,6 +8,7 @@
     "./plugins/activecampaign",
     "./plugins/airtable",
     "./plugins/aiven",
+    "./plugins/all-ai-data-api",
     "./plugins/amplemarket",
     "./plugins/amplitude",
     "./plugins/angellist",
