@@ -161,6 +161,7 @@
     "./plugins/monte-carlo",
     "./plugins/motherduck",
     "./plugins/motion",
+    "./plugins/msg91",
     "./plugins/navan",
     "./plugins/neon",
     "./plugins/netlify",
