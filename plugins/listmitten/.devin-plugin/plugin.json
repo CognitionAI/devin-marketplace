@@ -1,0 +1,19 @@
+{
+  "name": "listmitten",
+  "displayName": "ListMitten",
+  "description": "Lists your AI agent keeps for you: packing lists, groceries, reading lists and checklists",
+  "shortDescription": "Lists your AI agent keeps for you",
+  "homepage": "https://listmitten.com",
+  "repository": "https://github.com/listmitten/listmitten-plugin",
+  "logo": "logo.svg",
+  "keywords": [
+    "Productivity"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/listmitten/listmitten-plugin.git",
+      "sha": "41e8cefa1d2b23f8c156445e5d43bd784a27de0e"
+    }
+  ]
+}
