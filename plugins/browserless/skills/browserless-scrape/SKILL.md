@@ -38,6 +38,17 @@ Useful options:
 - `onlyMainContent: true` drops navigation, footers and sidebars.
 - `waitFor` (milliseconds, up to 30000) waits for late-loading content.
 - `profile` replays a saved login (see `browserless-profiles`).
+- `includeTags` or `excludeTags` keep or drop parts of the page by CSS
+  selector, which helps when a long page would otherwise be cut off.
+- `actions` runs up to 20 read-only steps before the capture: `wait` (for
+  `milliseconds` or a `selector`), `scroll` (through the page or to a
+  `selector`) and `scrape` (an extra capture). Use them for infinite scroll
+  or content that loads late. Actions cannot click or type; use
+  `browserless-agent` for that.
+- `location: { country: "de" }` fetches the page from that country, for
+  localized prices or region-locked content. Proxy units apply.
+- `maxAge` (milliseconds, up to 48 hours) reuses a recent cached result for
+  the same URL and options, which saves units on repeat reads.
 
 ## Done when
 

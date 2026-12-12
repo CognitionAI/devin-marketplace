@@ -1,7 +1,7 @@
 {
   "name": "browserless",
   "displayName": "Browserless",
-  "description": "Run a cloud browser agent, scrape bot-protected pages, search, map, and crawl sites, and reuse saved logins with Browserless",
+  "description": "Run a cloud browser agent, scrape protected pages, search and crawl sites, run Lighthouse audits and Puppeteer code, and reuse saved logins with Browserless",
   "shortDescription": "Cloud browsers, scraping and automation",
   "homepage": "https://www.browserless.io",
   "repository": "https://github.com/browserless/browserless-mcp",
