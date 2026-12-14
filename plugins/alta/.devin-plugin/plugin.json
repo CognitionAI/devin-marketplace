@@ -1,0 +1,16 @@
+{
+  "name": "alta",
+  "displayName": "Alta",
+  "description": "Find prospects, build pitches from your ICP and launch outbound campaigns with Alta's go-to-market agents",
+  "shortDescription": "Prospecting and outbound campaigns",
+  "homepage": "https://www.altahq.com",
+  "logo": "logo.svg",
+  "keywords": [
+    "Customer & Sales"
+  ],
+  "mcpServers": {
+    "alta": {
+      "url": "https://api.altahq.com/mcp"
+    }
+  }
+}
