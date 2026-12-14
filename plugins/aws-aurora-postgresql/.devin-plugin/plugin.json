@@ -3,6 +3,14 @@
   "displayName": "Amazon Aurora PostgreSQL",
   "description": "Query Amazon Aurora PostgreSQL records with read-only access",
   "shortDescription": "Aurora PostgreSQL queries and management",
+  "setup": {
+    "notice": "Connects to Aurora PostgreSQL via the RDS Data API with read-only access by default.",
+    "steps": [
+      "Enable the RDS Data API on your Aurora PostgreSQL cluster",
+      "Store your database credentials in AWS Secrets Manager",
+      "Grant your IAM user or role rds-data:ExecuteStatement, rds-data:BatchExecuteStatement, secretsmanager:GetSecretValue, and rds:DescribeDBClusters permissions"
+    ]
+  },
   "homepage": "https://aws.amazon.com/rds/aurora/",
   "repository": "https://github.com/awslabs/mcp",
   "logo": "logo.svg",
@@ -11,37 +19,28 @@
   ],
   "mcpServers": {
     "aws-aurora-postgresql": {
-      "command": "docker",
+      "command": "uvx",
       "args": [
-        "run",
-        "-i",
-        "--rm",
-        "-e",
-        "AWS_ACCESS_KEY_ID",
-        "-e",
-        "AWS_SECRET_ACCESS_KEY",
-        "-e",
-        "AWS_REGION",
-        "awslabs/postgres-mcp-server:latest",
-        "--resource_arn",
+        "--exclude-newer",
+        "7 days",
+        "awslabs.postgres-mcp-server@1.2.5",
+        "--connection_method",
+        "RDS_API",
+        "--db_type",
+        "APG",
+        "--db_cluster_arn",
         "${AWS_RESOURCE_ARN}",
         "--secret_arn",
         "${AWS_SECRET_ARN}",
         "--database",
         "${AWS_DATABASE}",
         "--region",
-        "${AWS_DATABASE_REGION}",
-        "--readonly",
-        "True"
+        "${AWS_DATABASE_REGION}"
       ],
       "env": {
         "AWS_ACCESS_KEY_ID": "${AWS_ACCESS_KEY_ID}",
         "AWS_SECRET_ACCESS_KEY": "${AWS_SECRET_ACCESS_KEY}",
-        "AWS_REGION": "${AWS_REGION}",
-        "AWS_RESOURCE_ARN": "${AWS_RESOURCE_ARN}",
-        "AWS_SECRET_ARN": "${AWS_SECRET_ARN}",
-        "AWS_DATABASE": "${AWS_DATABASE}",
-        "AWS_DATABASE_REGION": "${AWS_DATABASE_REGION}"
+        "AWS_REGION": "${AWS_REGION}"
       }
     }
   }
