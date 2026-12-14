@@ -1,0 +1,19 @@
+{
+  "name": "readshore",
+  "displayName": "ReadShore",
+  "description": "Save articles, find them by topic or tag, and get an overview of your ReadShore library",
+  "shortDescription": "Your read-later library",
+  "setup": {
+    "notice": "A ReadShore account is required. Create one with Apple or Google sign-in in the ReadShore web app or iPhone app."
+  },
+  "homepage": "https://readshore.app/",
+  "repository": "https://github.com/flsteven87/readshore-mcp",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/flsteven87/readshore-mcp.git",
+      "path": "plugins/readshore",
+      "sha": "9ea2d5123f1305631314b554dd0cdbc51e004989"
+    }
+  ]
+}
