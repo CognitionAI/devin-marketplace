@@ -1,0 +1,16 @@
+{
+  "name": "edrone",
+  "displayName": "edrone",
+  "description": "Ask about your online store's revenue, campaigns, customers, products and orders in edrone",
+  "shortDescription": "Store marketing data and campaigns",
+  "homepage": "https://edrone.me",
+  "logo": "logo.png",
+  "keywords": [
+    "Customer & Sales"
+  ],
+  "mcpServers": {
+    "edrone": {
+      "url": "https://mcp.edrone.me/mcp"
+    }
+  }
+}
