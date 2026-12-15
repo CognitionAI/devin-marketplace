@@ -1,0 +1,20 @@
+{
+  "name": "since-dev",
+  "displayName": "Since.dev",
+  "description": "Check code before an upgrade or a new AI model id and get the exact line a change breaks, the date and the replacement",
+  "shortDescription": "What changed since your agent's training",
+  "setup": {
+    "notice": "A free Since.dev account covers lookups and checks. Fix pull requests on a private repository need the Pro plan with the Since.dev GitHub app connected."
+  },
+  "homepage": "https://since.dev",
+  "repository": "https://github.com/Since-dev/mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "since-dev": {
+      "url": "https://api.since.dev/mcp"
+    }
+  }
+}
