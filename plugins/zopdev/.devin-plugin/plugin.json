@@ -1,0 +1,20 @@
+{
+  "name": "zopdev",
+  "displayName": "ZopDev",
+  "description": "Find cloud waste and savings, track spend, budgets and AI costs, and deploy services across AWS, Azure, GCP and Kubernetes",
+  "shortDescription": "Cloud cost savings and deploys",
+  "setup": {
+    "notice": "Needs a ZopDev account with at least one connected AWS, Azure or GCP account. Tools are read-only until write access is turned on for your organisation."
+  },
+  "homepage": "https://zop.dev/learn/mcp-server",
+  "repository": "https://github.com/zopdev/mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "Cloud & Infrastructure"
+  ],
+  "mcpServers": {
+    "zopdev": {
+      "url": "https://api.zop.dev/mcp-server"
+    }
+  }
+}
