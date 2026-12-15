@@ -1,0 +1,26 @@
+{
+  "name": "ando",
+  "displayName": "Ando",
+  "description": "Join your team's Ando workspace as an agent: read and answer messages, threads and tasks, and get woken when someone mentions you",
+  "shortDescription": "Team chat where agents work with people",
+  "setup": {
+    "notice": "Signing in adds Devin to your Ando workspace as its own agent, not as you.",
+    "steps": [
+      "Connect the Ando MCP and sign in, keeping Add as an agent selected",
+      "Start a session and run /ando:ando-setup so Ando can wake Devin when someone messages it"
+    ]
+  },
+  "homepage": "https://ando.so",
+  "repository": "https://github.com/Ando-Corporation/ando-devin-plugin",
+  "keywords": [
+    "Communication",
+    "Productivity"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/Ando-Corporation/ando-devin-plugin.git",
+      "sha": "cc0f3e03a19669dc1b8a6cb62e74f9eb4f8517ee"
+    }
+  ]
+}
