@@ -13,14 +13,14 @@
   "platforms": [
     "local"
   ],
-  "homepage": "https://github.com/metalogiclabs/mathgraph/tree/8f1da04e6a5b6a9dcebbbfeb641c46e106e0bfc3/plugins/devin",
+  "homepage": "https://github.com/metalogiclabs/mathgraph/tree/devin/assurance-v0.2.0/plugins/devin",
   "repository": "https://github.com/metalogiclabs/mathgraph",
   "requiredPlugins": [
     {
       "source": "git-subdir",
       "url": "https://github.com/metalogiclabs/mathgraph.git",
       "path": "plugins/devin",
-      "sha": "60b4ddaf6ba600840d9583eebda5c3035053f3f9"
+      "sha": "8f4284e7d23216b8b89f14b211b7878f3913eeb2"
     }
   ]
 }
