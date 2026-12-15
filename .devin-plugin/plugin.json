@@ -84,6 +84,8 @@
     "./plugins/devin-vuln-fixes",
     "./plugins/dockerhub",
     "./plugins/doordash",
+    "./plugins/dveracity",
+    "./plugins/dveracity-api-key",
     "./plugins/dynatrace",
     "./plugins/elastic",
     "./plugins/elasticsearch",

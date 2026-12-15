@@ -1,0 +1,19 @@
+{
+  "name": "dveracity",
+  "displayName": "dVeracity",
+  "description": "Validate emissions payloads against Open Footprint, check unit coherence, and evaluate regulatory compliance",
+  "shortDescription": "Emissions and regulatory data checks",
+  "setup": {
+    "notice": "Model, entity, sector, and unit lookups are free with a dVeracity account; payload validation uses credits and regulatory evaluation requires a VaaS plan. Results record deterministic schema and policy checks, not accredited third-party assurance."
+  },
+  "homepage": "https://dveracity.com/docs/devin",
+  "repository": "https://github.com/d-veracity/devin-plugin",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/d-veracity/devin-plugin.git",
+      "path": "plugins/dveracity",
+      "sha": "6d834a0dc0254b520d4288fd50d22ff4f05e0e28"
+    }
+  ]
+}
