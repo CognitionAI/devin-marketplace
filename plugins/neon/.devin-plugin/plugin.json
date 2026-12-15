@@ -1,17 +1,21 @@
 {
   "name": "neon",
   "displayName": "Neon",
-  "description": "Manage Neon Postgres projects and branches, run SQL and safe schema migrations, manage compute endpoints, and provision Neon Auth",
-  "shortDescription": "PostgreSQL branches and queries",
-  "homepage": "https://neon.tech",
-  "repository": "https://github.com/neondatabase-labs/mcp-server-neon",
+  "description": "Manage your Neon backend with the Neon agent skills and the Neon MCP Server: Lakebase Postgres, Managed Better Auth, Realtime, Object Storage, Functions, the Data API, and AI Gateway",
+  "shortDescription": "Databricks' Neon backend platform",
+  "homepage": "https://neon.com",
+  "repository": "https://github.com/neondatabase/agent-skills",
   "logo": "logo.svg",
   "keywords": [
+    "Cloud & Infrastructure",
     "Databases"
   ],
-  "mcpServers": {
-    "neon": {
-      "url": "https://mcp.neon.tech/mcp"
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/neondatabase/agent-skills.git",
+      "path": "plugins/neon-postgres",
+      "sha": "5ed0daff794fe892366f7c1dc34b8202341ffb5a"
     }
-  }
+  ]
 }
