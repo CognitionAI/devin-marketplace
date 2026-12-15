@@ -1,0 +1,20 @@
+{
+  "name": "antenna",
+  "displayName": "Antenna",
+  "description": "Explore AI adoption, rank contributor spend, and track engineering activity using Antenna data",
+  "shortDescription": "AI spend and engineering productivity",
+  "setup": {
+    "notice": "If you belong to more than one Antenna enterprise, you choose one when you approve access. Reconnect to switch enterprises."
+  },
+  "homepage": "https://antenna.dev",
+  "repository": "https://github.com/swdotcom/antenna-agent-plugins",
+  "logo": "logo.svg",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/swdotcom/antenna-agent-plugins.git",
+      "path": "plugins/devin",
+      "sha": "f804c343bb662a2fbb7b4e96ce87854050a80fd4"
+    }
+  ]
+}
