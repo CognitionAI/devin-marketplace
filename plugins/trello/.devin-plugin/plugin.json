@@ -1,0 +1,16 @@
+{
+  "name": "trello",
+  "displayName": "Trello",
+  "description": "Manage Trello boards, lists, cards, and checklists, and search across your workspace",
+  "shortDescription": "Boards, lists and cards",
+  "homepage": "https://trello.com",
+  "logo": "logo.png",
+  "keywords": [
+    "Productivity"
+  ],
+  "mcpServers": {
+    "trello": {
+      "url": "https://mcp.trello.com/v1"
+    }
+  }
+}
