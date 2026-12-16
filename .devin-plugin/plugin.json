@@ -212,6 +212,7 @@
     "./plugins/snowflake",
     "./plugins/snowflake-cortex-code",
     "./plugins/sonarqube",
+    "./plugins/spacefast",
     "./plugins/splunk",
     "./plugins/sqlite",
     "./plugins/square",
