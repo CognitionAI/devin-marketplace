@@ -200,6 +200,7 @@
     "./plugins/ref-tools",
     "./plugins/replicate",
     "./plugins/resend",
+    "./plugins/revenuecat",
     "./plugins/rootly",
     "./plugins/salesforce-development",
     "./plugins/sanity",

@@ -1,0 +1,17 @@
+{
+  "name": "revenuecat",
+  "displayName": "RevenueCat",
+  "description": "Configure RevenueCat projects, apps, products, entitlements, and offerings for in-app purchases and subscriptions",
+  "shortDescription": "In-app purchases and subscriptions",
+  "homepage": "https://www.revenuecat.com",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools",
+    "Finance"
+  ],
+  "mcpServers": {
+    "revenuecat": {
+      "url": "https://mcp.revenuecat.ai/mcp"
+    }
+  }
+}
