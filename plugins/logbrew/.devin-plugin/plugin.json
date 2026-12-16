@@ -1,0 +1,16 @@
+{
+  "name": "logbrew",
+  "displayName": "LogBrew",
+  "description": "Find what broke in production from errors, logs, traces, and affected users, then resolve or assign the issue",
+  "shortDescription": "Error monitoring, logs and APM",
+  "homepage": "https://logbrew.co",
+  "logo": "logo.svg",
+  "keywords": [
+    "Monitoring & Analytics"
+  ],
+  "mcpServers": {
+    "logbrew": {
+      "url": "https://logbrew.co/mcp"
+    }
+  }
+}
