@@ -1,0 +1,20 @@
+{
+  "name": "graphify",
+  "displayName": "Graphify",
+  "description": "Search your indexed code, trace callers and dependencies, check change impact, and recall team repo memory",
+  "shortDescription": "Code knowledge graph and repo memory",
+  "setup": {
+    "notice": "Needs a Graphify account with at least one repository connected and fully indexed."
+  },
+  "homepage": "https://graphify.com",
+  "repository": "https://github.com/Graphify-Labs/graphify-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "graphify": {
+      "url": "https://api.graphify.com/mcp"
+    }
+  }
+}

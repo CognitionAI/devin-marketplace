@@ -110,6 +110,7 @@
     "./plugins/grafana",
     "./plugins/grafana-remote",
     "./plugins/granola",
+    "./plugins/graphify",
     "./plugins/graphos-tools",
     "./plugins/heroku",
     "./plugins/hex",
