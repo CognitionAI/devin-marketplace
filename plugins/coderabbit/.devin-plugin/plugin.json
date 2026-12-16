@@ -1,0 +1,24 @@
+{
+  "name": "coderabbit",
+  "displayName": "CodeRabbit",
+  "description": "Run CodeRabbit code reviews and read review findings, account and usage data through CodeRabbit's hosted MCP server",
+  "shortDescription": "AI code reviews and findings",
+  "homepage": "https://www.coderabbit.ai",
+  "repository": "https://github.com/coderabbitai/skills",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "coderabbit": {
+      "url": "https://mcp.coderabbit.ai/",
+      "oauthScopes": [
+        "connection",
+        "account:read",
+        "usage:read",
+        "pull_requests:read",
+        "review"
+      ]
+    }
+  }
+}
