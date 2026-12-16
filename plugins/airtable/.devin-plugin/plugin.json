@@ -11,7 +11,7 @@
   ],
   "mcpServers": {
     "airtable": {
-      "url": "https://mcp.airtable.com"
+      "url": "https://mcp.airtable.com/mcp"
     }
   }
 }
