@@ -1,0 +1,15 @@
+{
+  "name": "easygerber",
+  "displayName": "EasyGerber",
+  "description": "AI PCB design, layout, and routing",
+  "shortDescription": "AI PCB design, layout, and routing",
+  "homepage": "https://easygerber.com/agents",
+  "repository": "https://github.com/EasyGerber/easygerber-agent-plugin",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/EasyGerber/easygerber-agent-plugin.git",
+      "sha": "3b428b41ebfb4758541dae8e720c45dd55a3c7cb"
+    }
+  ]
+}
