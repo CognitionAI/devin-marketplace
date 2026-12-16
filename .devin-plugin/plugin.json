@@ -135,6 +135,7 @@
     "./plugins/mapbox",
     "./plugins/mapbox-devkit",
     "./plugins/mapbox-docs",
+    "./plugins/mathgraph-assurance",
     "./plugins/meltwater",
     "./plugins/mem",
     "./plugins/menta",
