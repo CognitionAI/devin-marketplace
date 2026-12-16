@@ -1,0 +1,16 @@
+{
+  "name": "chatway",
+  "displayName": "Chatway",
+  "description": "Triage live chat, WhatsApp, Messenger, Instagram and email conversations, then reply, assign and resolve them",
+  "shortDescription": "Live chat inbox and support replies",
+  "homepage": "https://chatway.app",
+  "repository": "https://github.com/Chatway-app/chatway-mcp-server",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/Chatway-app/chatway-mcp-server.git",
+      "path": "devin",
+      "sha": "66668f48ac539e0a87ef130e74188031b8e3b976"
+    }
+  ]
+}
