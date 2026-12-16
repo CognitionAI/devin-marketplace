@@ -1,0 +1,18 @@
+Datadog Claude Code Plugin
+Copyright 2026-present Datadog, Inc.
+
+This product includes software developed at Datadog (https://www.datadoghq.com/).
+
+`skills/datadog-app/` in this plugin is taken from Datadog's official Claude
+Code plugin, as listed in anthropics/claude-plugins-official, licensed under
+the Apache License, Version 2.0 (see `LICENSE`):
+
+  Repository: https://github.com/datadog-labs/claude-code-plugin
+  Commit:     a1603119c813f528b2d925a0ccadd73bf930550b (plugin version 0.7.19)
+  Paths:      skills/datadog-app/  copied unmodified
+
+The plugin's other skills (ddconfig, ddsetup, ddtoolsets, ddviz,
+visualizations) configure Claude Code or render inside it and are not included.
+
+The rest of this plugin (`.devin-plugin/plugin.json`, `logo.svg`) is
+maintained in this repository.

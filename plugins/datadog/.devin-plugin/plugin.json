@@ -1,7 +1,7 @@
 {
   "name": "datadog",
   "displayName": "Datadog (API key)",
-  "description": "Investigate Datadog logs, metrics, traces, hosts, and incidents, and manage monitors and dashboards",
+  "description": "Investigate Datadog logs, metrics, traces, hosts, and incidents, manage monitors and dashboards, and scaffold new Datadog Apps",
   "shortDescription": "Monitoring, metrics, logs and traces",
   "homepage": "https://www.datadoghq.com/",
   "logo": "logo.svg",
