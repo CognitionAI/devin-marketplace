@@ -1,0 +1,22 @@
+{
+  "name": "haryai",
+  "displayName": "HaryAI",
+  "description": "Make images and videos and run chat models below their official prices, with a quote before anything is spent",
+  "shortDescription": "Cheaper images, video and chat models",
+  "setup": {
+    "notice": "Uses your own HaryAI API key and balance, read from a Devin secret named HARYAI_KEY.",
+    "steps": [
+      "Create a key on your HaryAI account page",
+      "Add it in Devin as a secret named HARYAI_KEY"
+    ]
+  },
+  "homepage": "https://haryai.com",
+  "repository": "https://github.com/haryai-com/plugins",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/haryai-com/plugins.git",
+      "sha": "62847435c5aac99b22f8996389dba7c7047ac06a"
+    }
+  ]
+}
