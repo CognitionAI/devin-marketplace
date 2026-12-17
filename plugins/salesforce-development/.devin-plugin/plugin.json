@@ -1,0 +1,16 @@
+{
+  "name": "salesforce-development",
+  "displayName": "Salesforce Development",
+  "description": "Build Salesforce apps and agents using these core building blocks: metadata, Apex, deploy/retrieve, security, reporting, and generated installed-versus-available capability discovery.",
+  "shortDescription": "Salesforce metadata, Apex and deploys",
+  "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development",
+  "repository": "https://github.com/forcedotcom/sf-skills",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/forcedotcom/sf-skills.git",
+      "path": "plugins/builder/salesforce-development",
+      "sha": "d1bc26df9827fdc0a4d50ef474b0c8798ae7bac2"
+    }
+  ]
+}
