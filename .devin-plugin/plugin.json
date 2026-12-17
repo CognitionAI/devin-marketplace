@@ -186,6 +186,7 @@
     "./plugins/playwright",
     "./plugins/posthog",
     "./plugins/postman",
+    "./plugins/prattle",
     "./plugins/prisma",
     "./plugins/profound",
     "./plugins/pulumi",
