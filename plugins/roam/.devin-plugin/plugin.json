@@ -1,0 +1,23 @@
+{
+  "name": "roam",
+  "displayName": "Roam Virtual Office",
+  "description": "Search Roam meeting transcripts and chats, post messages, check calendars, and build bots and webhooks on the Roam API",
+  "shortDescription": "Meeting transcripts, chat and calendar",
+  "setup": {
+    "notice": "Roam workspaces approve AI assistant connections by default, so a new connection waits until a Roam admin approves it in the AInbox under AI Assistants."
+  },
+  "homepage": "https://developer.ro.am/docs/integrations/mcp",
+  "repository": "https://github.com/WonderInventions/roam-plugins",
+  "logo": "logo.svg",
+  "keywords": [
+    "Productivity",
+    "Communication"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/WonderInventions/roam-plugins.git",
+      "sha": "2dde5f56d5c567a2dc5e4aad6ef3515dbeb1f431"
+    }
+  ]
+}
