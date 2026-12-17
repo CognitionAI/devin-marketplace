@@ -1,0 +1,46 @@
+{
+  "name": "oriane",
+  "displayName": "Oriane",
+  "description": "Find posts, reels, shorts and creators across Instagram, TikTok and YouTube by what is said, written and shown on screen",
+  "shortDescription": "Search Instagram, TikTok and YouTube",
+  "setup": {
+    "notice": "Oriane is a paid service billed in credits. The get_wallet_pricing tool returns the current rates of your workspace.",
+    "steps": [
+      "Sign up at https://app.oriane.xyz/signup?utm_source=devin&utm_medium=distribution.",
+      "Create an API key at https://app.oriane.xyz/billing/subscription?tab=api&utm_source=devin&utm_medium=distribution."
+    ]
+  },
+  "homepage": "https://www.oriane.xyz",
+  "keywords": [
+    "oriane",
+    "social media",
+    "social listening",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "reels",
+    "shorts",
+    "influencer marketing",
+    "influencer search",
+    "creator discovery",
+    "brand monitoring",
+    "brand safety",
+    "sentiment analysis",
+    "video search",
+    "visual search",
+    "transcript search",
+    "hashtag tracking",
+    "trend analysis",
+    "competitive intelligence",
+    "marketing analytics",
+    "mcp"
+  ],
+  "repository": "https://github.com/oriane-xyz/agent-kit",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/oriane-xyz/agent-kit.git",
+      "sha": "1b6df78e3b23ea814f01f04d102d3386069464d9"
+    }
+  ]
+}
