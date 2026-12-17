@@ -1,0 +1,27 @@
+{
+  "name": "kling-ai",
+  "displayName": "Kling AI",
+  "description": "Generate and edit images, create videos, and produce audio using your Kling AI account",
+  "shortDescription": "AI image, video and audio generation",
+  "setup": {
+    "notice": "Requires a Kling AI Global account at kling.ai. Generations use your account credits."
+  },
+  "homepage": "https://kling.ai/app/mcp/guide",
+  "keywords": [
+    "Design & Creative",
+    "kling",
+    "kling-ai",
+    "video-generation",
+    "image-generation",
+    "audio-generation"
+  ],
+  "repository": "https://github.com/klingai-tech/claude-plugin",
+  "logo": "logo.png",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/klingai-tech/claude-plugin.git",
+      "sha": "0ea47201be1d7352518b1c8aeccb968d95c8e6d9"
+    }
+  ]
+}
