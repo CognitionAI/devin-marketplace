@@ -1,0 +1,20 @@
+{
+  "name": "nophish",
+  "displayName": "nophi.sh",
+  "description": "Run phishing simulations, read results and security scores, assign training, and check email domains and headers",
+  "shortDescription": "Phishing simulations and training",
+  "setup": {
+    "notice": "Account tools need a nophi.sh account (14-day free trial, no card). The public tools work without one."
+  },
+  "homepage": "https://nophi.sh/en/ai-agents",
+  "repository": "https://github.com/nophi-sh/nophish-mcp",
+  "logo": "logo.png",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/nophi-sh/nophish-mcp.git",
+      "path": "devin",
+      "sha": "1394701e43fade49ce888219b6a2bf3b5f5c2a50"
+    }
+  ]
+}
