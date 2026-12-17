@@ -1,0 +1,17 @@
+{
+  "name": "cuckoo",
+  "displayName": "Cuckoo",
+  "description": "Search Cuckoo meetings and trace decisions back to the original conversation with timestamped transcripts and translations",
+  "shortDescription": "Multilingual meeting transcripts",
+  "homepage": "https://www.cuckoo.so",
+  "logo": "logo.png",
+  "keywords": [
+    "Productivity",
+    "Communication"
+  ],
+  "mcpServers": {
+    "cuckoo": {
+      "url": "https://mcp.cuckoo.so/mcp"
+    }
+  }
+}
