@@ -1,0 +1,17 @@
+{
+  "name": "apicontext",
+  "displayName": "APIContext",
+  "description": "Check API and workflow health from outside your network, compare results by location, and verify recovery",
+  "shortDescription": "Outside-in API monitoring results",
+  "homepage": "https://www.apicontext.com",
+  "repository": "https://github.com/APImetrics/apicontext-mcp-remote-server",
+  "logo": "logo.png",
+  "keywords": [
+    "Monitoring & Analytics"
+  ],
+  "mcpServers": {
+    "apicontext": {
+      "url": "https://mcp.apicontext.com/mcp"
+    }
+  }
+}
