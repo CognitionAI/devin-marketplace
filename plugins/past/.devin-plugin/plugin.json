@@ -1,0 +1,25 @@
+{
+  "name": "past",
+  "displayName": "past.dev",
+  "description": "Turn Devin sessions into long-term memory, and get earlier decisions and their reasons recalled beside every prompt",
+  "shortDescription": "Long-term memory for coding sessions",
+  "setup": {
+    "notice": "Needs Node 16 or later. Store credentials in Devin Secrets, not in chat. Run /past:connect without credential values in each new cloud session to use the saved secrets.",
+    "steps": [
+      "Create a project API key in the past.dev console, under Build › API keys",
+      "In Settings → Resources → Secrets, add Key-value secrets PAST_API_KEY (project API key) and PAST_IDENTITY (your email or id); use Personal scope for your own sessions",
+      "Start a session and run /past:connect with no arguments; let Devin bind the saved secrets to the connect command",
+      "Run /past:status to check the connection"
+    ]
+  },
+  "homepage": "https://past.dev",
+  "repository": "https://github.com/pastdotdev/devin-plugin",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/pastdotdev/devin-plugin.git",
+      "path": "plugins/past",
+      "sha": "7d5db1dbccb733a75b1da8b71c24e177ff213b79"
+    }
+  ]
+}
