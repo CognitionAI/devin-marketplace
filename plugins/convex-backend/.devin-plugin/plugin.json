@@ -1,0 +1,20 @@
+{
+  "name": "convex-backend",
+  "displayName": "Convex",
+  "description": "Build and inspect Convex backends with skills, code review subagents, lint hooks and an MCP server for your deployment",
+  "shortDescription": "Reactive backend and database",
+  "homepage": "https://convex.dev",
+  "repository": "https://github.com/convex/convex-backend-skill",
+  "logo": "logo.png",
+  "keywords": [
+    "Cloud & Infrastructure",
+    "Databases"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/convex/convex-backend-skill.git",
+      "sha": "0d9e438dfee81bef398fd6cb1d94b8a50eccb082"
+    }
+  ]
+}
