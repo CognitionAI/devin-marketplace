@@ -1,0 +1,20 @@
+{
+  "name": "cuckoo",
+  "displayName": "Cuckoo",
+  "description": "Find Cuckoo meetings, read saved summaries and translations, and trace decisions back to the conversation",
+  "shortDescription": "Live translations & summaries",
+  "setup": {
+    "notice": "Requires an existing paid Cuckoo plan."
+  },
+  "homepage": "https://www.cuckoo.so",
+  "logo": "logo.png",
+  "keywords": [
+    "Productivity",
+    "Communication"
+  ],
+  "mcpServers": {
+    "cuckoo": {
+      "url": "https://mcp.cuckoo.so/mcp"
+    }
+  }
+}
