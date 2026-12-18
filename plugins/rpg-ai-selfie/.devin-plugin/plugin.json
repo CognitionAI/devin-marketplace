@@ -1,0 +1,22 @@
+{
+  "name": "rpg-ai-selfie",
+  "displayName": "RPG AI Selfie",
+  "description": "Browse fantasy character presets, manage selfie pools, and generate RPG portraits over OAuth",
+  "shortDescription": "Face-locked RPG portraits",
+  "homepage": "https://rpgaiselfie.com",
+  "repository": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "rpg-ai-selfie",
+    "fantasy-portraits",
+    "character-art",
+    "rpg"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp.git",
+      "sha": "ead182cb1162e54534e6fe4bc0f0f583cdf6be16"
+    }
+  ]
+}

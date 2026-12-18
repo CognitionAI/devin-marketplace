@@ -206,6 +206,7 @@
     "./plugins/replicate",
     "./plugins/resend",
     "./plugins/rootly",
+    "./plugins/rpg-ai-selfie",
     "./plugins/salesforce-development",
     "./plugins/sanity",
     "./plugins/sazabi",
