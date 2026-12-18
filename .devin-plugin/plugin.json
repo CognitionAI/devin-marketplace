@@ -113,6 +113,7 @@
     "./plugins/granola",
     "./plugins/graphos-tools",
     "./plugins/gridrocket",
+    "./plugins/gridrocket-relay",
     "./plugins/heroku",
     "./plugins/hex",
     "./plugins/higgsfield",
