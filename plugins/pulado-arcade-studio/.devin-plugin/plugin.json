@@ -1,0 +1,22 @@
+{
+  "name": "pulado-arcade-studio",
+  "displayName": "Pulado Arcade Studio",
+  "description": "Design, mod, play-test, and publish HTML5 browser arcade games with Pulado Arcade Studio",
+  "shortDescription": "Build HTML5 browser games",
+  "homepage": "https://www.pulado.com",
+  "repository": "https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "pulado",
+    "html5-games",
+    "arcade-studio",
+    "game-dev"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp.git",
+      "sha": "6fabce4465a4e90f16ff8bd62b964394a63a15dc"
+    }
+  ]
+}

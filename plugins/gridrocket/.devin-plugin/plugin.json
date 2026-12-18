@@ -1,0 +1,22 @@
+{
+  "name": "gridrocket",
+  "displayName": "GridRocket",
+  "description": "Browse server plans, inspect health checks, and manage cloud AI agent servers on GridRocket",
+  "shortDescription": "Cloud AI agent server hosting",
+  "homepage": "https://gridrocket.dev",
+  "repository": "https://github.com/PeacekeeperMCP/gridrocket-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "gridrocket",
+    "cloud-agents",
+    "server-hosting",
+    "openclaw"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/PeacekeeperMCP/gridrocket-mcp.git",
+      "sha": "b8f275fa40b16698504dfab2166d7e4f3b4d69d1"
+    }
+  ]
+}

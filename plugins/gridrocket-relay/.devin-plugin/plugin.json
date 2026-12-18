@@ -1,0 +1,22 @@
+{
+  "name": "gridrocket-relay",
+  "displayName": "GridRocket Relay",
+  "description": "Inspect paired Windows Delphi and Free Pascal compilers, upload sources, and run remote builds",
+  "shortDescription": "Remote Delphi & Pascal builds",
+  "homepage": "https://gridrocket.dev/relay",
+  "repository": "https://github.com/PeacekeeperMCP/gridrocket-relay-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "gridrocket-relay",
+    "delphi",
+    "free-pascal",
+    "remote-compiler"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/PeacekeeperMCP/gridrocket-relay-mcp.git",
+      "sha": "d1db13a6807196a7f3ae1395186f3394635aecd7"
+    }
+  ]
+}
