@@ -124,6 +124,7 @@
     "./plugins/incident-io",
     "./plugins/interactive-brokers",
     "./plugins/intercom",
+    "./plugins/ion7",
     "./plugins/jam",
     "./plugins/jotform",
     "./plugins/juicebox",

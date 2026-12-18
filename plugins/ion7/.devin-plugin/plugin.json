@@ -1,0 +1,22 @@
+{
+  "name": "ion7",
+  "displayName": "ion7",
+  "description": "Build, preview, and deploy full-stack Object Pascal and PHP web apps via ion7 OAuth MCP",
+  "shortDescription": "Build Pascal & PHP web apps",
+  "homepage": "https://ion7.com",
+  "repository": "https://github.com/PeacekeeperMCP/ion7-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "ion7",
+    "object-pascal",
+    "free-pascal",
+    "php-htmx"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/PeacekeeperMCP/ion7-mcp.git",
+      "sha": "cd0f244a937db7d0baa24be86d819bcd9cf0d6e0"
+    }
+  ]
+}
