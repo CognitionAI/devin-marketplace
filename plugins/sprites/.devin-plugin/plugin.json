@@ -1,0 +1,20 @@
+{
+  "name": "sprites",
+  "displayName": "Sprites",
+  "description": "Make ads, video included, and run campaigns on Google, Meta, Microsoft, LinkedIn, TikTok and Reddit, with every change waiting for your approval",
+  "shortDescription": "AI ads agent for every major ad platform",
+  "setup": {
+    "notice": "Needs a Sprites account (7-day trial). Connect your ad accounts in Sprites before asking Devin to run or change campaigns."
+  },
+  "homepage": "https://www.sprites.ai/mcp",
+  "repository": "https://github.com/sprites-ai/ads-mcp-servers",
+  "logo": "logo.png",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/sprites-ai/ads-mcp-servers.git",
+      "path": "devin",
+      "sha": "3b99cf2c3d7301ca24d10c61c904577beee3c93d"
+    }
+  ]
+}

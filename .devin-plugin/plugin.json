@@ -213,6 +213,7 @@
     "./plugins/snowflake-cortex-code",
     "./plugins/sonarqube",
     "./plugins/splunk",
+    "./plugins/sprites",
     "./plugins/sqlite",
     "./plugins/square",
     "./plugins/statsig",
