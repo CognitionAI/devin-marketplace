@@ -74,6 +74,7 @@
     "./plugins/craft",
     "./plugins/crossmint",
     "./plugins/customer-io",
+    "./plugins/cyberstory-ai",
     "./plugins/daloopa",
     "./plugins/databricks",
     "./plugins/datadog",

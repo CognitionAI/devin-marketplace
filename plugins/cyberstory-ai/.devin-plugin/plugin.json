@@ -1,0 +1,22 @@
+{
+  "name": "cyberstory-ai",
+  "displayName": "CyberStory AI",
+  "description": "Browse, draft, revise, and submit interactive CyberStory AI fiction via remote OAuth MCP",
+  "shortDescription": "Interactive AI story authoring",
+  "homepage": "https://cyberstory.ai",
+  "repository": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "cyberstory-ai",
+    "interactive-fiction",
+    "story-authoring",
+    "creative-writing"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/PeacekeeperMCP/cyberstory-ai-mcp.git",
+      "sha": "dea48309c37c117e96218cde9f81469b806bff8d"
+    }
+  ]
+}
