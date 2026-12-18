@@ -192,6 +192,7 @@
     "./plugins/postman",
     "./plugins/prisma",
     "./plugins/profound",
+    "./plugins/pulado-arcade-studio",
     "./plugins/pulumi",
     "./plugins/pylon",
     "./plugins/qt-docs",
