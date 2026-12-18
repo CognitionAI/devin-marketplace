@@ -233,6 +233,7 @@
     "./plugins/tavily",
     "./plugins/todoist",
     "./plugins/trellis",
+    "./plugins/tunesizzle",
     "./plugins/twilio-docs",
     "./plugins/unleash",
     "./plugins/val-town",

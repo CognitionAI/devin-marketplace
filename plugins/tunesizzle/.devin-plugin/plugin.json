@@ -1,0 +1,22 @@
+{
+  "name": "tunesizzle",
+  "displayName": "TuneSizzle",
+  "description": "Search public tracks, inspect lyrics, and generate AI songs and music videos with TuneSizzle",
+  "shortDescription": "AI songs and music videos",
+  "homepage": "https://tunesizzle.com",
+  "repository": "https://github.com/PeacekeeperMCP/tunesizzle-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "tunesizzle",
+    "ai-music",
+    "song-generation",
+    "music-video"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/PeacekeeperMCP/tunesizzle-mcp.git",
+      "sha": "d07a5e89b30fa6822dc2de5b495aa696fc712b1f"
+    }
+  ]
+}
