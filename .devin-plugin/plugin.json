@@ -39,6 +39,7 @@
     "./plugins/browserless",
     "./plugins/buildkite",
     "./plugins/calendly",
+    "./plugins/candor",
     "./plugins/canva",
     "./plugins/cdata-connect-ai",
     "./plugins/cello",
