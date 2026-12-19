@@ -1,0 +1,17 @@
+{
+  "name": "noland-context-capsules",
+  "displayName": "Noland Context Capsules",
+  "description": "Search and preview verified reference data packs and run pre-coding API and SDK trap checks",
+  "shortDescription": "Verified reference data packs",
+  "homepage": "https://capsules.nolandsoftwarellc.com",
+  "repository": "https://github.com/brendancribbs/noland-capsules-plugins",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "noland-context-capsules": {
+      "url": "https://capsules.nolandsoftwarellc.com/mcp"
+    }
+  }
+}
