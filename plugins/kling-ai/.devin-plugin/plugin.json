@@ -1,7 +1,7 @@
 {
   "name": "kling-ai",
   "displayName": "Kling AI",
-  "description": "Generate and edit images, create videos, and produce audio using your Kling AI account",
+  "description": "Generate 3-45s videos with Kling 4.5 Preview (480p Draft-to-1080p), Kling 4.0 Omni-Ref, Kling Image 4.0, Kling Audio 1.0, Motion Control, and Elements using your Kling AI account",
   "shortDescription": "AI image, video and audio generation",
   "setup": {
     "notice": "Requires a Kling AI Global account at kling.ai. Generations use your account credits."
@@ -21,7 +21,7 @@
     {
       "source": "url",
       "url": "https://github.com/klingai-tech/claude-plugin.git",
-      "sha": "0ea47201be1d7352518b1c8aeccb968d95c8e6d9"
+      "sha": "a67e0dcd3706194102b01323cedc8777d2e8c432"
     }
   ]
 }
