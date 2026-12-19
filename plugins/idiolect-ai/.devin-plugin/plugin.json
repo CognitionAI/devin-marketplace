@@ -1,0 +1,15 @@
+{
+  "name": "idiolect-ai",
+  "displayName": "Idiolect AI",
+  "description": "Write and revise emails, messages, posts, replies, and docs with your Idiolect AI Writing Profile",
+  "shortDescription": "Writing in your own voice",
+  "homepage": "https://idiolect.app",
+  "repository": "https://github.com/idiolect-ai/idiolect-mcp",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/idiolect-ai/idiolect-mcp.git",
+      "sha": "48b892eff27142bde329079f0af255d4d20b322f"
+    }
+  ]
+}
