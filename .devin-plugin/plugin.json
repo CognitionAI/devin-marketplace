@@ -126,6 +126,7 @@
     "./plugins/juicebox",
     "./plugins/klaviyo",
     "./plugins/kling-ai",
+    "./plugins/kling-ai-cn",
     "./plugins/kpler",
     "./plugins/launchdarkly",
     "./plugins/linear",
