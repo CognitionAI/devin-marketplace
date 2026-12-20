@@ -1,0 +1,19 @@
+{
+  "name": "fly",
+  "displayName": "Fly.io",
+  "description": "Manage Machines, volumes, and secrets in your Fly apps, query Managed Postgres, and run code in Sprites sandboxes",
+  "shortDescription": "Fly apps, Machines, Postgres and Sprites",
+  "setup": {
+    "notice": "Sign-in asks which permissions, existing Fly apps, and Sprites organization to grant, and Devin sees only the tools you approve. Fly MCP works with existing apps; it does not create or deploy them."
+  },
+  "homepage": "https://mcp.fly.io",
+  "logo": "logo.png",
+  "keywords": [
+    "Cloud & Infrastructure"
+  ],
+  "mcpServers": {
+    "fly": {
+      "url": "https://mcp.fly.io"
+    }
+  }
+}
