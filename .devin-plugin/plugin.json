@@ -171,6 +171,7 @@
     "./plugins/omni-analytics",
     "./plugins/orion",
     "./plugins/otter",
+    "./plugins/pageree",
     "./plugins/paper",
     "./plugins/parallel",
     "./plugins/paypal",

@@ -1,0 +1,21 @@
+{
+  "name": "pageree",
+  "displayName": "Pageree",
+  "description": "Create and publish pages, forms, quizzes, presentations, narrated demos and short courses from chat, then improve them with analytics by section, scene or lesson",
+  "shortDescription": "Pages, forms, demos and courses",
+  "setup": {
+    "notice": "Requires a Pageree account (a limited free plan is available)."
+  },
+  "homepage": "https://pageree.com",
+  "repository": "https://github.com/Pageree/mcp-server",
+  "logo": "logo.svg",
+  "keywords": [
+    "Customer & Sales",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "pageree": {
+      "url": "https://mcp.pageree.com/"
+    }
+  }
+}
