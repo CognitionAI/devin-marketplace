@@ -1,0 +1,17 @@
+{
+  "name": "kite",
+  "displayName": "Kite",
+  "description": "Create and edit real frames, text, components and auto layout in Kite files your team edits live, then copy frames as HTML, React or Tailwind",
+  "shortDescription": "Design canvas for teams and AI agents",
+  "homepage": "https://kite.new",
+  "repository": "https://github.com/kitedotnew/kite-agent-plugins",
+  "logo": "logo.png",
+  "keywords": [
+    "Design & Creative"
+  ],
+  "mcpServers": {
+    "kite": {
+      "url": "https://kite.new/api/mcp"
+    }
+  }
+}
