@@ -1,0 +1,19 @@
+{
+  "name": "prosode",
+  "displayName": "Prosode",
+  "description": "Create private writing-voice models trained on 20-200 real writing samples, and draft or revise text in your own voice",
+  "shortDescription": "Private writing-voice models & drafting",
+  "homepage": "https://prosode.dev",
+  "repository": "https://github.com/jordan-gibbs/prosode",
+  "logo": "logo.svg",
+  "keywords": [
+    "AI & Machine Learning",
+    "Communication",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "prosode": {
+      "url": "https://prosode.dev/v1/mcp"
+    }
+  }
+}
