@@ -1,0 +1,23 @@
+{
+  "name": "anchor-cloud-browser",
+  "displayName": "Anchor Cloud Browser",
+  "description": "Run web tasks, automate repeatable workflows, and manage configurable cloud browser sessions with Anchor Browser",
+  "shortDescription": "Cloud browsers and web automation",
+  "setup": {
+    "steps": ["Create an Anchor API key at https://app.anchorbrowser.io/api-keys."]
+  },
+  "homepage": "https://anchorbrowser.io",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "anchor-cloud-browser": {
+      "url": "https://api.anchorbrowser.io/v1/mcp",
+      "headers": {
+        "anchor-api-key": "${ANCHORBROWSER_API_KEY}"
+      }
+    }
+  }
+}
