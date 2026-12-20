@@ -1,0 +1,17 @@
+{
+  "name": "while",
+  "displayName": "while.sh",
+  "description": "The platform that puts everyone's AI to work: access to your software, app hosting, your rules.",
+  "shortDescription": "The platform for everyone's AI",
+  "homepage": "https://while.sh/en/",
+  "repository": "https://github.com/while-sh/while",
+  "logo": "logo.svg",
+  "keywords": [
+    "Cloud & Infrastructure"
+  ],
+  "mcpServers": {
+    "while": {
+      "url": "https://app.while.sh/mcp"
+    }
+  }
+}
