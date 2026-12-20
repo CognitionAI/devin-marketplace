@@ -193,6 +193,7 @@
     "./plugins/qt-docs",
     "./plugins/quantum-metric",
     "./plugins/quicknode",
+    "./plugins/rainbrand",
     "./plugins/raindrop-ai",
     "./plugins/ramp",
     "./plugins/readwise",
