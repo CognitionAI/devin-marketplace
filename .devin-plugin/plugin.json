@@ -190,6 +190,7 @@
     "./plugins/profound",
     "./plugins/pulumi",
     "./plugins/pylon",
+    "./plugins/qrx",
     "./plugins/qt-docs",
     "./plugins/quantum-metric",
     "./plugins/quicknode",
