@@ -1,0 +1,17 @@
+{
+  "name": "msg91",
+  "displayName": "MSG91",
+  "description": "Manage SMS, WhatsApp, email, voice and OTP communication workflows on MSG91 through natural-language requests",
+  "shortDescription": "SMS, WhatsApp, email and OTP",
+  "homepage": "https://msg91.com/",
+  "repository": "https://github.com/walkover-mcp/msg91",
+  "logo": "logo.svg",
+  "keywords": [
+    "Communication"
+  ],
+  "mcpServers": {
+    "msg91": {
+      "url": "https://mcp.msg91.com/mcp"
+    }
+  }
+}
