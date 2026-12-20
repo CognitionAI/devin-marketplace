@@ -169,6 +169,7 @@
     "./plugins/nothing-phone",
     "./plugins/notion",
     "./plugins/omni-analytics",
+    "./plugins/opendata-best",
     "./plugins/orion",
     "./plugins/otter",
     "./plugins/paper",
