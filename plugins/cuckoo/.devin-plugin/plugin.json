@@ -1,8 +1,8 @@
 {
   "name": "cuckoo",
   "displayName": "Cuckoo",
-  "description": "Read meeting summaries, trace decisions to original quotes and saved translations, and invite Cuckoo to translate your next call",
-  "shortDescription": "Live translations & summaries",
+  "description": "Invite Cuckoo to translate your next call, read meeting summaries in your language, and check original quotes and translations",
+  "shortDescription": "Translate and recap meetings",
   "setup": {
     "notice": "Requires a paid Cuckoo plan. Scheduling a bot requires additional permissions and uses your usual billing and sharing settings."
   },
@@ -17,7 +17,7 @@
     {
       "source": "url",
       "url": "https://github.com/cuckoo-labs/claude-plugin.git",
-      "sha": "f59a68c8d2f31fe384cade1458fc4778b28cca55"
+      "sha": "d09a7b7c0c879bb0eb09213b1806d00f11c77b4a"
     }
   ]
 }
