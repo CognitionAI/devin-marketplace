@@ -1,0 +1,21 @@
+{
+  "name": "fibery",
+  "displayName": "Fibery",
+  "description": "Describe any process, from roadmaps and CRM to hiring and OKRs, and get it set up in Fibery, a work platform for orgs run by nerds",
+  "shortDescription": "Build your modular workspace",
+  "homepage": "https://fibery.com",
+  "logo": "logo.svg",
+  "keywords": [
+    "fibery",
+    "mcp",
+    "productivity",
+    "knowledge-base",
+    "crm",
+    "workspace"
+  ],
+  "mcpServers": {
+    "fibery": {
+      "url": "https://mcp.fibery.io/mcp"
+    }
+  }
+}
