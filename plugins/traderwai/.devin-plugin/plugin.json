@@ -1,0 +1,19 @@
+{
+  "name": "traderwai",
+  "displayName": "TraderWAI",
+  "description": "Chart markets, backtest trading rules on 1-minute history and place orders with a stop loss on your own broker account",
+  "shortDescription": "Charts, backtests and broker orders",
+  "setup": {
+    "notice": "Charts, market data and backtests work right after sign-in. Placing orders needs a broker account linked at traderwai.com (MetaTrader, cTrader, TradeLocker, Bybit, Binance and others)."
+  },
+  "homepage": "https://traderwai.com",
+  "logo": "logo.png",
+  "keywords": [
+    "Finance"
+  ],
+  "mcpServers": {
+    "traderwai": {
+      "url": "https://mcp.traderwai.com"
+    }
+  }
+}
