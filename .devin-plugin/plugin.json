@@ -43,6 +43,7 @@
     "./plugins/cdata-connect-ai",
     "./plugins/cello",
     "./plugins/checkmarx",
+    "./plugins/chime-scheduler",
     "./plugins/chronosphere",
     "./plugins/circle",
     "./plugins/circleback",
