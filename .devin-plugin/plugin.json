@@ -37,6 +37,7 @@
     "./plugins/azure",
     "./plugins/brex",
     "./plugins/browserless",
+    "./plugins/buddy",
     "./plugins/buildkite",
     "./plugins/calendly",
     "./plugins/canva",
