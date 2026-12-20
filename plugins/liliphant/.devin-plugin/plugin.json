@@ -1,0 +1,17 @@
+{
+  "name": "liliphant",
+  "displayName": "Liliphant",
+  "description": "Liliphant joins your meetings and remembers the work across all of them",
+  "shortDescription": "Meeting memory across all meetings",
+  "homepage": "https://liliphant.com/",
+  "repository": "https://github.com/walkover-mcp/liliphant",
+  "logo": "logo.svg",
+  "keywords": [
+    "Productivity"
+  ],
+  "mcpServers": {
+    "liliphant": {
+      "url": "https://mcp.liliphant.com/mcp"
+    }
+  }
+}
