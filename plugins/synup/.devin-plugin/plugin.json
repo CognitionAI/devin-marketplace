@@ -1,0 +1,19 @@
+{
+  "name": "synup",
+  "displayName": "Synup",
+  "description": "Manage local listings, reviews, posts and rankings for every client and location in Synup, and build on Synup's API and webhooks",
+  "shortDescription": "Listings, reviews, posts and rankings",
+  "setup": {
+    "notice": "Requires a Synup plan that includes the Developer API, or a Synup free trial."
+  },
+  "homepage": "https://synup.com/developers/mcp/",
+  "repository": "https://github.com/synup/synup-agent-plugins",
+  "logo": "logo.svg",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/synup/synup-agent-plugins.git",
+      "sha": "993a233447de76ba01ebf12249d1f3c37fe75995"
+    }
+  ]
+}
