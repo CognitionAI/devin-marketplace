@@ -1,20 +1,23 @@
 {
   "name": "cuckoo",
   "displayName": "Cuckoo",
-  "description": "Find Cuckoo meetings, read saved summaries and translations, and trace decisions back to the conversation",
+  "description": "Read meeting summaries, trace decisions to original quotes and saved translations, and invite Cuckoo to translate your next call",
   "shortDescription": "Live translations & summaries",
   "setup": {
-    "notice": "Requires an existing paid Cuckoo plan."
+    "notice": "Requires a paid Cuckoo plan. Scheduling a bot requires additional permissions and uses your usual billing and sharing settings."
   },
-  "homepage": "https://www.cuckoo.so",
+  "homepage": "https://www.cuckoo.so/",
   "logo": "logo.png",
   "keywords": [
     "Productivity",
     "Communication"
   ],
-  "mcpServers": {
-    "cuckoo": {
-      "url": "https://mcp.cuckoo.so/mcp"
+  "repository": "https://github.com/cuckoo-labs/claude-plugin",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/cuckoo-labs/claude-plugin.git",
+      "sha": "f59a68c8d2f31fe384cade1458fc4778b28cca55"
     }
-  }
+  ]
 }
