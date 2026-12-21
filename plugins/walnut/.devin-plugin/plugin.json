@@ -1,0 +1,33 @@
+{
+  "name": "walnut",
+  "displayName": "Walnut",
+  "description": "Record, run and fix Walnut test cases for web, API, Android and iOS by asking in plain words",
+  "shortDescription": "Record, run and fix test cases",
+  "setup": {
+    "notice": "Works with the Walnut Connector on the machine where Devin runs. Use Devin CLI or Devin Desktop.",
+    "steps": [
+      "Install and start the Walnut Connector on your computer.",
+      "Enter your Walnut address when you install the plugin.",
+      "Ask Devin to record a test case; Walnut opens its own page and asks you to sign in."
+    ]
+  },
+  "platforms": [
+    "local"
+  ],
+  "homepage": "https://www.npmjs.com/package/walnut-mcp",
+  "repository": "https://github.com/walnutai-labs/walnut-claude-plugin",
+  "logo": "logo.png",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "walnut": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "walnut-mcp@0.1.2",
+        "${WALNUT_URL}"
+      ]
+    }
+  }
+}
