@@ -1,7 +1,7 @@
 {
   "name": "solana",
   "displayName": "Solana",
-  "description": "Search current Solana docs and get answers on programs, tokens, clients and tooling while you build on Solana",
+  "description": "Search current Solana docs, get answers on programs, tokens and tooling, and check your Rust programs while you build on Solana",
   "shortDescription": "Solana developer docs and help",
   "homepage": "https://solana.com/developers",
   "logo": "logo.svg",
