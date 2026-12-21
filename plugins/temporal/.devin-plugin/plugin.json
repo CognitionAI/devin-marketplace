@@ -1,0 +1,15 @@
+{
+  "name": "temporal",
+  "displayName": "Temporal",
+  "description": "Build and debug durable workflows, operate Temporal Workers, and set up Temporal Cloud",
+  "shortDescription": "Temporal development and operations",
+  "homepage": "https://temporal.io/",
+  "repository": "https://github.com/temporalio/claude-temporal-plugin",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/temporalio/claude-temporal-plugin.git",
+      "sha": "51bf87dafed0851eb2a679cd92773044841f14c7"
+    }
+  ]
+}
