@@ -1,0 +1,25 @@
+{
+  "name": "agentsentry",
+  "displayName": "AgentSentry",
+  "description": "Check Devin tool requests against the current task and flag untrusted instructions in tool results",
+  "shortDescription": "Intent-aware local tool checks",
+  "setup": {
+    "notice": "Linux or WSL with Python 3.11+ and venv. Install the local engine before enabling hooks.",
+    "steps": [
+      "Clone the repository at the matching release and run bash install.sh.",
+      "Start a fresh CLI session and verify the hooks with /hooks."
+    ]
+  },
+  "homepage": "https://github.com/EffieWang01/agentsentry-devin",
+  "repository": "https://github.com/EffieWang01/agentsentry-devin",
+  "platforms": [
+    "local"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/EffieWang01/agentsentry-devin.git",
+      "sha": "35df081661ff7fe497af10db5b0656f9387dec2d"
+    }
+  ]
+}
