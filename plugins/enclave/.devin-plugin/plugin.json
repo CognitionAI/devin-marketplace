@@ -1,0 +1,20 @@
+{
+  "name": "enclave",
+  "displayName": "Enclave",
+  "description": "Fix and triage the vulnerabilities Enclave's security agents verify, track your security posture, and check PRs before merge",
+  "shortDescription": "Verified security findings and PR checks",
+  "homepage": "https://enclave.ai",
+  "repository": "https://github.com/enclave-ai/devin-plugin",
+  "logo": "logo.png",
+  "keywords": [
+    "Security",
+    "Development Tools"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/enclave-ai/devin-plugin.git",
+      "sha": "f7b9fc62afe538c37c08d28885218d4b44590d84"
+    }
+  ]
+}
