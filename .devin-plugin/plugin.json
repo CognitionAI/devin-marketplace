@@ -155,6 +155,7 @@
     "./plugins/mobbin",
     "./plugins/modern-web-guidance",
     "./plugins/moderne",
+    "./plugins/monad",
     "./plugins/monday",
     "./plugins/mongodb",
     "./plugins/mongodb-atlas",
