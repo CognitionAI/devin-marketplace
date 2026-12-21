@@ -224,6 +224,7 @@
     "./plugins/supermetrics",
     "./plugins/swagger",
     "./plugins/synthflow-docs",
+    "./plugins/taste-search",
     "./plugins/tavily",
     "./plugins/todoist",
     "./plugins/trellis",
