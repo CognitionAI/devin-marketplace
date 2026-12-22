@@ -92,6 +92,7 @@
     "./plugins/exa",
     "./plugins/excalidraw",
     "./plugins/expo",
+    "./plugins/fal",
     "./plugins/fathom",
     "./plugins/figma-remote",
     "./plugins/firecrawl",
