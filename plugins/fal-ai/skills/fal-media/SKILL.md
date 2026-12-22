@@ -14,18 +14,36 @@ from the plugin's connection card. Never ask for an API key or token in chat.
 ## 1. Choose a model
 
 1. If the user named a model, keep it. Find its exact ID with `search_models`.
-2. Otherwise call `recommend_model` with the task. The order of its results is
-   not a quality score, so compare candidates on fit and price.
+2. Otherwise start from [references/models.md](references/models.md), which lists
+   a draft and a final model for each task, and check it against
+   `recommend_model`. The order of its results is not a quality score, so
+   compare candidates on fit and price.
 3. Call `get_model_schema` for the chosen model. Never guess a model ID, field,
    or allowed value.
 4. For work that will be published or sold, check the license on the model's
    page. Some models are for research only.
 
-## 2. Get approval before the first run
+## 2. Plan the work and write the prompt
+
+- If the request is vague, ask at most one question, about what would change the
+  result most: where it will be used, its shape or length, or its style. State
+  your assumptions for the rest.
+- Draft with a cheap model until the composition is right, then make the final
+  with a better one. Skip the draft for a single inexpensive image.
+- For video, make and approve a still first, then animate it. A still costs less
+  to fix than a clip.
+- For a series, reuse one approved image as the reference for every item, and
+  repeat the same description of the character, palette, and lighting.
+- Write the prompt with the guide for the medium:
+  [images](references/prompt-images.md), [video](references/prompt-video.md), or
+  [audio](references/prompt-audio.md).
+
+## 3. Get approval before the first run
 
 Call `get_pricing`, then tell the user in one message:
 
-- the model, the number of outputs, and their size or length;
+- the models, the number of drafts, finals, and possible fixes, and their size or
+  length;
 - the estimated cost, or that no price is available;
 - what will be sent to fal.ai: the prompt, and each input file by name.
 
@@ -45,7 +63,7 @@ Before you send anything:
   do not guarantee zero retention: they do not control logging by the model's
   owner, and `expiration_seconds` covers generated files, not uploaded inputs.
 
-## 3. Upload input files
+## 4. Upload input files
 
 fal.ai cannot read a path on this machine. For a local file up to 90 MB:
 
@@ -64,7 +82,7 @@ fal.ai cannot read a path on this machine. For a local file up to 90 MB:
 Keep `upload_url` out of messages, commits, and logs. For a file that is already
 public, pass its `url` to `upload_file` and use the returned `cdn_url`.
 
-## 4. Run the job once
+## 5. Run the job once
 
 - Images and other short jobs: `run_model`. It waits about 45 seconds, then
   returns either the result or `processing` with a `request_id`.
@@ -81,13 +99,19 @@ have started and ask before you submit again.
 For a set of outputs, run one first and check it before you run the rest. Use
 `cancel_job` for work that is no longer needed.
 
-## 5. Save and check the result
+## 6. Save, check, and fix
 
 1. Download each output now. Result URLs expire, after 7 days or more by default
    and sooner if you set `expiration_seconds`.
-2. Open the file and compare it with the request: subject, text, size, length,
-   and sound. Say what you could not check.
-3. Give the user the file itself, the model used, and the estimated cost. For
+2. Open the file and check it against each point of the request: subject, count,
+   exact text, hands and faces, size, length, motion, and sound. For video, look
+   at frames from the start, middle, and end. Say what you could not check.
+3. If something is wrong, name the one fault and fix only that. Prefer an edit
+   model with the current result as input to a new generation, and change one
+   thing in the prompt at a time.
+4. Stop after two fixes, or sooner if the approved budget would be exceeded. Show
+   the best result, say what is still wrong, and ask how to continue.
+5. Give the user the file itself, the model used, and the estimated cost. For
    work they may repeat, include the prompt and the seed if one was returned.
 
 ## Errors
