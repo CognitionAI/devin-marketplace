@@ -1,0 +1,19 @@
+{
+  "name": "posteahora",
+  "displayName": "PosteAhora",
+  "description": "Plan, schedule and publish posts to 16 social networks, answer messages and comments, and see which posts performed best",
+  "shortDescription": "Schedule posts and answer comments",
+  "setup": {
+    "notice": "Requires a paid PosteAhora plan (7-day trial, card needed) and at least one connected social account. Posts, replies and messages go out from your live accounts, so review them before you approve."
+  },
+  "homepage": "https://posteahora.com/mcp",
+  "repository": "https://github.com/posteahora/plugin",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/posteahora/plugin.git",
+      "path": "plugin",
+      "sha": "c7318f8a3bdc581700b09ce2d7f7fcac14107f9c"
+    }
+  ]
+}
