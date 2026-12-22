@@ -1,0 +1,22 @@
+{
+  "name": "deja-vu",
+  "displayName": "deja-vu",
+  "description": "Search and recall past coding agent sessions from local transcripts on disk",
+  "shortDescription": "Local session memory for coding agents",
+  "setup": {
+    "notice": "Calls the local deja binary against coding agent transcripts already stored on disk.",
+    "steps": [
+      "Install the deja CLI with `brew install deja-vu` or `npm i -g @vshulcz/deja-vu`"
+    ]
+  },
+  "homepage": "https://vshulcz.github.io/deja-vu/",
+  "repository": "https://github.com/vshulcz/deja-vu",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/vshulcz/deja-vu.git",
+      "path": "devin-plugin",
+      "sha": "8daec3b05a80f2861b930b307a3e306abdd44b70"
+    }
+  ]
+}
