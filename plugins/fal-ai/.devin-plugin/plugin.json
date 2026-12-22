@@ -1,9 +1,12 @@
 {
   "name": "fal-ai",
   "displayName": "fal.ai",
-  "description": "Generate and edit images, video, audio, and 3D assets with the models hosted on fal.ai",
-  "shortDescription": "Generate images, video, audio and 3D",
-  "homepage": "https://fal.ai",
+  "description": "Compare model prices and create matching images, video, audio and 3D assets for your app, game or campaign",
+  "shortDescription": "Generate and edit media with fal.ai",
+  "setup": {
+    "notice": "Generations use credits from your active fal MCP account, which defaults to your personal account. To use team credits, select the team under MCP & connectors in fal."
+  },
+  "homepage": "https://fal.ai/mcp",
   "repository": "https://github.com/fal-ai/fal-mcp",
   "logo": "logo.png",
   "keywords": [

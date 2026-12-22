@@ -1,118 +1,120 @@
 ---
 name: fal-media
-description: Generate or edit images, video, audio, speech, and 3D assets with the fal.ai MCP tools. Use when the user asks for generated media and fal.ai is connected, or names fal.ai or a model hosted there. Covers model choice, cost approval, what data leaves for fal.ai, uploads, long-running jobs, and saving results.
+description: Generate or edit images, video, speech, music, sound effects, sprites and 3D assets when fal.ai is connected. Use for fal model comparisons, price estimates and resuming fal jobs too.
+argument-hint: "[asset or task] [size or duration] [budget or quote only]"
 ---
 
 # Generate media with fal.ai
 
-Each run sends the prompt and input files to fal.ai and spends the user's fal
-credits. If the user chose another provider, use that one instead.
+Respect the user's choice of provider. For an exact operation like "use this
+logo as-is", resize, crop, conversion or packing frames, use local tools
+instead of uploading the file and paying to recreate it.
 
-If the fal.ai tools report that sign-in is required, ask the user to sign in
-from the plugin's connection card. Never ask for an API key or token in chat.
+- **Check the connection:** call `search_models` with `category: "text-to-image"`
+  and `limit: 1`. Stop there. If sign-in is required, use the plugin's connection
+  card. Never request keys or tokens in chat.
+- **Quote or compare:** check models and prices, then stop. Do not upload files
+  or run samples unless the user wants generations and approves them.
+- **Resume a job:** go straight to [job status](#5-run-or-resume-a-job).
+  Never start another generation to recover the first.
 
-## 1. Choose a model
+## 1. Understand the target
 
-1. If the user named a model, keep it. Find its exact ID with `search_models`.
-2. Otherwise start from [references/models.md](references/models.md), which lists
-   a draft and a final model for each task, and check it against
-   `recommend_model`. The order of its results is not a quality score, so
-   compare candidates on fit and price.
-3. Call `get_model_schema` for the chosen model. Never guess a model ID, field,
-   or allowed value.
-4. For work that will be published or sold, check the license on the model's
-   page. Some models are for research only.
+Check the intended use, size or duration, format, and what must stay unchanged.
+For [project assets](references/project-assets.md), inspect the consuming code
+and nearby files locally. For sprites, tiles and loops, use the
+[game asset guide](references/game-assets.md). Ask only about missing details
+that materially affect the result, cost or permission to proceed.
 
-## 2. Plan the work and write the prompt
+## 2. Choose a model and plan the work
 
-- If the request is vague, ask at most one question, about what would change the
-  result most: where it will be used, its shape or length, or its style. State
-  your assumptions for the rest.
-- Draft with a cheap model until the composition is right, then make the final
-  with a better one. Skip the draft for a single inexpensive image.
-- For video, make and approve a still first, then animate it. A still costs less
-  to fix than a clip.
-- For a series, reuse one approved image as the reference for every item, and
-  repeat the same description of the character, palette, and lighting.
-- Write the prompt with the guide for the medium:
-  [images](references/prompt-images.md), [video](references/prompt-video.md), or
-  [audio](references/prompt-audio.md).
+1. Use generic task descriptions for discovery, not the user's private prompt,
+   files or project details. Resolve a named model with `search_models`; do not
+   silently substitute another. Otherwise compare [starting models](references/models.md)
+   with `recommend_model`. Its order is not a quality ranking.
+2. Check `get_model_schema` for each candidate's inputs, outputs and constraints.
+   For commercial use, check the model's license. Use the connected server's
+   tool list and `search_docs` if a tool or parameter differs from this guide.
+3. Read the relevant guide: [images](references/prompt-images.md),
+   [video](references/prompt-video.md), [audio](references/prompt-audio.md)
+   or [3D](references/prompt-3d.md). Prefer one run for a simple request.
+   For a series or an expensive clip, consider a single proof first. Reuse an
+   approved reference rather than letting the style drift from output to output.
 
-## 3. Get approval before the first run
+## 3. Price the batch before uploading or generating
 
-Call `get_pricing`, then tell the user in one message:
+Call `get_pricing` with the shortlisted IDs in one comma-separated `endpoint_id`.
+Use the model's billing units (e.g. images, megapixels, seconds or characters)
+and requested settings. Include drafts, variants, finals and any planned fixes.
+Separate optional work from the base estimate. Never treat missing prices as
+zero or present an estimate as a guaranteed charge.
 
-- the models, the number of drafts, finals, and possible fixes, and their size or
-  length;
-- the estimated cost, or that no price is available;
-- what will be sent to fal.ai: the prompt, and each input file by name.
+For a budget, reserve enough for the final first. Track submitted jobs, including
+pending ones, against the limit. If the next run could exceed it or its cost
+cannot be bounded, stop and offer a cheaper or smaller plan. A quote or a budget
+alone is not permission to submit.
 
-Wait for a yes. fal.ai has no approval step of its own, so this is the only one.
-One yes covers that batch and anything else the user clearly included, such as a
-budget. Ask again before you go over the estimate, change to a more expensive
-model, or send a file you did not list.
+For generation, ask once for the batch. Name the models, counts, size or length,
+estimated total (or unknowns), prompt content and each input file going to fal.
+Remind the user that fal charges the [active MCP account](https://fal.ai/dashboard/ai-tools),
+personal by default, independent of the website account switcher.
+Wait for an explicit yes. Ask again for new inputs, extra runs or higher costs.
 
-Before you send anything:
-
-- Do not send credentials, customer data, or private repository content unless
-  the user explicitly approves that exact content.
-- Ask for confirmation of consent before you use a real person's face or voice.
-- By default, fal.ai keeps request inputs and outputs for 90 days, and anyone
-  who has a file's URL can open it. For sensitive work, tell the user this and
-  set `store_payload: false` and a short `expiration_seconds`. These settings
-  do not guarantee zero retention: they do not control logging by the model's
-  owner, and `expiration_seconds` covers generated files, not uploaded inputs.
+Never send credentials. Get specific approval for private content and confirm
+consent for real faces or voices. By default, fal keeps request history for
+90 days and anyone with a media URL can open it. Explain this before sending
+sensitive content. Use `store_payload: false` for request history and a short
+`expiration_seconds` for generated files in that case. Neither deletes uploaded
+inputs nor guarantees zero retention.
 
 ## 4. Upload input files
 
-fal.ai cannot read a path on this machine. For a local file up to 90 MB:
+fal cannot read local paths. For a nonempty local file up to 90 MB:
 
-1. Call `upload_file` with `prepare_upload: true`, `file_name`, and `file_size`
-   in bytes.
+1. Call `upload_file` with `prepare_upload: true`, the basename as `file_name`
+   and the byte count as `file_size`.
 2. Send the raw bytes to `upload_url` with HTTP PUT and exactly the headers that
    were returned. Do not add an `Authorization` header or follow redirects.
-
-   ```bash
-   curl --fail-with-body -sS -X PUT -H "<returned header>" \
-     --data-binary @input.png "<upload_url>"
-   ```
-
 3. After a 2xx response, use `file_url` as the model input.
 
-Keep `upload_url` out of messages, commits, and logs. For a file that is already
-public, pass its `url` to `upload_file` and use the returned `cdn_url`.
+Keep signed URLs out of messages, command logs and commits. For an approved
+public file, pass its `url` to `upload_file` and use the returned CDN URL.
+If a file is too large, offer a smaller local copy or ask for a suitable input;
+don't publish it elsewhere.
 
-## 5. Run the job once
+## 5. Run or resume a job
 
-- Images and other short jobs: `run_model`. It waits about 45 seconds, then
-  returns either the result or `processing` with a `request_id`.
-- Video, 3D, and other long jobs: `submit_job`.
+Use `run_model` for short jobs. If it returns `completed`, use the result
+directly. Use `submit_job` for video, 3D and other long jobs.
 
-Record the `request_id`, `status_url`, and `response_url` at once. Poll with
-`check_job`, wait `poll_after_seconds` between calls when it is given, and call
-`get_job_result` when the status is `COMPLETED`.
+For a submitted or `processing` job, keep the `endpoint_id`, `request_id` and
+returned URLs in session. On resume, recover the IDs or ask for missing ones.
+Pass both IDs on each call, plus the corresponding URL when available:
 
-**Every `run_model` or `submit_job` call is a new charge.** Never resubmit to
-check progress. If a submission response is lost, tell the user that the job may
-have started and ask before you submit again.
+| State | Action |
+| - | - |
+| Queued or running | Poll `check_job` with `status_url`. Respect `poll_after_seconds`. |
+| `COMPLETED` | Fetch `get_job_result` with `response_url`. Check for errors before saving. |
+| User requests cancellation | Call `cancel_job` with `cancel_url` and report the outcome. |
+| Failed or cancelled | Stop polling and explain what happened. |
 
-For a set of outputs, run one first and check it before you run the rest. Use
-`cancel_job` for work that is no longer needed.
+Each submission starts a new billable job. Retry a status check or download,
+not the submission. If the submission response was lost, warn that the job
+may be running and get approval before risking a duplicate charge.
 
 ## 6. Save, check, and fix
 
-1. Download each output now. Result URLs expire, after 7 days or more by default
-   and sooner if you set `expiration_seconds`.
+1. Download results promptly; fal URLs expire. For a batch, check one output
+   before spending the rest. Keep originals intact and avoid overwriting files.
 2. Open the file and check it against each point of the request: subject, count,
    exact text, hands and faces, size, length, motion, and sound. For video, look
    at frames from the start, middle, and end. Say what you could not check.
-3. If something is wrong, name the one fault and fix only that. Prefer an edit
-   model with the current result as input to a new generation, and change one
-   thing in the prompt at a time.
-4. Stop after two fixes, or sooner if the approved budget would be exceeded. Show
-   the best result, say what is still wrong, and ask how to continue.
-5. Give the user the file itself, the model used, and the estimated cost. For
-   work they may repeat, include the prompt and the seed if one was returned.
+3. Fix export or layout issues locally. For creative fixes, edit just the fault,
+   within the approved scope and budget. Stop after two attempts or sooner if
+   the next run isn't covered. Show the best version and name any remaining issue.
+4. Deliver the files, model, estimated spend and checks performed. If integration
+   was requested, verify the asset in the running project. For repeatable work
+   share the non-sensitive recipe and seed if available, not temporary URLs.
 
 ## Errors
 

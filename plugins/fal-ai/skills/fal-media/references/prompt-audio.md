@@ -16,12 +16,17 @@
 
 - Give the genre, mood, tempo, main instruments, and length, and say
   "instrumental" if there must be no vocals.
+- If a track needs vocals, separate the lyrics from the style prompt when the
+  schema supports it. For a voiceover bed, leave space for the narrator.
 - Describe the sound instead of naming an artist or song to copy.
 
 **Sound effects**
 
 - Describe one event: the source, the material, the space, and the length, for
   example "heavy wooden door closing in a stone hall, 2 seconds".
+- Distinguish one-shot effects from loops. For a loop, use the model's loop
+  option when available and listen across the join after export.
 
-Check the length of the file, and listen or transcribe it to find missing words.
-If you cannot do either, say so.
+Check duration, clipping and leading silence. For speech, listen or transcribe
+locally to catch missing words and mispronunciations. Say what you could not
+verify; a transcript alone does not establish audio quality.
