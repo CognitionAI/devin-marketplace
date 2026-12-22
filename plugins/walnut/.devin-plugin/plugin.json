@@ -15,7 +15,7 @@
     "local"
   ],
   "homepage": "https://www.npmjs.com/package/walnut-mcp",
-  "repository": "https://github.com/walnutai-labs/walnut-claude-plugin",
+  "repository": "https://github.com/walnutai-labs/walnut-plugins",
   "logo": "logo.png",
   "keywords": [
     "Development Tools"
