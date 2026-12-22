@@ -224,6 +224,7 @@
     "./plugins/supermetrics",
     "./plugins/swagger",
     "./plugins/synthflow-docs",
+    "./plugins/syro",
     "./plugins/tavily",
     "./plugins/temporal",
     "./plugins/todoist",
