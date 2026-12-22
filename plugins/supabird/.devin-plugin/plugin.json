@@ -1,0 +1,19 @@
+{
+  "name": "supabird",
+  "displayName": "SupaBird",
+  "description": "SupaBird is your social media growth agent. Find viral content, write in your voice and schedule posts across all major social platforms",
+  "shortDescription": "Draft and schedule social media posts",
+  "setup": {
+    "notice": "Needs a SupaBird Pro or trial account."
+  },
+  "logo": "logo.png",
+  "homepage": "https://supabird.io",
+  "repository": "https://github.com/Farid18baku/supabird-mcp",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/Farid18baku/supabird-mcp.git",
+      "sha": "11db66f667121397faf52fdfd9657722f8308c06"
+    }
+  ]
+}

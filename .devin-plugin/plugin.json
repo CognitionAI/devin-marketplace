@@ -221,6 +221,7 @@
     "./plugins/stytch",
     "./plugins/supabase",
     "./plugins/supabase-remote",
+    "./plugins/supabird",
     "./plugins/supermetrics",
     "./plugins/swagger",
     "./plugins/synthflow-docs",
