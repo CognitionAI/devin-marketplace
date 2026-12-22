@@ -1,0 +1,18 @@
+{
+  "name": "fal-ai",
+  "displayName": "fal.ai",
+  "description": "Generate and edit images, video, audio, and 3D assets with the models hosted on fal.ai",
+  "shortDescription": "Generate images, video, audio and 3D",
+  "homepage": "https://fal.ai",
+  "repository": "https://github.com/fal-ai/fal-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "AI & Machine Learning",
+    "Design & Creative"
+  ],
+  "mcpServers": {
+    "fal-ai": {
+      "url": "https://mcp.fal.ai/mcp-relay"
+    }
+  }
+}
