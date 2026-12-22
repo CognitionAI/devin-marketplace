@@ -207,6 +207,7 @@
     "./plugins/sentry",
     "./plugins/shopify-dev",
     "./plugins/similarweb",
+    "./plugins/since-dev",
     "./plugins/slack",
     "./plugins/slack-remote",
     "./plugins/snowflake",
