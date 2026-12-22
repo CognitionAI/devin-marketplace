@@ -118,6 +118,7 @@
     "./plugins/hubspot",
     "./plugins/hugging-face",
     "./plugins/hunter",
+    "./plugins/idiolect-ai",
     "./plugins/incident-io",
     "./plugins/interactive-brokers",
     "./plugins/intercom",
