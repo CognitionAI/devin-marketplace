@@ -1,0 +1,24 @@
+{
+  "name": "korzy",
+  "displayName": "Korzy",
+  "description": "Look up published US parcel, zoning, flood, wetland, utility, and nearby power and grid records by address, point, or parcel ID",
+  "shortDescription": "US parcel, zoning and grid records",
+  "setup": {
+    "notice": "Lookups use credits from your Korzy account (new accounts include free starter credits); listing layers and filing support tickets are free."
+  },
+  "homepage": "https://korzy.co",
+  "repository": "https://github.com/ChristianBako/korzy-plugin",
+  "logo": "logo.svg",
+  "keywords": [
+    "AI & Machine Learning",
+    "Productivity"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/ChristianBako/korzy-plugin.git",
+      "path": "plugins/korzy",
+      "sha": "ea55d7542ffeba85c0e83540b178b2c4d5decf7f"
+    }
+  ]
+}
