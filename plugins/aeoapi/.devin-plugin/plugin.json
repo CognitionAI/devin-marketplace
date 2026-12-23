@@ -1,0 +1,16 @@
+{
+  "name": "aeoapi",
+  "displayName": "AEO API",
+  "description": "Track brand mentions and citations in AI search, compare competitors and use site audits to decide which pages to improve",
+  "shortDescription": "AI search visibility and optimization",
+  "homepage": "https://aeoapi.dev",
+  "repository": "https://github.com/aeo-api/aeoapi-mcp",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/aeo-api/aeoapi-mcp.git",
+      "path": "plugins/aeoapi",
+      "sha": "2b91dedaa40ba1b4cc065d5d3a053b1b0129aade"
+    }
+  ]
+}
