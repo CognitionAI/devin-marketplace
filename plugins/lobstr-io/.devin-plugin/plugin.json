@@ -1,0 +1,18 @@
+{
+  "name": "lobstr-io",
+  "displayName": "lobstr.io",
+  "description": "Pull structured data on local businesses, reviews, real estate, travel, marketplaces, news and social networks, one call per page",
+  "shortDescription": "Web data API for AI agents",
+  "homepage": "https://www.lobstr.io",
+  "repository": "https://github.com/lobstrio/lobstr-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "AI & Machine Learning",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "lobstr-io": {
+      "url": "https://api.lobstr.io/v2/mcp?login=1"
+    }
+  }
+}
