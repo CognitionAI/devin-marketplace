@@ -201,6 +201,7 @@
     "./plugins/ref-tools",
     "./plugins/replicate",
     "./plugins/resend",
+    "./plugins/roam",
     "./plugins/rootly",
     "./plugins/salesforce-development",
     "./plugins/sanity",
