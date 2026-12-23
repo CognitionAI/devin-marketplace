@@ -1,0 +1,20 @@
+{
+  "name": "infracircle",
+  "displayName": "infracircle",
+  "description": "Find the best bare metal server for a workload by comparing dedicated server prices, specs, locations and provider ratings",
+  "shortDescription": "Bare metal and dedicated server prices",
+  "homepage": "https://infracircle.dev/docs/mcp",
+  "repository": "https://github.com/Infracircle/infracircle-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Cloud & Infrastructure"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/Infracircle/infracircle-mcp.git",
+      "path": "claude-code",
+      "sha": "31eb45e92868e5edc8855a3258d03fbf0e5a2d82"
+    }
+  ]
+}
