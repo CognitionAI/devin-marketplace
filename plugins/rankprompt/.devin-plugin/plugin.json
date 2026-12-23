@@ -1,0 +1,15 @@
+{
+  "name": "rankprompt",
+  "displayName": "Rank Prompt",
+  "description": "See how AI assistants mention and cite your brand, which competitors they name instead, and what to fix first",
+  "shortDescription": "AI search visibility for brands",
+  "homepage": "https://rankprompt.com/mcp/",
+  "repository": "https://github.com/rankprompt/rankprompt-mcp",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/rankprompt/rankprompt-mcp.git",
+      "sha": "d36cf30d16644a1f17e884735915e51829151b68"
+    }
+  ]
+}

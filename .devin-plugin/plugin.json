@@ -196,6 +196,7 @@
     "./plugins/quicknode",
     "./plugins/raindrop-ai",
     "./plugins/ramp",
+    "./plugins/rankprompt",
     "./plugins/readwise",
     "./plugins/redis",
     "./plugins/ref-tools",
