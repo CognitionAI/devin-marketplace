@@ -1,0 +1,25 @@
+{
+  "name": "devin-media-mcp",
+  "displayName": "Devin Media (Audio & Video)",
+  "description": "Extract sampled video keyframes, ffprobe metadata, and audio transcripts from local media files for multimodal Devin sessions",
+  "shortDescription": "Local audio and video ingest",
+  "setup": {
+    "notice": "Requires ffmpeg and ffprobe installed locally on PATH.",
+    "steps": [
+      "Install ffmpeg (e.g. pacman -S ffmpeg, apt install ffmpeg, or brew install ffmpeg).",
+      "Install devin-media-mcp (pip install git+https://github.com/sumoward/devin-media-mcp.git)."
+    ]
+  },
+  "homepage": "https://github.com/sumoward/devin-media-mcp",
+  "repository": "https://github.com/sumoward/devin-media-mcp",
+  "platforms": [
+    "local"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/sumoward/devin-media-mcp.git",
+      "sha": "4717301d7b59d8d4f7f4c0c4278e202180dd8209"
+    }
+  ]
+}
