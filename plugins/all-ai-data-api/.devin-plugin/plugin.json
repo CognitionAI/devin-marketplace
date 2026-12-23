@@ -1,0 +1,15 @@
+{
+  "name": "all-ai-data-api",
+  "displayName": "All AI Data API",
+  "description": "Look up and generate documents, PDFs, codes and data from All AI LLC’s hosted tools",
+  "shortDescription": "Documents, PDFs, codes and data",
+  "homepage": "https://allai-api.allaihq.workers.dev/",
+  "repository": "https://github.com/aifusionone/allai-mcp",
+  "keywords": ["mcp", "documents", "pdf", "api"],
+  "logo": "logo.png",
+  "mcpServers": {
+    "all-ai-data-api": {
+      "url": "https://allai-api.allaihq.workers.dev/mcp"
+    }
+  }
+}
