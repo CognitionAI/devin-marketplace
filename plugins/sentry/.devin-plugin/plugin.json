@@ -4,15 +4,18 @@
   "description": "Inspect Sentry issues and stack traces, filter errors, and update status, assignments, and alerts",
   "shortDescription": "Issues, stack traces and alerts",
   "homepage": "https://sentry.io",
+  "repository": "https://github.com/getsentry/plugin-claude",
   "logo": "logo.svg",
   "keywords": [
     "Featured",
     "Essentials",
     "Monitoring & Analytics"
   ],
-  "mcpServers": {
-    "sentry": {
-      "url": "https://mcp.sentry.dev/mcp"
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/getsentry/plugin-claude.git",
+      "sha": "73e53541d7af21672e27428c7067f4264b8a3d65"
     }
-  }
+  ]
 }
