@@ -1,0 +1,19 @@
+{
+  "name": "run-cloud",
+  "displayName": "Run Cloud",
+  "description": "Test mobile apps on cloud iOS simulators and Android emulators, inspect screens and capture bugs in Devin",
+  "shortDescription": "iOS simulators and Android emulators",
+  "setup": {
+    "notice": "Simulator time is billed to the Run Cloud organization you choose. Stop each device when you finish testing."
+  },
+  "homepage": "https://run.cloud/mcp/",
+  "repository": "https://github.com/newly-app/run-cloud-examples",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/newly-app/run-cloud-examples.git",
+      "path": "plugins/run-cloud",
+      "sha": "7260945a5fdb315a4d0d21646976a01633b64a9e"
+    }
+  ]
+}
