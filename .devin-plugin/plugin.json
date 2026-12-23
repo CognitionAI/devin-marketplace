@@ -193,6 +193,7 @@
     "./plugins/pylon",
     "./plugins/qt-docs",
     "./plugins/quantum-metric",
+    "./plugins/questionpunk",
     "./plugins/quicknode",
     "./plugins/raindrop-ai",
     "./plugins/ramp",
