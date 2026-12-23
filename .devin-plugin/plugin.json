@@ -112,6 +112,7 @@
     "./plugins/grafana-remote",
     "./plugins/granola",
     "./plugins/graphos-tools",
+    "./plugins/hasdata",
     "./plugins/heroku",
     "./plugins/hex",
     "./plugins/higgsfield",

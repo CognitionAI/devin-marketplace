@@ -1,0 +1,16 @@
+{
+  "name": "hasdata",
+  "displayName": "HasData",
+  "description": "Turn public web pages into structured JSON. One hosted MCP server covers Google, Bing, Amazon, Walmart, Maps, Zillow, Airbnb, TikTok, YouTube and more, with a rule per site that tells the agent where each payload keeps its fields.",
+  "shortDescription": "Structured JSON from public web pages",
+  "homepage": "https://hasdata.com",
+  "repository": "https://github.com/HasData/hasdata-cursor-plugin",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/HasData/hasdata-cursor-plugin.git",
+      "path": "plugins/hasdata",
+      "sha": "268d377ae4ed994769881af48724b62d66192105"
+    }
+  ]
+}
