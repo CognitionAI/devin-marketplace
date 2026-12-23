@@ -1,0 +1,22 @@
+{
+  "name": "tinyfish",
+  "displayName": "TinyFish",
+  "description": "Search the web, extract pages, automate multi-step tasks with saved logins, run cloud browsers, and monitor sites with TinyFish",
+  "shortDescription": "Live web search, browsing and automation",
+  "setup": {
+    "notice": "Tool calls count toward usage on the TinyFish account you connect. To work on sites that need a login, save a profile for the site in your TinyFish dashboard first."
+  },
+  "homepage": "https://www.tinyfish.ai",
+  "repository": "https://github.com/tinyfish-io/tinyfish-mcp-server",
+  "logo": "logo.svg",
+  "keywords": [
+    "AI & Machine Learning",
+    "Development Tools",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "tinyfish": {
+      "url": "https://agent.tinyfish.ai/mcp"
+    }
+  }
+}

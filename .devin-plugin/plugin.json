@@ -227,6 +227,7 @@
     "./plugins/synthflow-docs",
     "./plugins/tavily",
     "./plugins/temporal",
+    "./plugins/tinyfish",
     "./plugins/todoist",
     "./plugins/trellis",
     "./plugins/twilio-docs",
