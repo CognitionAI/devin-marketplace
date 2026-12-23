@@ -1,0 +1,23 @@
+{
+  "name": "blotato",
+  "displayName": "Blotato",
+  "description": "Write, schedule and publish social media posts, review analytics, and manage comments and DMs across your connected accounts",
+  "shortDescription": "Schedule social posts and automate DMs",
+  "setup": {
+    "notice": "Requires a paid Blotato plan and at least one social account connected in Blotato. Posts, comments and DMs go to your live accounts, so review them before you approve."
+  },
+  "homepage": "https://help.blotato.com/start-with-an-ai-agent/mcp/setup",
+  "repository": "https://github.com/blotato/blotato-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Customer & Sales",
+    "Communication"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/blotato/blotato-mcp.git",
+      "sha": "be50c2dbc61d60d751cafbba75d9f95cefef0f70"
+    }
+  ]
+}
