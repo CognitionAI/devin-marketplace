@@ -6,9 +6,13 @@
   "setup": {
     "notice": "Local sessions only. Automatic capture requires enabling hooks separately.",
     "steps": [
-      "Start the server in a separate terminal with npx -y @agentmemory/agentmemory@0.9.36."
+      "With Node.js 20 or newer, run `npx -y @agentmemory/agentmemory@0.9.40` in a separate terminal and leave it running.",
+      "Ask Devin to save a project decision and recall it in a new session."
     ]
   },
+  "platforms": [
+    "local"
+  ],
   "homepage": "https://agent-memory.dev",
   "repository": "https://github.com/rohitg00/agentmemory",
   "requiredPlugins": [
@@ -16,7 +20,7 @@
       "source": "git-subdir",
       "url": "https://github.com/rohitg00/agentmemory.git",
       "path": "plugin",
-      "sha": "d82d75da76a93c84a9be7044c8b8a4b18aa5168a"
+      "sha": "43a6748da1d8237b271fe6263e18e6311bc77198"
     }
   ]
 }
