@@ -1,0 +1,16 @@
+{
+  "name": "giddh",
+  "displayName": "Giddh",
+  "description": "Manage invoices, ledgers, GST compliance, inventory, bank reconciliation and financial reports in Giddh cloud accounting",
+  "shortDescription": "Accounting, invoicing and GST compliance",
+  "homepage": "https://giddh.com/",
+  "logo": "logo.png",
+  "keywords": [
+    "Finance"
+  ],
+  "mcpServers": {
+    "giddh": {
+      "url": "https://mcp.giddh.com/mcp"
+    }
+  }
+}
