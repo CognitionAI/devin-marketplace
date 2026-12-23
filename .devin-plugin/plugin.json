@@ -98,6 +98,7 @@
     "./plugins/firecrawl",
     "./plugins/fireflies",
     "./plugins/fullstory",
+    "./plugins/game-dev",
     "./plugins/gamma",
     "./plugins/gc-ai",
     "./plugins/gitlab",
