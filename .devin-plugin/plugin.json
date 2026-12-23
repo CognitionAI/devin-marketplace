@@ -84,7 +84,9 @@
     "./plugins/devin-vuln-fixes",
     "./plugins/dockerhub",
     "./plugins/doordash",
-    "./plugins/dynatrace",    "./plugins/ekamula",
+    "./plugins/dynatrace",
+    "./plugins/ekamula",
+
     "./plugins/elastic",
     "./plugins/elasticsearch",
     "./plugins/enterpret",
