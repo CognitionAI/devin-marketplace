@@ -171,6 +171,7 @@
     "./plugins/notion",
     "./plugins/omni-analytics",
     "./plugins/orion",
+    "./plugins/otlet",
     "./plugins/otter",
     "./plugins/paper",
     "./plugins/parallel",

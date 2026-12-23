@@ -1,0 +1,18 @@
+{
+  "name": "otlet",
+  "displayName": "Otlet",
+  "description": "Search the pages, images and notes you saved in Otlet and use them as references while Devin designs, writes or builds",
+  "shortDescription": "Your saved references and notes",
+  "setup": {
+    "notice": "Needs an Otlet account. Devin can search and read your library; it can save to it only after you turn on \"Allow agents to save\" in Otlet under Settings → Agents."
+  },
+  "homepage": "https://otlet.page",
+  "repository": "https://github.com/frmdomi/otlet-plugin",
+  "logo": "logo.svg",
+  "keywords": ["Productivity"],
+  "mcpServers": {
+    "otlet": {
+      "url": "https://mcp.otlet.page/mcp"
+    }
+  }
+}
