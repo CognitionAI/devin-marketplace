@@ -205,6 +205,7 @@
     "./plugins/salesforce-development",
     "./plugins/sanity",
     "./plugins/sazabi",
+    "./plugins/searchapi",
     "./plugins/sentry",
     "./plugins/shopify-dev",
     "./plugins/similarweb",
