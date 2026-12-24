@@ -1,0 +1,16 @@
+{
+  "name": "monad",
+  "displayName": "Monad",
+  "description": "Search Monad's docs for guides, RPC and network details and code examples while you build and deploy on Monad",
+  "shortDescription": "Monad developer docs",
+  "homepage": "https://docs.monad.xyz",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "monad": {
+      "url": "https://docs.monad.xyz/mcp"
+    }
+  }
+}
