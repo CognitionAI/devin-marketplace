@@ -202,6 +202,7 @@
     "./plugins/replicate",
     "./plugins/resend",
     "./plugins/rootly",
+    "./plugins/run-cloud",
     "./plugins/salesforce-development",
     "./plugins/sanity",
     "./plugins/sazabi",
