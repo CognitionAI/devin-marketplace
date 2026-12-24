@@ -1,0 +1,26 @@
+{
+  "name": "mcpdesk",
+  "displayName": "MCP Desk",
+  "description": "Let Devin see, click, type and manage files on any computer, server, Android phone or Chrome browser you own",
+  "shortDescription": "Use your computer, phone or browser",
+  "setup": {
+    "notice": "Needs the MCP Desk agent on your computer or Android phone, or the MCP Desk Chrome extension in your browser. You choose which devices to connect and approve each access.",
+    "steps": [
+      "Install the MCP Desk agent on your computer or Android phone, or the MCP Desk Chrome extension in your browser, from the MCP Desk website",
+      "Sign in to the agent or extension with the same MCP Desk account you use to connect here",
+      "Ask Devin to connect to your desk, for example to take a screenshot, and approve the connection on the device"
+    ]
+  },
+  "homepage": "https://mcpdesk.ai/",
+  "repository": "https://github.com/mcpdesk/mcpdesk-connectors",
+  "logo": "logo.svg",
+  "keywords": [
+    "Productivity",
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "mcpdesk": {
+      "url": "https://mcp.mcpdesk.ai/oauth/mcp"
+    }
+  }
+}
