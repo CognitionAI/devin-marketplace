@@ -167,6 +167,7 @@
     "./plugins/netlify",
     "./plugins/newrelic",
     "./plugins/newrelic-remote",
+    "./plugins/noland-context-capsules",
     "./plugins/nothing-phone",
     "./plugins/notion",
     "./plugins/omni-analytics",
