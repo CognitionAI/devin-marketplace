@@ -1,0 +1,30 @@
+{
+  "name": "vicevox",
+  "displayName": "ViceVox",
+  "description": "Post, reply to comments and DMs, like and follow, and remember each person, from your own social accounts on 43 platforms",
+  "shortDescription": "Social media management for AI agents",
+  "setup": {
+    "notice": "Needs a ViceVox account (paid, 7-day trial). Devin acts only on the social accounts you connect in ViceVox."
+  },
+  "homepage": "https://vicevox.com",
+  "repository": "https://github.com/zhom/vicevox-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Communication"
+  ],
+  "mcpServers": {
+    "vicevox": {
+      "url": "https://mcp.vicevox.com/mcp",
+      "urlOptions": [
+        {
+          "label": "Full access",
+          "url": "https://mcp.vicevox.com/mcp"
+        },
+        {
+          "label": "Read-only",
+          "url": "https://mcp.vicevox.com/mcp?tools=read"
+        }
+      ]
+    }
+  }
+}
