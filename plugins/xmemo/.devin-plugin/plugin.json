@@ -1,0 +1,21 @@
+{
+  "name": "xmemo",
+  "displayName": "XMemo",
+  "description": "Save project decisions and progress to XMemo so Devin and your other AI agents can pick up where you left off",
+  "shortDescription": "Durable project memory across agents",
+  "homepage": "https://xmemo.dev",
+  "repository": "https://github.com/yonro/xmemo-devin-plugin",
+  "logo": "logo.png",
+  "keywords": [
+    "Essentials",
+    "Development Tools",
+    "Productivity"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/yonro/xmemo-devin-plugin.git",
+      "sha": "dd1223425dde3ff5104647ee504552fc9a9138df"
+    }
+  ]
+}
