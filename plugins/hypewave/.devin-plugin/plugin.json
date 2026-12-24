@@ -1,0 +1,27 @@
+{
+  "name": "hypewave",
+  "displayName": "Hypewave",
+  "description": "Generate images, video, music, speech, sound effects and 3D across leading AI models on one Hypewave credit balance",
+  "shortDescription": "AI image, video, audio and 3D",
+  "homepage": "https://hypewave.ai/mcp",
+  "repository": "https://github.com/hypewave-ai/hypewave-mcp",
+  "logo": "icon-400.png",
+  "keywords": [
+    "hypewave",
+    "image-generation",
+    "video-generation",
+    "music-generation",
+    "text-to-speech",
+    "sound-effects",
+    "3d-generation",
+    "creative",
+    "mcp"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/hypewave-ai/hypewave-mcp.git",
+      "sha": "29e5ed89502c714f16dc73f4a5212ae652e3e7b6"
+    }
+  ]
+}
