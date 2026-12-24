@@ -1,0 +1,20 @@
+{
+  "name": "quittary",
+  "displayName": "Quittary",
+  "description": "Resume a project from saved decisions, check a planned change or assess an unfamiliar project from its documents",
+  "shortDescription": "Project handoffs and recovery",
+  "setup": {
+    "notice": "Requires Node.js 22+ and npm where Devin runs. Connect separately; local MCP settings apply to the entire Git repository.",
+    "steps": ["Run /quittary:connect in the intended workspace to select a folder and mode.", "Start a fresh session after connecting."]
+  },
+  "homepage": "https://quittary.com/travelers",
+  "repository": "https://github.com/quittary/quittary",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/quittary/quittary.git",
+      "path": "plugins/quittary",
+      "sha": "e60a9a792b68909555cc3d5b211fb0fdbb3802e6"
+    }
+  ]
+}
