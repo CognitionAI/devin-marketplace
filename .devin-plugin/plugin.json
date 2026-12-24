@@ -73,6 +73,7 @@
     "./plugins/cortex",
     "./plugins/craft",
     "./plugins/crossmint",
+    "./plugins/cuckoo",
     "./plugins/customer-io",
     "./plugins/daloopa",
     "./plugins/databricks",
