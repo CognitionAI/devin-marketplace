@@ -1,0 +1,26 @@
+{
+  "name": "candor",
+  "displayName": "Candor",
+  "description": "Run AI-moderated user studies and human evaluations with vetted real participants and get prioritized findings in Devin",
+  "shortDescription": "AI-moderated user studies",
+  "setup": {
+    "notice": "Requires Node.js 20+ for the Candor CLI (installed automatically on first use) and a Candor account.",
+    "steps": [
+      "Create an API key from your Candor dashboard and provide it as the CANDOR_API_KEY secret in Devin, or run `candor init` locally"
+    ]
+  },
+  "homepage": "https://candor.sh",
+  "repository": "https://github.com/candor-sh/plugin",
+  "logo": "logo.png",
+  "keywords": [
+    "Development Tools",
+    "Productivity"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/candor-sh/plugin.git",
+      "sha": "c61289a0c3e22b5e17d63a3f0305f44ec7578a9d"
+    }
+  ]
+}
