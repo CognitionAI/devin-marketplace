@@ -212,6 +212,7 @@
     "./plugins/slack-remote",
     "./plugins/snowflake",
     "./plugins/snowflake-cortex-code",
+    "./plugins/solana",
     "./plugins/sonarqube",
     "./plugins/splunk",
     "./plugins/sqlite",

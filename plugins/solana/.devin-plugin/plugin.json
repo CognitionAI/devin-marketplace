@@ -1,0 +1,16 @@
+{
+  "name": "solana",
+  "displayName": "Solana",
+  "description": "Search current Solana docs, get answers on programs, tokens and tooling, and check your Rust programs while you build on Solana",
+  "shortDescription": "Solana developer docs and help",
+  "homepage": "https://solana.com/developers",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "solana": {
+      "url": "https://mcp.solana.com/mcp"
+    }
+  }
+}
