@@ -1,0 +1,17 @@
+{
+  "name": "getmattered",
+  "displayName": "GetMattered",
+  "description": "Find matched jobs, tailor your resume and cover letter per role, apply on the employer's own hiring system and track every reply",
+  "shortDescription": "Auto-Apply That Ends on an Interview",
+  "homepage": "https://getmattered.com/mcps",
+  "repository": "https://github.com/getmattered/getmattered-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Productivity"
+  ],
+  "mcpServers": {
+    "getmattered": {
+      "url": "https://mcp.getmattered.com/mcp"
+    }
+  }
+}
