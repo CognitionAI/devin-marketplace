@@ -1,0 +1,17 @@
+{
+  "name": "compatify",
+  "displayName": "Compatify",
+  "description": "Check that an accessory works with a specific device before you list, recommend or buy it, and see the source behind the answer",
+  "shortDescription": "Accessory and device compatibility",
+  "homepage": "https://compatify.io",
+  "repository": "https://github.com/CompatifyIO/compatify-plugin",
+  "logo": "logo.png",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "compatify": {
+      "url": "https://mcp.compatify.io/mcp"
+    }
+  }
+}
