@@ -196,6 +196,7 @@
     "./plugins/quicknode",
     "./plugins/raindrop-ai",
     "./plugins/ramp",
+    "./plugins/readshore",
     "./plugins/readwise",
     "./plugins/redis",
     "./plugins/ref-tools",
