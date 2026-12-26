@@ -120,6 +120,7 @@
     "./plugins/hugging-face",
     "./plugins/hunter",
     "./plugins/incident-io",
+    "./plugins/indian-opinion",
     "./plugins/interactive-brokers",
     "./plugins/intercom",
     "./plugins/jam",
