@@ -1,0 +1,16 @@
+{
+  "name": "indian-opinion",
+  "displayName": "Indian Opinion",
+  "description": "Search Indian news briefs from 600+ outlets, see corroboration counts and how each outlet framed the story",
+  "shortDescription": "Indian news briefs, 600+ outlets",
+  "homepage": "https://indianopinion.org",
+  "repository": "https://github.com/IndianOpinion/plugin-manifests",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/IndianOpinion/plugin-manifests.git",
+      "path": "plugins/indian-opinion",
+      "sha": "90577801de442a8da48e5aa607590ea4d6fde1bb"
+    }
+  ]
+}
