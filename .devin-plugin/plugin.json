@@ -87,6 +87,7 @@
     "./plugins/dynatrace",
     "./plugins/elastic",
     "./plugins/elasticsearch",
+    "./plugins/elemusic-create",
     "./plugins/enterpret",
     "./plugins/eraser",
     "./plugins/exa",
