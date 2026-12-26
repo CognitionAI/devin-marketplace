@@ -1,0 +1,15 @@
+{
+  "name": "arcops",
+  "displayName": "Arcops",
+  "description": "Track product traffic, search health, verified Stripe revenue, and draft approval-gated customer support replies across sites",
+  "shortDescription": "Product ops, metrics, and support",
+  "homepage": "https://arcops.cc/docs/connector",
+  "repository": "https://github.com/arcops-hq/arcops-plugin",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/arcops-hq/arcops-plugin.git",
+      "sha": "2d22cb2c8e174c9bf9f7dd84add79be4110273ef"
+    }
+  ]
+}
