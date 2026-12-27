@@ -1,0 +1,15 @@
+{
+  "name": "modern-web-guidance",
+  "displayName": "Modern Web Guidance",
+  "description": "Keep your coding agent up to date with the latest web best practices",
+  "shortDescription": "Modern web platform best practices",
+  "homepage": "https://developer.chrome.com/docs/modern-web-guidance",
+  "repository": "https://github.com/GoogleChrome/modern-web-guidance",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance.git",
+      "sha": "583b65a74d801452949eee62242c1e432b804b1e"
+    }
+  ]
+}

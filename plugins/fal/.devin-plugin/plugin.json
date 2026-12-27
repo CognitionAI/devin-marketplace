@@ -1,0 +1,24 @@
+{
+  "name": "fal",
+  "displayName": "fal.ai",
+  "description": "Produce images, videos, audio and game assets with fal and focused creative workflows",
+  "shortDescription": "Generate and edit media with fal.ai",
+  "setup": {
+    "notice": "Uploads send files to fal, and generations use credits from your active fal MCP account (personal by default). To use team credits, select the team under MCP & connectors in fal."
+  },
+  "homepage": "https://fal.ai",
+  "repository": "https://github.com/fal-ai-community/skills",
+  "logo": "logo.png",
+  "keywords": [
+    "AI & Machine Learning",
+    "Design & Creative"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/fal-ai-community/skills.git",
+      "path": "distribution/hermes",
+      "sha": "d002845b98ab6c19757cab9d73f5865407baa940"
+    }
+  ]
+}

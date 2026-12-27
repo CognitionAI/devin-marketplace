@@ -27,7 +27,7 @@ Teams, tasks and people lookups live behind separate endpoints.
 | Tool                                                                                                                                       | Notes                                                                                                                                                                                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `mail_me()`                                                                                                                                | Signed-in user (`id`, `display_name`, `mail`, `user_principal_name`) and `tenant_id` for this endpoint's token. Other M365 endpoints have their own tokens and may be signed in as someone else. |
-| `mail_list(folder_id?, search?, unread_only=false, limit?, cursor?)`                                                                       | One page, newest first. `search` and `unread_only` cannot be combined.                                                                                                                           |
+| `mail_list(folder_id?, search?, unread_only=false, limit?, cursor?)`                                                                       | One page. `search` / `unread_only` cannot be combined; both unordered.                                                                                                                           |
 | `mail_get(message_id)`                                                                                                                     | Full message including body and `ccRecipients`. Only when the list fields are not enough.                                                                                                        |
 | `mail_get_messages(message_ids[])`                                                                                                         | Up to 20 ids in one Graph batch (Graph runs them 4 at a time). Returns `items` in request order, duplicates dropped; each has `message` or `error`.                                              |
 | `mail_folders(limit?, cursor?)`                                                                                                            | Folder ids, display names, unread counts.                                                                                                                                                        |
@@ -51,13 +51,19 @@ Teams, tasks and people lookups live behind separate endpoints.
   returns not found afterwards, so use `body.id` from the `mail_move` / `mail_archive` result
   for any follow-up call.
 - Contact id → `mail_contacts_list`.
+- Copy every id character for character. A message id can be over 150 characters and repeat a
+  long run in the middle, so it is easy to skip one, and a shortened id returns
+  `graph_bad_request`. Do not URL-encode an id: the server does. After that error, copy the id
+  again from the `mail_list` result instead of editing it.
 
 ## Reading and paging
 
 - Always narrow the read: a `folder_id`, a `search` term, or `unread_only: true`. Do not page
   through a mailbox hunting for something.
-- `search` + `unread_only` together raises an error; pick one. `search` also drops the
-  newest-first ordering.
+- `search` + `unread_only` together raises an error; pick one. Without them the page is
+  newest first; either one drops that ordering and the page comes in whatever order Graph
+  picks. Before reporting "the latest unread", sort the items by `receivedDateTime` yourself,
+  and page to `next: null` first if there is a `next` (the newest can be on a later page).
 - Every list returns `{ "items": [...], "next": <cursor|null> }`. To get more, repeat the call
   with the **same arguments** (keep `folder_id`, `search`, `unread_only`, `email_address`) plus
   `cursor` set to `next` **verbatim**; a cursor without the `folder_id` it came from is rejected
@@ -109,7 +115,8 @@ Read `status` on the result:
   `mail_list` on Sent Items if you need the sent item itself.
 - Confirm inferred addresses with the user before sending. `mail_contacts_list` matches an
   address exactly and cannot search by name.
-- `body_type` is `"Text"` (default) or `"HTML"`. Markdown is not rendered.
+- `body_type` is `"Text"` (default) or `"HTML"`, in any letter case, so the `"text"` / `"html"`
+  that reads return in `body.content_type` can be passed back. Markdown is not rendered.
 - Only `mail_send_mail` validates addresses (a malformed or empty `to` is `rejected`).
   `mail_create_draft` accepts an empty `to` or `not-an-email` and returns `confirmed`, and
   `mail_contacts_create` stores such an address — check addresses before confirming.
@@ -145,15 +152,24 @@ mail_archive { "message_id": "AAMk...", "confirm": true }
 
 ## When something fails
 
-- **A tool is missing from `tools/list`** → the user's token lacks its scope. Tell them which to
+- **A tool named here is missing from `tools/list`** → the user's token lacks its scope. Tell them which to
   add: `Mail.Read` (read messages), `Mail.ReadBasic` (folders), `Mail.Send` (send),
   `Mail.ReadWrite` (draft/move/archive/mark read), `Contacts.Read` / `Contacts.ReadWrite`
   (contacts). Calling it anyway returns `insufficient_scope` with `required_scopes`; do not look
   for a workaround.
+  An empty `required_scopes` means the name is not a tool of this server: use a listed name,
+  there is no scope to report.
 - **`401`** → the token is missing or expired; ask the caller for a fresh one.
 - **429 / `graph_throttled`** → wait `retry_after` seconds (back off if it is missing), retry
   reads only, and lower your parallelism to at most 4 calls at a time. Don't retry the other
   parallel calls immediately: they share the same mailbox limit.
+- **`graph_unavailable` / `graph_transport`** (Graph 5xx, timeout) → on a read, retry with
+  backoff. On a write the result is `indeterminate` and its `error` has `retryable: false`:
+  follow the status table above and never resend.
+- **`graph_not_found` with `code: MailboxNotEnabledForRESTAPI`** (or
+  `MailboxNotSupportedForRESTAPI`) → the signed-in account has no Exchange Online mailbox
+  (on-premises, inactive or unlicensed). Every mail and contacts call fails the same way, so
+  don't retry or look for another id; tell the user.
 - **`invalid_graph_url`** → the cursor was altered; restart from the first page.
 - **Validation errors** (`search` + `unread_only`, `limit: 0`) mean nothing was sent; fix the
   arguments. `mail_contacts_create` / `mail_contacts_update` with no fields fail as a tool error

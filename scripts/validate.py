@@ -43,6 +43,7 @@ PLUGIN_KEYS = {
     "repository",
     "logo",
     "keywords",
+    "platforms",
     "mcpServers",
 }
 STDIO_KEYS = {"command", "args", "env"}
@@ -224,6 +225,38 @@ def check_symlinks(where: str, root: Path, errors: list[str]) -> None:
                 errors.append(f"{where}: symlink {link.relative_to(root)} must point inside the plugin")
 
 
+def required_plugins(slug: str) -> list[dict]:
+    path = PLUGINS / slug / ".devin-plugin" / "plugin.json"
+    if not path.is_file():
+        return []
+    required = json.loads(path.read_text()).get("requiredPlugins")
+    if not isinstance(required, list):
+        return []
+    return [plugin for plugin in required if isinstance(plugin, dict)]
+
+
+def check_wrapper(where: str, root: Path, data: dict, errors: list[str]) -> None:
+    # A wrapper lists one vendor plugin pinned by sha, so installs reference
+    # this repo while the vendor commit only moves when the pin here changes.
+    required = data["requiredPlugins"]
+    if not isinstance(required, list) or len(required) != 1:
+        errors.append(f"{where}: requiredPlugins must list exactly one plugin")
+        return
+    if not isinstance(required[0], dict):
+        errors.append(f"{where}: requiredPlugins[0] must be a pinned upstream object")
+    else:
+        check_upstream(f"{where} requiredPlugins[0]", required[0], errors)
+    if "mcpServers" in data:
+        errors.append(f"{where}: a plugin with requiredPlugins may not declare mcpServers")
+    allowed = {Path(".devin-plugin") / "plugin.json"}
+    logo = data.get("logo")
+    if isinstance(logo, str) and not logo.startswith("https://"):
+        allowed.add(Path(logo))
+    for file in sorted(f.relative_to(root) for f in root.rglob("*") if not f.is_dir()):
+        if file not in allowed:
+            errors.append(f"{where}: {file} is not allowed; a plugin with requiredPlugins has no skills, hooks or other content")
+
+
 def check_local_plugin(slug: str, errors: list[str]) -> None:
     where = f"plugins/{slug}"
     path = PLUGINS / slug / ".devin-plugin" / "plugin.json"
@@ -231,7 +264,8 @@ def check_local_plugin(slug: str, errors: list[str]) -> None:
         errors.append(f"{where}: missing .devin-plugin/plugin.json")
         return
     data = json.loads(path.read_text())
-    extra = set(data) - PLUGIN_KEYS
+    wrapper = "requiredPlugins" in data
+    extra = set(data) - PLUGIN_KEYS - ({"requiredPlugins"} if wrapper else set())
     if extra:
         errors.append(f"{where}: unexpected keys {sorted(extra)}")
     if data.get("name") != slug:
@@ -272,11 +306,23 @@ def check_local_plugin(slug: str, errors: list[str]) -> None:
     logo = data.get("logo")
     if logo is not None:
         check_logo(where, slug, logo, errors)
+    platforms = data.get("platforms")
+    if platforms is not None and (
+        not isinstance(platforms, list)
+        or not platforms
+        or any(not isinstance(p, str) or not NAME_RE.match(p) for p in platforms)
+        or len(set(platforms)) != len(platforms)
+    ):
+        errors.append(f"{where}: platforms must be a non-empty list of distinct lowercase names")
+    root = PLUGINS / slug
+    if wrapper:
+        check_wrapper(where, root, data, errors)
+        check_symlinks(where, root, errors)
+        return
     servers = data.get("mcpServers", {})
     if not isinstance(servers, dict):
         errors.append(f"{where}: mcpServers must be an object")
         return
-    root = PLUGINS / slug
     for name, config in servers.items():
         check_server(where, name, config, errors)
     if not servers and not any(f.is_file() for f in (root / "skills").glob("*/SKILL.md")):
@@ -358,6 +404,19 @@ def main() -> int:
             errors.append(f"plugins/{slug}: not listed in optionalPlugins")
         check_local_plugin(slug, errors)
 
+    pinned = [plugin for plugin in plugins if isinstance(plugin, dict)]
+    wrapped = {slug: required_plugins(slug) for slug in authored}
+    pinned += [plugin for required in wrapped.values() for plugin in required]
+    owners = {identity(p): "optionalPlugins" for p in plugins if isinstance(p, dict)}
+    for slug, required in wrapped.items():
+        for plugin in required:
+            if not isinstance(plugin.get("url"), str):
+                continue
+            key = identity(plugin)
+            if key in owners:
+                errors.append(f"plugins/{slug}: requiredPlugins duplicates {owners[key]}: {key}")
+            owners[key] = f"plugins/{slug}"
+
     want = canonical(data)
     if text != want:
         if args.fix:
@@ -367,14 +426,18 @@ def main() -> int:
             errors.append("plugin.json is not canonical; run scripts/validate.py --fix")
 
     if args.fetch:
-        for plugin in plugins:
-            if isinstance(plugin, dict) and not fetch_ok(plugin):
+        for plugin in pinned:
+            if isinstance(plugin.get("url"), str) and isinstance(plugin.get("sha"), str) and not fetch_ok(plugin):
                 errors.append(f"{plugin['url']}: sha {plugin['sha']} not found upstream")
 
     if errors:
         print("\n".join(errors))
         return 1
-    print(f"ok: {len(plugins)} entries ({len(authored)} authored, {len(plugins) - len(authored)} upstream)")
+    wrappers = sum(1 for required in wrapped.values() if required)
+    print(
+        f"ok: {len(plugins)} entries ({len(authored) - wrappers} authored, {wrappers} wrappers, "
+        f"{len(plugins) - len(authored)} upstream)"
+    )
     return 0
 
 

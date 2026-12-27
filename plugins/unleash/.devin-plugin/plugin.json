@@ -1,28 +1,26 @@
 {
   "name": "unleash",
   "displayName": "Unleash",
-  "description": "Create Unleash flags with best-practice validation, configure rollouts, toggle environments, and wrap code in flag checks",
-  "shortDescription": "Feature flags and rollout controls",
+  "description": "Put risky changes behind Unleash flags, roll them out gradually, and remove stale flags from your code",
+  "shortDescription": "Feature flags and progressive rollouts",
+  "setup": {
+    "notice": "Requires an Unleash instance and a personal access token that can create and manage flags. The server runs with npx and needs Node.js 24 or later.",
+    "steps": [
+      "In Unleash, create a personal access token from your profile",
+      "Enter your instance's root URL, without /api, and the token"
+    ]
+  },
   "homepage": "https://www.getunleash.io",
-  "repository": "https://github.com/Unleash/unleash-mcp",
+  "repository": "https://github.com/Unleash/unleash-claude-skills",
   "logo": "logo.png",
   "keywords": [
     "Development Tools"
   ],
-  "mcpServers": {
-    "unleash": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@unleash/mcp@latest",
-        "--log-level",
-        "error"
-      ],
-      "env": {
-        "UNLEASH_BASE_URL": "${UNLEASH_BASE_URL}",
-        "UNLEASH_PAT": "${UNLEASH_PAT}",
-        "UNLEASH_DEFAULT_PROJECT": "${UNLEASH_DEFAULT_PROJECT}"
-      }
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/Unleash/unleash-claude-skills.git",
+      "sha": "53e590054f42e29cea7c153e66692376008c9ca4"
     }
-  }
+  ]
 }

@@ -1,0 +1,15 @@
+{
+  "name": "databricks",
+  "description": "Databricks skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative Automation Bundles (DABs), and classic-to-serverless migration.",
+  "shortDescription": "Databricks CLI, Apps and pipelines",
+  "homepage": "https://github.com/databricks/databricks-agent-skills",
+  "repository": "https://github.com/databricks/databricks-agent-skills",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/databricks/databricks-agent-skills.git",
+      "path": "plugins/databricks/claude",
+      "sha": "f2e82274b10d0769016afdf0520f0010c6981198"
+    }
+  ]
+}
