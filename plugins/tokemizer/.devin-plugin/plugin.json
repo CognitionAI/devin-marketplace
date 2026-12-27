@@ -1,0 +1,16 @@
+{
+  "name": "tokemizer",
+  "displayName": "Tokemizer",
+  "description": "Shorten prompts, logs and diffs before sending them to Devin and recover exact lines from shared files",
+  "shortDescription": "Reduce tokens in prompts and logs",
+  "homepage": "https://www.tokemizer.com",
+  "repository": "https://github.com/nowusman/tokemizer-plugins",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/nowusman/tokemizer-plugins.git",
+      "path": "plugins/devin",
+      "sha": "1c16e2baab9de450fecd09a485d7b328ffd79293"
+    }
+  ]
+}
