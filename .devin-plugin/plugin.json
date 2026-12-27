@@ -254,6 +254,11 @@
       "source": "url",
       "url": "https://github.com/CognitionAI/claude-code-on-devin.git",
       "sha": "f6a642ced447ec75507e20966f56a276d92ed814"
+    },
+    {
+      "source": "url",
+      "url": "https://github.com/popnow-ai/popnow-mcp.git",
+      "sha": "ed2e3d8b72a2fe04c9bc30ba41e0f8d25c9f5c78"
     }
   ]
 }
