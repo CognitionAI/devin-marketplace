@@ -2,7 +2,7 @@
   "name": "elemusic-create",
   "displayName": "eleMusic Create",
   "description": "Turn a prompt into five editable MIDI parts and synced WAV stems with eleMusic Create. Compose songs and albums, arrange your own music, transcribe MP3s to sheet music, and make ringtones or cover art.",
-  "shortDescription": "Compose MIDI and export WAV stems",
+  "shortDescription": "Songs with vocals, MIDI and sheet music",
   "setup": {
     "notice": "An eleMusic account is required. Review the quote and approve the cost before any action that spends Studio Credits."
   },
