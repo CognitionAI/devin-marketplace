@@ -1,0 +1,21 @@
+{
+  "name": "sparkray",
+  "displayName": "SparkRay",
+  "description": "Generate images, videos, audio, and text across 195+ AI models with free USD quotes and spend confirmation",
+  "shortDescription": "Generate media with SparkRay",
+  "setup": {
+    "notice": "Catalog reads and USD quotes are free. Paid generation and prompt-enhancement tasks bill pay-as-you-go in USD from your SparkRay balance after explicit confirmation."
+  },
+  "homepage": "https://sparkray.ai/docs/mcp",
+  "repository": "https://github.com/sparkray-ai/sparkray-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "AI & Machine Learning",
+    "Design & Creative"
+  ],
+  "mcpServers": {
+    "sparkray": {
+      "url": "https://mcp.sparkray.ai/mcp"
+    }
+  }
+}
