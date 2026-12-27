@@ -1,0 +1,21 @@
+{
+  "name": "paylane",
+  "displayName": "Paylane",
+  "description": "Hold USDC in escrow on Base and release it only when the delivered work matches the agreed schema, with free refunds if it does not.",
+  "shortDescription": "USDC escrow for AI agents on Base",
+  "author": { "name": "Paylane", "url": "https://pay-lane.com" },
+  "homepage": "https://pay-lane.com",
+  "repository": "https://github.com/colefx28-bot/a2a-escrow-worker",
+  "license": "MIT",
+  "icon": "https://raw.githubusercontent.com/colefx28-bot/paylane/main/assets/paylane-logo.svg",
+  "keywords": ["usdc", "escrow", "base", "x402", "payments", "agents"],
+  "category": "Payments",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/colefx28-bot/a2a-escrow-worker",
+      "path": ".",
+      "sha": "36b2587be1748c96bb1b7c17ed647e92c969ca99"
+    }
+  ]
+}
