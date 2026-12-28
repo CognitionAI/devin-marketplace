@@ -1,0 +1,15 @@
+{
+  "name": "clover",
+  "displayName": "Clover",
+  "description": "Ship secure code at agent speed: Clover reviews every plan and folds missing security requirements into the work",
+  "shortDescription": "Security review of every agent plan",
+  "homepage": "https://github.com/clover-security-public/agentic-security-marketplace",
+  "repository": "https://github.com/clover-security-public/agentic-security-marketplace",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/clover-security-public/agentic-security-marketplace.git",
+      "sha": "c09b2ad0f2ae5fb459120bb90333944ab1ba4fe0"
+    }
+  ]
+}

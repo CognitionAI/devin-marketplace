@@ -50,6 +50,7 @@
     "./plugins/clerk",
     "./plugins/cloudflare",
     "./plugins/cloudinary",
+    "./plugins/clover",
     "./plugins/cockroachdb",
     "./plugins/codspeed",
     "./plugins/cognition-alloydb",
