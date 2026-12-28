@@ -1,0 +1,19 @@
+{
+  "name": "nulio",
+  "displayName": "Nulio",
+  "description": "Спрашивайте ИИ о данных баз 1С:Предприятие и получайте ответы с правами вашего пользователя 1С",
+  "shortDescription": "Данные баз 1С с вашими правами",
+  "setup": {
+    "notice": "Нужна организация на nulio.ru с подключённой базой 1С: на компьютере с 1С работает программа-посредник Nulio."
+  },
+  "homepage": "https://nulio.ru",
+  "repository": "https://github.com/netbka/nulio-plugins",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/netbka/nulio-plugins.git",
+      "path": "devin",
+      "sha": "ddca83aaf59e5db9f089d399bf06d381a8537902"
+    }
+  ]
+}
