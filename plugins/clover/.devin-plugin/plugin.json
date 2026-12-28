@@ -1,8 +1,8 @@
 {
   "name": "clover",
-  "displayName": "Clover",
-  "description": "Ship secure code at agent speed: Clover reviews every plan and folds missing security requirements into the work",
-  "shortDescription": "Security review of every agent plan",
+  "displayName": "Clover Security - Kura",
+  "description": "Kura equips coding agents with precise security context so they can securely plan, implement, and test every change",
+  "shortDescription": "Security context for coding agents",
   "homepage": "https://github.com/clover-security-public/agentic-security-marketplace",
   "repository": "https://github.com/clover-security-public/agentic-security-marketplace",
   "requiredPlugins": [
