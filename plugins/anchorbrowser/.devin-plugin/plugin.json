@@ -1,0 +1,17 @@
+{
+  "name": "anchorbrowser",
+  "displayName": "Anchor Browser",
+  "description": "Run web tasks in cloud browsers that get past bot detection, call verified site actions, and sign in with managed logins",
+  "shortDescription": "Cloud browsers for AI agents",
+  "homepage": "https://anchorbrowser.io",
+  "repository": "https://github.com/anchorbrowser/anchor-mcp-plugin",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "anchorbrowser": {
+      "url": "https://api.anchorbrowser.io/v1/mcp"
+    }
+  }
+}
