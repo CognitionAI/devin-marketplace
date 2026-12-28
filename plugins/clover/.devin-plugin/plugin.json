@@ -1,0 +1,15 @@
+{
+  "name": "clover",
+  "displayName": "Clover Security - Kura",
+  "description": "Kura equips coding agents with precise security context so they can securely plan, implement, and test every change",
+  "shortDescription": "Security context for coding agents",
+  "homepage": "https://github.com/clover-security-public/agentic-security-marketplace",
+  "repository": "https://github.com/clover-security-public/agentic-security-marketplace",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/clover-security-public/agentic-security-marketplace.git",
+      "sha": "c09b2ad0f2ae5fb459120bb90333944ab1ba4fe0"
+    }
+  ]
+}
