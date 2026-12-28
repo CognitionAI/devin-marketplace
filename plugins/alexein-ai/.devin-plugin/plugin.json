@@ -1,0 +1,17 @@
+{
+  "name": "alexein-ai",
+  "displayName": "Alexein AI",
+  "description": "Give Devin long-term memory that recalls your decisions, conventions and preferences, shared with Claude, ChatGPT and Cursor",
+  "shortDescription": "Memory shared across your AI tools",
+  "homepage": "https://alexein.ai",
+  "logo": "logo.svg",
+  "keywords": [
+    "AI & Machine Learning",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "alexein-ai": {
+      "url": "https://api.alexein.ai/v1/mcp"
+    }
+  }
+}
