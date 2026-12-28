@@ -94,6 +94,7 @@
     "./plugins/expo",
     "./plugins/fal",
     "./plugins/fathom",
+    "./plugins/fibery",
     "./plugins/figma-remote",
     "./plugins/firecrawl",
     "./plugins/fireflies",
