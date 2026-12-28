@@ -1,0 +1,18 @@
+{
+  "name": "wayfern",
+  "displayName": "Wayfern",
+  "description": "Search Google, Bing and DuckDuckGo, scrape, crawl and map sites, extract JSON and capture screenshots with Wayfern",
+  "shortDescription": "Web search, scraping and screenshots",
+  "setup": {
+    "notice": "Wayfern is paid, with no free plan. Calls need an active plan or credits."
+  },
+  "homepage": "https://wayfern.com/docs/mcp",
+  "repository": "https://github.com/zhom/wayfern-mcp",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/zhom/wayfern-mcp.git",
+      "sha": "e3d37fdd80a83aa8f50f32d5e177fc9790fd1999"
+    }
+  ]
+}
