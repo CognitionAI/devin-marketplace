@@ -8,14 +8,16 @@
   },
   "homepage": "https://apiiro.com",
   "repository": "https://github.com/apiiro/marketplace",
-  "logo": "logo.png",
   "keywords": [
     "Security",
     "Development Tools"
   ],
-  "mcpServers": {
-    "apiiro": {
-      "url": "https://mcp.apiiro.com/mcp"
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/apiiro/marketplace.git",
+      "path": "devin",
+      "sha": "51a0efbb4ba2ec101b4cb44f805fa093a79509dd"
     }
-  }
+  ]
 }
