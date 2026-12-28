@@ -1,0 +1,15 @@
+{
+  "name": "gitranks-contribute",
+  "displayName": "GitRanks Contribute",
+  "description": "Your agent fixes open-source issues picked for you. You approve every pull request on gitranks.com",
+  "shortDescription": "Fix picked open-source issues",
+  "homepage": "https://gitranks.com/contribute",
+  "repository": "https://github.com/gitranks/contribute",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/gitranks/contribute.git",
+      "sha": "6bc3b04a95d01c426ba768d571e645a039827f7e"
+    }
+  ]
+}
