@@ -1,0 +1,15 @@
+{
+  "name": "world-id",
+  "displayName": "World ID",
+  "description": "Check your World ID verification status, find benefits for verified humans, and sign in to participating sites",
+  "shortDescription": "World ID verification and benefits",
+  "homepage": "https://world.org/world-id",
+  "repository": "https://github.com/worldcoin/world-id-devin-plugin",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/worldcoin/world-id-devin-plugin.git",
+      "sha": "4867c8be4a8d00e55476e810781f2655d7d30f4a"
+    }
+  ]
+}
