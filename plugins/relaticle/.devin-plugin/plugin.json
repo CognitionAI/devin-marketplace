@@ -1,0 +1,17 @@
+{
+  "name": "relaticle",
+  "displayName": "Relaticle",
+  "description": "Find, create and update companies, people, opportunities, tasks and notes in your Relaticle CRM",
+  "shortDescription": "Open-source CRM for teams and agents",
+  "homepage": "https://relaticle.com",
+  "repository": "https://github.com/relaticle/relaticle",
+  "logo": "logo.png",
+  "keywords": [
+    "Customer & Sales"
+  ],
+  "mcpServers": {
+    "relaticle": {
+      "url": "https://mcp.relaticle.com"
+    }
+  }
+}
