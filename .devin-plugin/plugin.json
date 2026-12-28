@@ -214,6 +214,7 @@
     "./plugins/snowflake-cortex-code",
     "./plugins/sonarqube",
     "./plugins/splunk",
+    "./plugins/spreo",
     "./plugins/sqlite",
     "./plugins/square",
     "./plugins/statsig",
