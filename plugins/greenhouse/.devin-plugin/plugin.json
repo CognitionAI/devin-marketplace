@@ -1,0 +1,16 @@
+{
+  "name": "greenhouse",
+  "displayName": "Greenhouse",
+  "description": "Search Greenhouse candidates, jobs, and applications, and review interview scorecards",
+  "shortDescription": "Recruiting candidates and jobs",
+  "homepage": "https://www.greenhouse.com",
+  "logo": "logo.png",
+  "keywords": [
+    "Productivity"
+  ],
+  "mcpServers": {
+    "greenhouse": {
+      "url": "https://mcp.us.greenhouse.io/mcp"
+    }
+  }
+}
