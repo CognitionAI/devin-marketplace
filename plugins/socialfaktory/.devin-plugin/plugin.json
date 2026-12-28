@@ -1,0 +1,21 @@
+{
+  "name": "socialfaktory",
+  "displayName": "SocialFaktory",
+  "description": "Write in a brand's voice, generate short video, schedule and publish posts",
+  "shortDescription": "Social posts and short videos",
+  "setup": {
+    "notice": "Needs a SocialFaktory account; scheduling, publishing and generating need a paid plan."
+  },
+  "homepage": "https://www.socialfaktory.com/docs/mcp",
+  "repository": "https://github.com/socialfaktory/socialfaktory-mcp",
+  "logo": "logo.svg",
+  "keywords": [
+    "Customer & Sales",
+    "Communication"
+  ],
+  "mcpServers": {
+    "socialfaktory": {
+      "url": "https://www.socialfaktory.com/mcp"
+    }
+  }
+}
