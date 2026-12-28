@@ -1,0 +1,23 @@
+{
+  "name": "revyl",
+  "displayName": "Revyl",
+  "description": "Run your app on Revyl cloud iOS and Android devices, browsers and Macs, run its saved tests, and read its Atlas map",
+  "shortDescription": "Cloud devices and AI app testing",
+  "setup": {
+    "notice": "Requires a Revyl account."
+  },
+  "homepage": "https://revyl.com",
+  "repository": "https://github.com/RevylAI/revyl-cli",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/RevylAI/revyl-cli.git",
+      "path": "plugins/revyl-devin",
+      "sha": "8d5c4bf81c1e8597b582ee647e3ba84e13abdc5e"
+    }
+  ]
+}
