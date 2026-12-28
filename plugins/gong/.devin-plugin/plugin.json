@@ -1,0 +1,20 @@
+{
+  "name": "gong",
+  "displayName": "Gong",
+  "description": "Pull Gong account summaries, deal insights, and call briefs into your work",
+  "shortDescription": "Calls, deals and account insights",
+  "homepage": "https://www.gong.io",
+  "logo": "logo.png",
+  "keywords": [
+    "Customer & Sales"
+  ],
+  "mcpServers": {
+    "gong": {
+      "url": "https://mcp.gong.io/mcp",
+      "oauthScopes": [
+        "mcp:read",
+        "mcp:write"
+      ]
+    }
+  }
+}
