@@ -1,0 +1,26 @@
+{
+  "name": "aegis",
+  "displayName": "Aegis",
+  "description": "Deterministic governance for AI coding agents — tool gates, secret scrub, plan anchors, and a CI quality ratchet. Enforcement materializes into your repo via /aegis:aegis-install",
+  "shortDescription": "Governance gates for AI agents",
+  "setup": {
+    "notice": "Installing delivers the Aegis skills and rules only — it does not gate tool calls by itself. To arm enforcement, run the /aegis:aegis-install skill inside your repo; it copies the governance tree (hooks, rules, integrity manifest) into your project and parameterizes it.",
+    "steps": [
+      "Run /aegis:aegis-install inside the repo you want governed",
+      "Answer the parameterization prompts (repo paths, deploy user, health URL, working language)",
+      "Verify with python .cursor/hooks/run_matrix.py and sha256sum -c integrity/manifest.sha256"
+    ]
+  },
+  "homepage": "https://github.com/raihan1625/aegis",
+  "repository": "https://github.com/raihan1625/aegis",
+  "keywords": [
+    "Development Tools"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/raihan1625/aegis.git",
+      "sha": "7e92684f62ccf51a2289da5c88c48368ddcf9efe"
+    }
+  ]
+}
