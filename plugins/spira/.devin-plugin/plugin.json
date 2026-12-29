@@ -1,0 +1,18 @@
+{
+  "name": "spira",
+  "displayName": "Spira",
+  "description": "Create social videos, images and voice-overs with AI, and publish them to connected accounts",
+  "shortDescription": "AI social videos, images and voice-overs",
+  "homepage": "https://spira.ai/mcp",
+  "repository": "https://github.com/spira-lab/spira-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Design & Creative",
+    "AI & Machine Learning"
+  ],
+  "mcpServers": {
+    "spira": {
+      "url": "https://spira.ai/api/mcp"
+    }
+  }
+}
