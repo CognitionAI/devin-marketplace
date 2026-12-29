@@ -254,6 +254,11 @@
       "source": "url",
       "url": "https://github.com/CognitionAI/claude-code-on-devin.git",
       "sha": "f6a642ced447ec75507e20966f56a276d92ed814"
+    },
+    {
+      "source": "url",
+      "url": "https://github.com/Guaq-AI/employed-plugins.git",
+      "sha": "420241029a0963729824119f598790de3d44ebec"
     }
   ]
 }
