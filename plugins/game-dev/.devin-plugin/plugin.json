@@ -1,0 +1,11 @@
+{
+  "name": "game-dev",
+  "displayName": "Game Dev",
+  "description": "Prototype a game from a brief, refine mechanics and controls in existing games, and playtest on your target platform",
+  "shortDescription": "Build, improve, and playtest games",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools",
+    "Game Development"
+  ]
+}
