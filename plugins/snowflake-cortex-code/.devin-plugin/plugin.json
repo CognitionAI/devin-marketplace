@@ -21,7 +21,7 @@
       "source": "git-subdir",
       "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
       "path": "plugins/cortex-code",
-      "sha": "f031841f7030688351f2198c0880bd93bdec1e59"
+      "sha": "cb96419c362b9cc6f808a7a22ce2d1dc0c74537a"
     }
   ]
 }
