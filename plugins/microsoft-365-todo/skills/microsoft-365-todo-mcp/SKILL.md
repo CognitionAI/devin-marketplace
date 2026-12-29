@@ -12,6 +12,7 @@ files, Teams and people lookups live behind separate endpoints.
 
 | You want to…                                       | Call                 |
 | -------------------------------------------------- | -------------------- |
+| Check which account this endpoint is signed in as  | `todo_me`            |
 | Find which task lists exist (and their ids)        | `todo_lists`         |
 | See the tasks in a list                            | `todo_list_tasks`    |
 | Read one task in full                              | `todo_get_task`      |
@@ -22,15 +23,16 @@ files, Teams and people lookups live behind separate endpoints.
 
 ## Tool signatures
 
-| Tool                                                                                                     | Notes                                                    |
-| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| `todo_lists(max_items=100, next_link?)`                                                                  | Lists with `id`, `displayName`, `wellknownListName`.     |
-| `todo_list_tasks(list_id, max_items=100, next_link?)`                                                    | Tasks in one list.                                       |
-| `todo_get_task(list_id, task_id)`                                                                        | One task.                                                |
-| `todo_create_task(list_id, title, body?, due_date_time?, importance?, status?, confirm=false)`           | Creates only with `confirm=true`.                        |
-| `todo_update_task(list_id, task_id, title?, body?, due_date_time?, importance?, status?, confirm=false)` | Patches only the fields you pass; at least one required. |
-| `todo_complete_task(list_id, task_id, confirm=false)`                                                    | Sets status to `completed`.                              |
-| `todo_delete_task(list_id, task_id, confirm=false)`                                                      | Deletes.                                                 |
+| Tool                                                                                                     | Notes                                                                                                                                                                                            |
+| -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `todo_me()`                                                                                              | Signed-in user (`id`, `display_name`, `mail`, `user_principal_name`) and `tenant_id` for this endpoint's token. Other M365 endpoints have their own tokens and may be signed in as someone else. |
+| `todo_lists(max_items=100, next_link?)`                                                                  | Lists with `id`, `displayName`, `wellknownListName`.                                                                                                                                             |
+| `todo_list_tasks(list_id, max_items=100, next_link?)`                                                    | Tasks in one list.                                                                                                                                                                               |
+| `todo_get_task(list_id, task_id)`                                                                        | One task.                                                                                                                                                                                        |
+| `todo_create_task(list_id, title, body?, due_date_time?, importance?, status?, confirm=false)`           | Creates only with `confirm=true`.                                                                                                                                                                |
+| `todo_update_task(list_id, task_id, title?, body?, due_date_time?, importance?, status?, confirm=false)` | Patches only the fields you pass; at least one required.                                                                                                                                         |
+| `todo_complete_task(list_id, task_id, confirm=false)`                                                    | Sets status to `completed`.                                                                                                                                                                      |
+| `todo_delete_task(list_id, task_id, confirm=false)`                                                      | Deletes.                                                                                                                                                                                         |
 
 Enumerations: `importance` ∈ `low`, `normal`, `high`. `status` ∈ `notStarted`, `inProgress`,
 `completed`, `waitingOnOthers`, `deferred`.
@@ -80,12 +82,12 @@ Every write takes `confirm` (default `false`).
 
 Read `status` on the result:
 
-| `status`                   | Meaning                                              | Do                                                                                                                                |
-| -------------------------- | ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| `confirmed`                | It happened.                                         | Report success using `body` (contains the task id).                                                                               |
-| `confirmed_but_unreadable` | **It happened**; only the response was unreadable.   | Treat as success. Do **not** retry. `todo_list_tasks` to recover the task.                                                        |
-| `rejected`                 | Nothing happened (no `confirm`, or invalid request). | Fix the arguments and retry safely.                                                                                               |
-| `indeterminate`            | It **may** have happened (timeout / server error).   | For `create_task`, **do not retry** — you would create a duplicate. `todo_list_tasks` first, then tell the user it is unverified. |
+| `status`                   | Meaning                                              | Do                                                                                                                                                                    |
+| -------------------------- | ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `confirmed`                | It happened.                                         | Report success using `body` (contains the task id).                                                                                                                   |
+| `confirmed_but_unreadable` | **It happened**; only the response was unreadable.   | Treat as success. Do **not** retry. `todo_list_tasks` to recover the task.                                                                                            |
+| `rejected`                 | Nothing happened (no `confirm`, or invalid request). | `error.error == "confirmation_required"`: it was a preview — get approval, retry with `confirm: true`. Any other `error` (a 4xx): fix the arguments and retry safely. |
+| `indeterminate`            | It **may** have happened (timeout / server error).   | For `create_task`, **do not retry** — you would create a duplicate. `todo_list_tasks` first, then tell the user it is unverified.                                     |
 
 `todo_update_task`, `todo_complete_task` and `todo_delete_task` are idempotent enough to retry
 once after you verify state; `todo_create_task` is not.
@@ -97,8 +99,10 @@ once after you verify state; `todo_create_task` is not.
   that hint to the user instead of retrying.
 - Completing a task is `todo_complete_task`, not `todo_update_task` with a status string; use
   the dedicated tool.
-- An empty patch (`update_task` with no field) returns `rejected` / `invalid_request`; there is
-  no way to clear a field.
+- An empty patch (`update_task` with no field) is not caught by the preview: without `confirm` it
+  returns the usual `rejected` / `confirmation_required`, and with `confirm: true` it fails as a
+  tool error ("At least one task field must be provided.") rather than a `rejected` status. Nothing
+  is written either way. There is no way to clear a field.
 - State the due date and the time zone you used back to the user (a date, not a time).
 - Never paste the bearer token, and never quote raw Graph error bodies to the user.
 
@@ -133,14 +137,16 @@ todo_complete_task { "list_id": "AQMkAD...", "task_id": "AAMkAG...", "confirm": 
 
 ## When something fails
 
-- **A tool is missing from `tools/list`** → the user's token lacks its scope. Reads need
+- **A tool named here is missing from `tools/list`** → the user's token lacks its scope. Reads need
   `Tasks.Read` (or `Tasks.ReadWrite`); every write needs `Tasks.ReadWrite`. Calling it anyway
   returns `insufficient_scope` with `required_scopes`; report it rather than working around it.
+  An empty `required_scopes` means the name is not a tool of this server: use a listed name,
+  there is no scope to report.
 - **`401`** → the token is missing or expired; ask the caller for a fresh one.
 - **429 / `retryable`** → wait `retry_after`, and retry reads only.
 - **`invalid_graph_url`** → the `next_link` was altered; restart from the first page.
-- **Validation errors** (missing `time_zone`, empty patch, bad enum value) mean nothing was
-  written; fix the arguments.
+- **Validation errors** (missing `time_zone`, empty patch, bad enum value, an argument the tool
+  does not have such as `cursor` or `limit`) mean nothing was sent; fix the arguments.
 - **Ambiguity** (two lists that could be "work") → ask the user before writing.
 
 ## Golden path

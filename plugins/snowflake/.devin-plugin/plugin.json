@@ -1,0 +1,16 @@
+{
+  "name": "snowflake",
+  "displayName": "Snowflake (Managed MCP)",
+  "description": "Query and manage Snowflake data through Snowflake's managed MCP server",
+  "shortDescription": "Snowflake managed MCP server",
+  "homepage": "https://github.com/Snowflake-Labs/snowflake-ai-kit",
+  "repository": "https://github.com/Snowflake-Labs/snowflake-ai-kit",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/Snowflake-Labs/snowflake-ai-kit.git",
+      "path": "plugins/snowflake-mcp-devin",
+      "sha": "c5836529084eea3c97cc61be3948d925689227ad"
+    }
+  ]
+}

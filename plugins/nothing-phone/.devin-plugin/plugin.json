@@ -1,0 +1,14 @@
+{
+  "name": "nothing-phone",
+  "displayName": "Nothing Phone",
+  "description": "Connect Devin to your Nothing Phone through Nothing's hosted MCP server",
+  "shortDescription": "Control and query your Nothing Phone",
+  "homepage": "https://nothing.tech",
+  "logo": "logo.png",
+  "keywords": ["Productivity"],
+  "mcpServers": {
+    "nothing-phone": {
+      "url": "https://phone.mcp.nothing.tech/mcp"
+    }
+  }
+}

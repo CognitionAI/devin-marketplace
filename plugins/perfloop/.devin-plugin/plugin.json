@@ -1,0 +1,20 @@
+{
+  "name": "perfloop",
+  "displayName": "Perfloop",
+  "description": "Keep Perfloop running on your code to find deep performance problems, bugs and security flaws and get every fix proven",
+  "shortDescription": "Always-on, self-improving software",
+  "setup": {
+    "notice": "Needs a Perfloop account with a connected code host, such as GitHub. Perfloop's work is charged to the Perfloop workspace's Usage balance."
+  },
+  "homepage": "https://perfloop.ai",
+  "repository": "https://github.com/perfloop/plugins",
+  "logo": "logo.svg",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "perfloop": {
+      "url": "https://app.perfloop.ai/mcp"
+    }
+  }
+}
