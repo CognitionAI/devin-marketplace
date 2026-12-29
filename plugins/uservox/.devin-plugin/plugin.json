@@ -1,0 +1,16 @@
+{
+  "name": "uservox",
+  "displayName": "Uservox",
+  "description": "Read and act on Uservox leads, calls, agents, analytics and WhatsApp from Devin",
+  "shortDescription": "Uservox voice-AI CRM",
+  "homepage": "https://docs.uservox.ai/essentials/mcp-clients",
+  "repository": "https://github.com/girnarai/uservox-mcp",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/girnarai/uservox-mcp.git",
+      "path": "plugins/uservox-mcp",
+      "sha": "016a66d142de0eadf61b82a9bc86b304b216f8b4"
+    }
+  ]
+}

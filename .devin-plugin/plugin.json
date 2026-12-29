@@ -231,6 +231,7 @@
     "./plugins/trellis",
     "./plugins/twilio-docs",
     "./plugins/unleash",
+    "./plugins/uservox",
     "./plugins/val-town",
     "./plugins/vanta",
     "./plugins/vanta-aus",
