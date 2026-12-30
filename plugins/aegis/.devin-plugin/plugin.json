@@ -1,7 +1,7 @@
 {
   "name": "aegis",
   "displayName": "Aegis",
-  "description": "For repos you let AI coding agents touch but can't review line-by-line: deterministic tool gates (deny/ask before wrong writes execute), secret scrub, plan anchors, and a CI quality ratchet — extracted from a production SaaS with 25 documented agent-failure catches. Enforcement materializes into your repo via /aegis:aegis-install",
+  "description": "Block wrong agent writes before they run — deterministic deny/ask tool gates, secret scrub, plan anchors, and a CI quality ratchet for repos you can't review line-by-line",
   "shortDescription": "Governance gates for AI agents",
   "setup": {
     "notice": "Installing delivers the Aegis skills and rules only — it does not gate tool calls by itself. To arm enforcement, run the /aegis:aegis-install skill inside your repo; it copies the governance tree (hooks, rules, integrity manifest) into your project and parameterizes it.",
@@ -20,7 +20,7 @@
     {
       "source": "url",
       "url": "https://github.com/raihan1625/aegis.git",
-      "sha": "cff409d6cbd7a0f062551ec9ac28e4a41ae96e3a"
+      "sha": "4e59615236fbb4aa5dd1f72f68e073619a9475e2"
     }
   ]
 }
