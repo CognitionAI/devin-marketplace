@@ -1,0 +1,20 @@
+{
+  "name": "socialmediascraper",
+  "displayName": "Social Media Scraper",
+  "description": "Real-time scraping APIs and MCP tools across 25+ social platforms (TikTok, Instagram, YouTube, X, Facebook, Meta Ad Library, LinkedIn, Reddit) with 197+ structured JSON endpoints.",
+  "shortDescription": "197+ real-time social media & Meta Ad Library APIs",
+  "homepage": "https://socialmediascraper.org",
+  "repository": "https://github.com/socialmediascraper-org/socialmediascraper-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "Data",
+    "Social Media",
+    "Scraping",
+    "Ad Library"
+  ],
+  "mcpServers": {
+    "socialmediascraper": {
+      "url": "https://socialmediascraper.org/mcp"
+    }
+  }
+}
