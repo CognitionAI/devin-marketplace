@@ -1,0 +1,21 @@
+{
+  "name": "elemusic-create",
+  "displayName": "eleMusic Create",
+  "description": "Use the eleMusic Create MCP connector to make hosted songs and albums. Revise Library Originals with eleSheet, arrange public domain tunes, review notes from recordings in supported chats or export editable MIDI and synced WAV stems.",
+  "shortDescription": "Bulk catalogs, vocals, MIDI, sheet music",
+  "setup": {
+    "notice": "Requires an adult eleMusic Create account. Review each quote and approve the exact cost before spending Studio Credits.",
+    "steps": [
+      "Ask Devin to check your connection with elemusic_account_status without spending credits."
+    ]
+  },
+  "homepage": "https://create.elemusiclabs.com/mcp-setup",
+  "repository": "https://github.com/eleMusicLabs/elemusic-studio-mcp",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/eleMusicLabs/elemusic-studio-mcp.git",
+      "sha": "e5b85ce4b5ce8af0b64913a31200762aaae782b6"
+    }
+  ]
+}
