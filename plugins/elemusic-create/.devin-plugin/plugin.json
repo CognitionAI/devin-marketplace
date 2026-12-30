@@ -1,10 +1,13 @@
 {
   "name": "elemusic-create",
   "displayName": "eleMusic Create",
-  "description": "Turn a prompt into five editable MIDI parts and synced WAV stems with eleMusic Create. Compose songs and albums, arrange your own music, transcribe MP3s to sheet music, and make ringtones or cover art.",
+  "description": "Use the eleMusic Create MCP connector to make hosted songs and albums. Revise Library Originals with eleSheet, arrange public domain tunes, review notes from recordings in supported chats or export editable MIDI and synced WAV stems.",
   "shortDescription": "Bulk catalogs, vocals, MIDI, sheet music",
   "setup": {
-    "notice": "An eleMusic account is required. Review the quote and approve the cost before any action that spends Studio Credits."
+    "notice": "Requires an adult eleMusic Create account. Review each quote and approve the exact cost before spending Studio Credits.",
+    "steps": [
+      "Ask Devin to check your connection with elemusic_account_status without spending credits."
+    ]
   },
   "homepage": "https://create.elemusiclabs.com/mcp-setup",
   "repository": "https://github.com/eleMusicLabs/elemusic-studio-mcp",
@@ -12,7 +15,7 @@
     {
       "source": "url",
       "url": "https://github.com/eleMusicLabs/elemusic-studio-mcp.git",
-      "sha": "8dce20418a1a00761975ef68704a12a11d0ab55a"
+      "sha": "7f3d9f4d7cadfc8e8483002edbb2eb1447863cf3"
     }
   ]
 }
