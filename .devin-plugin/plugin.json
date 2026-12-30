@@ -100,6 +100,7 @@
     "./plugins/fullstory",
     "./plugins/gamma",
     "./plugins/gc-ai",
+    "./plugins/gikyapi",
     "./plugins/gitlab",
     "./plugins/godaddy",
     "./plugins/google-analytics",
