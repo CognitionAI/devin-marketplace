@@ -1,0 +1,19 @@
+{
+  "name": "gikyapi",
+  "displayName": "GikyAPI",
+  "description": "Generate AI videos, images, music, audio, and 3D assets across 54+ frontier models (Seedance 2.5, Kling 4.0, Veo 3.1, Sora 2, Nano Banana 3, Suno) via a single unified MCP server and API key.",
+  "shortDescription": "54+ AI video, image, music & 3D models via one MCP",
+  "homepage": "https://gikyapi.com",
+  "repository": "https://github.com/GikyAPI/gikyapi-mcp",
+  "logo": "logo.png",
+  "keywords": [
+    "AI Media",
+    "Video Generation",
+    "Image Generation"
+  ],
+  "mcpServers": {
+    "gikyapi": {
+      "url": "https://gikyapi.com/mcp"
+    }
+  }
+}
