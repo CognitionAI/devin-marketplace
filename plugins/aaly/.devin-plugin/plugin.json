@@ -1,0 +1,15 @@
+{
+  "name": "aaly",
+  "displayName": "AALY",
+  "description": "Build and host full-stack apps with your coding agent. Backend, sign-in, hosting. No AI credits",
+  "shortDescription": "Build and host full-stack apps",
+  "homepage": "https://aaly.io",
+  "repository": "https://github.com/candysiva/cursor-aaly-plugin",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/candysiva/cursor-aaly-plugin.git",
+      "sha": "8663bdf24b275a6dceb37c083bdd1f5e3313c64f"
+    }
+  ]
+}

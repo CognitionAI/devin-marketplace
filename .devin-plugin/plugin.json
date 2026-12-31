@@ -5,6 +5,7 @@
   "repository": "https://github.com/CognitionAI/devin-marketplace",
   "skills": [],
   "optionalPlugins": [
+    "./plugins/aaly",
     "./plugins/activecampaign",
     "./plugins/airtable",
     "./plugins/aiven",
