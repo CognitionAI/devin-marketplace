@@ -1,0 +1,19 @@
+{
+  "name": "smortest",
+  "displayName": "Smortest",
+  "description": "See what to do first, find the message behind a task, and add, finish or note tasks on your Smortest list",
+  "shortDescription": "See and update your to-do list",
+  "setup": {
+    "notice": "You need a Smortest account. New people join a waitlist first."
+  },
+  "homepage": "https://smortest.com",
+  "logo": "logo.svg",
+  "keywords": [
+    "Productivity"
+  ],
+  "mcpServers": {
+    "smortest": {
+      "url": "https://smortest.com/api/mcp"
+    }
+  }
+}
