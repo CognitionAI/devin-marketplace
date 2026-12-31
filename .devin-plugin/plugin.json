@@ -236,6 +236,7 @@
     "./plugins/vanta-aus",
     "./plugins/vanta-eu",
     "./plugins/vercel",
+    "./plugins/victoria-wey",
     "./plugins/webull",
     "./plugins/windsor-ai",
     "./plugins/wingspan",
