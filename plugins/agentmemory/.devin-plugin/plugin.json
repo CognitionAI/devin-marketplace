@@ -1,0 +1,26 @@
+{
+  "name": "agentmemory",
+  "displayName": "AgentMemory",
+  "description": "Save project decisions in Devin CLI or Desktop and recall them in later sessions through your local AgentMemory server",
+  "shortDescription": "Project memory for local Devin sessions",
+  "setup": {
+    "notice": "Local sessions only. Automatic capture requires enabling hooks separately.",
+    "steps": [
+      "With Node.js 20 or newer, run `npx -y @agentmemory/agentmemory@0.9.41` in a separate terminal and leave it running.",
+      "Ask Devin to save a project decision and recall it in a new session."
+    ]
+  },
+  "platforms": [
+    "local"
+  ],
+  "homepage": "https://agent-memory.dev",
+  "repository": "https://github.com/rohitg00/agentmemory",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/rohitg00/agentmemory.git",
+      "path": "plugin",
+      "sha": "5e7d62a66a2b5b34b738d6fb832f5b219b302953"
+    }
+  ]
+}
