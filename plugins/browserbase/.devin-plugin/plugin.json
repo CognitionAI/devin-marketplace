@@ -1,0 +1,18 @@
+{
+  "name": "browserbase",
+  "displayName": "Browserbase",
+  "description": "Test web apps, capture screenshots, and extract page data in Browserbase cloud browsers",
+  "shortDescription": "Cloud browser automation",
+  "setup": {
+    "notice": "Install the CLI with `npm install -g browse`. Set `BROWSERBASE_API_KEY` for cloud browsing."
+  },
+  "homepage": "https://browserbase.com",
+  "repository": "https://github.com/browserbase/stagehand",
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/browserbase/browse-plugin.git",
+      "sha": "46ba1583316a5a2fd0cde5dd3a06f50762281b11"
+    }
+  ]
+}

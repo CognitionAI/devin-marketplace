@@ -36,6 +36,7 @@
     "./plugins/axiom-api-key",
     "./plugins/azure",
     "./plugins/brex",
+    "./plugins/browserbase",
     "./plugins/browserless",
     "./plugins/buildkite",
     "./plugins/calendly",
