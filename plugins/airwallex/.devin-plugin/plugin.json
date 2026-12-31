@@ -1,0 +1,21 @@
+{
+  "name": "airwallex",
+  "displayName": "Airwallex",
+  "description": "Bring Airwallex's global financial infrastructure to Devin. Orchestrate actions across your account in plain language, e.g., set up invoices from a PO, onboard suppliers from invoices, and check current cash position across currencies. AgentOS bundles pre-built finance Skills with MCP servers. A public CLI connects your agent to Airwallex's capabilities",
+  "shortDescription": "Agentic banking with Airwallex",
+  "homepage": "https://www.airwallex.com/docs",
+  "repository": "https://github.com/airwallex/airwallex-marketplace",
+  "keywords": [
+    "Airwallex",
+    "Agentic Banking",
+    "Treasury"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/airwallex/airwallex-marketplace.git",
+      "path": "plugins/airwallex-agentos",
+      "sha": "8bc83f62d77a5b58e06e5d5441df6cfda0db2c32"
+    }
+  ]
+}
