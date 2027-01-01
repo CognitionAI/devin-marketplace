@@ -1,0 +1,24 @@
+{
+  "name": "testchimp",
+  "displayName": "TestChimp",
+  "description": "See which approved scenarios in your repo a change covers, with verified tests and a go or no-go per release",
+  "shortDescription": "Release evidence for coding agents",
+  "setup": {
+    "notice": "Needs a TestChimp account and a repository connected to a TestChimp project.",
+    "steps": [
+      "Sign in to TestChimp when Devin prompts you.",
+      "Ask Devin to set up TestChimp for the current repo if it is not connected to a project yet."
+    ]
+  },
+  "homepage": "https://testchimp.io",
+  "repository": "https://github.com/testchimphq/testchimp-skills",
+  "logo": "logo.png",
+  "keywords": [
+    "Development Tools"
+  ],
+  "mcpServers": {
+    "testchimp": {
+      "url": "https://mcp.testchimp.io/mcp"
+    }
+  }
+}
