@@ -1,0 +1,21 @@
+{
+  "name": "openclips",
+  "displayName": "OpenClips",
+  "description": "Create brand-consistent video ads, images, voiceovers and reels from prompts or product links with exact upfront Credit quotes",
+  "shortDescription": "AI video, image and ad studio",
+  "setup": {
+    "notice": "Requires an OpenClips account, free to try with ⚡30 on signup. Every paid render shows an exact upfront Credit quote before running, and failed renders refund automatically."
+  },
+  "homepage": "https://openclips.ai/mcp",
+  "repository": "https://github.com/openclips/skills",
+  "logo": "logo.png",
+  "keywords": [
+    "AI & Machine Learning",
+    "Design & Creative"
+  ],
+  "mcpServers": {
+    "openclips": {
+      "url": "https://mcp.openclips.ai"
+    }
+  }
+}
