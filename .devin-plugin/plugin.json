@@ -228,6 +228,7 @@
     "./plugins/tavily",
     "./plugins/temporal",
     "./plugins/todoist",
+    "./plugins/traderwai",
     "./plugins/trellis",
     "./plugins/twilio-docs",
     "./plugins/unleash",
