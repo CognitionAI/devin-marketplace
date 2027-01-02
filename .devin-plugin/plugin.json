@@ -217,6 +217,7 @@
     "./plugins/sqlite",
     "./plugins/square",
     "./plugins/statsig",
+    "./plugins/stocklake",
     "./plugins/stripe",
     "./plugins/strix",
     "./plugins/stytch",
