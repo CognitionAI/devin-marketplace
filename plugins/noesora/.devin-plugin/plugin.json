@@ -1,0 +1,21 @@
+{
+  "name": "noesora",
+  "displayName": "Noesora",
+  "description": "Recover cited decisions, propose cross-session handoffs, and reuse reviewed skills from Noesora Cloud",
+  "shortDescription": "Shared memory & cited KB for agents",
+  "setup": {
+    "notice": "Connect your own Noesora account. Organization memory proposals need steward review before they become shared memory.",
+    "steps": ["Open the Noesora MCP connection in Devin, choose Sign in with OAuth, and approve access in your browser."]
+  },
+  "homepage": "https://noesora.xyz",
+  "repository": "https://github.com/Noesora/noesora-cli",
+  "logo": "logo.png",
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/Noesora/noesora-cli.git",
+      "path": "plugins/devin",
+      "sha": "5ee0cf3e6dcb95a88ec1e668cba6bcc2a615e750"
+    }
+  ]
+}
