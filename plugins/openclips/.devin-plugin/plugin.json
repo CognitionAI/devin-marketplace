@@ -4,7 +4,7 @@
   "description": "Create brand-consistent video ads, images, voiceovers and reels from prompts or product links with exact upfront Credit quotes",
   "shortDescription": "AI video, image and ad studio",
   "setup": {
-    "notice": "Requires an OpenClips account, free to try with ⚡30 on signup. Every paid render shows an exact upfront Credit quote before running, and failed renders refund automatically."
+    "notice": "Requires an OpenClips account, and generations use its credits. Requests under 500 credits run without a separate question, and larger ones show the price first and wait for your approval."
   },
   "homepage": "https://openclips.ai/mcp",
   "repository": "https://github.com/openclips/skills",
