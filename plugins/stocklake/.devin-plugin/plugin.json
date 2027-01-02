@@ -1,0 +1,19 @@
+{
+  "name": "stocklake",
+  "displayName": "Stocklake",
+  "description": "Look up prices, fundamentals, indicators, insider filings and earnings dates for 3,500+ US and international stocks and ETFs",
+  "shortDescription": "Stock market data",
+  "homepage": "https://www.stocklake.dev",
+  "repository": "https://github.com/stocklake-dev/stocklake-plugin",
+  "logo": "logo.png",
+  "keywords": [
+    "Finance"
+  ],
+  "requiredPlugins": [
+    {
+      "source": "url",
+      "url": "https://github.com/stocklake-dev/stocklake-plugin.git",
+      "sha": "7bd159c16df85f770f9c61afd3c791e9b6aab6e5"
+    }
+  ]
+}
